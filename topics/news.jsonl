@@ -1562,3 +1562,18 @@
 {"date": "2026-11-28", "title": "主軸：雲端從「少量大批」改成「多樣少量」——OS、資料庫、防火牆照 agent 作息改尺寸（Alinux 4 mTHP＋Neptune Graph Sessions 縮到零＋Agentic WAF；基礎設施工作負載型態/密度 facet）"}
 {"date": "2026-11-28", "title": "概念：吵鬧的鄰居（Noisy Neighbor）——共用主機時某租戶拖慢他人，傷害在尾端延遲"}
 {"date": "2026-11-28", "title": "半導體專區：IC 設計｜ATPG 測試向量生成：可微分 ATPG 與 RL 引導搜尋（DFT；DEFT arXiv 2512.23746／InF-ATPG arXiv 2512.00079，背景）"}
+{"date": "2026-11-29", "title": "coding agent 過度修改實證 DRA：7,660 筆 Copilot CLI 軌跡、18 模型，約 11% 程式碼不必要且 89% 改變行為、DeepSWE 必要性與解題率 ρ=−0.59（arXiv 2611.34875，11/25）"}
+{"date": "2026-11-29", "title": "REFORGE LLM 修 RTL bug：只看 testbench 高估修好次數 3.9 倍、CirFix 完整檢查 32/63→51/63（arXiv 2611.33748，DATE 2027）"}
+{"date": "2026-11-29", "title": "SmartLens IntelliJ 外掛：未提交改動歸因 agent/人、審查排序、AI 風險熱點，agent 引入最多 253 項開發者未用技能（arXiv 2611.34377）"}
+{"date": "2026-11-29", "title": "n8n 2.50.3 預覽版：agent 思考與工具呼叫併成同一條活動軌跡（11/27）"}
+{"date": "2026-11-29", "title": "SkillsBench 稽核：空殼技能目錄、harness 加 48 內建技能、打亂標籤仍有 4–7pp 假進步（arXiv 2611.33943）"}
+{"date": "2026-11-29", "title": "agent 黑箱測試挑選：SWE-bench Verified 500→100 題、成本 225→47 美元、誤差 0.8pp，LLM 評審挑題失敗命中 53% vs 27.4%（arXiv 2611.34617）"}
+{"date": "2026-11-29", "title": "AX（Agent Experience）上下文健康度評分：可執行性最差 59.6% ≤3 分、上下文缺陷 token +91%（arXiv 2611.33480）"}
+{"date": "2026-11-29", "title": "Google Workspace MCP 伺服器＋CLI GA、AI Tools Addendum：2027/2/1 起 agent 須走 MCP/CLI、寄信/改分享/批次編輯須確認、配額 2027/4/1 計費（11/25）"}
+{"date": "2026-11-29", "title": "NVIDIA NVFP4 attention 暫存器回收：RTX PRO 6000 kernel 1.17–1.64 倍、端到端 −1.11%~−15.34%、併入 FlashInfer（11/25）"}
+{"date": "2026-11-29", "title": "DeepMind Kavukcuoglu podcast：agent 掌管部分下一代 Gemini 實驗算力、距遞迴自我改進仍遠、不獎勵思考鏈（11/25）"}
+{"date": "2026-11-29", "title": "llama.cpp 11/28 多版：Unicode 斷詞加速、張量平行單裝置、K2 Horizon 思考中可呼叫工具（b12830–b12842）"}
+{"date": "2026-11-29", "title": "台積電 AI Design Kit（據 Tom's Hardware 11/27）：歐洲 OIP 展示，A14 設計規則為 N5 的 3.6 倍、製程知識給 EDA agent 產生 P&R 參考流程"}
+{"date": "2026-11-29", "title": "主軸：AI 交差的驗收單變長了——不只問測試過了沒，還要問每一行誰改的、該不該在、證據夠不夠（DRA 過度修改＋REFORGE 多重驗證＋SmartLens 歸因＋n8n 軌跡；改動歸因/必要性 facet）"}
+{"date": "2026-11-29", "title": "概念：消融測試（Ablation）——拿掉一塊看結果變不變，沒變不等於沒用，需防雜訊與評估盲區"}
+{"date": "2026-11-29", "title": "半導體專區：EDA 工具｜代工廠把設計規則打包給 agent 讀：台積電 AI Design Kit 與 agentic 實體設計（據報導 Tom's Hardware 11/27＋Synopsys A14 背景）"}
