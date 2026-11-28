@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>企鵝的AI交易策略學習報 2026-11-29</title></head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#d4d4d8">
+<div style="max-width:650px;margin:0 auto;padding:16px">
+
+<!-- Header -->
+<div style="background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:14px;padding:26px 22px;text-align:center">
+  <div style="font-size:13px;color:#fff7ed;letter-spacing:2px">PENGUIN AI TRADING STRATEGY</div>
+  <h1 style="margin:6px 0 4px;font-size:24px;color:#ffffff">🐧 企鵝的AI交易策略學習報</h1>
+  <div style="font-size:14px;color:#fff7ed">2026-11-29（週日）｜BTC × 美股大盤 × 今日一課</div>
+</div>
+
+<!-- Disclaimer banner -->
+<div style="margin:14px 0;padding:10px 14px;border:1px solid #f59e0b;border-radius:10px;background:#1a1a1a;color:#f59e0b;font-size:13px">
+  ⚠️ 本報為純學習用途，所有情境演練皆為教學假設，<strong>不構成任何投資建議</strong>。
+</div>
+
+<!-- Overview -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:18px">
+  <h2 style="margin:0 0 8px;font-size:18px;color:#ffffff">⚡ 今日總覽</h2>
+  <ul style="margin:0;padding-left:20px">
+    <li>BTC 週六吐回週五反彈，約 <strong style="color:#fbbf24;font-weight:700">$59.7K</strong>（CoinGecko 11/28 11:00 UTC），11 月約 <strong style="color:#fbbf24;font-weight:700">-20%</strong>，週日收盤決定能否終結七連週黑</li>
+    <li>BTC <strong style="color:#fbbf24;font-weight:700">EMA 死亡交叉已成形</strong>、SMA 版本只差約 <strong style="color:#fbbf24;font-weight:700">3.45%</strong>——同一個訊號，兩種算法兩個日期</li>
+    <li>S&amp;P 500 上週 <strong style="color:#fbbf24;font-weight:700">+5.6%</strong> 收 <strong style="color:#fbbf24;font-weight:700">7,297.49</strong>，仍<strong style="color:#fbbf24;font-weight:700">略低於 200 日線帶（7,324–7,440）</strong>；本週非農 12/4、FOMC 12/8–9</li>
+    <li>📖 今日學習：<strong style="color:#fbbf24;font-weight:700">移動平均的本質與常見誤用</strong>——均線是後照鏡，不是牆</li>
+  </ul>
+</div>
+
+<!-- ═══ BTC ═══ -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:18px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px">₿ BTC 區塊</span>
+  <table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:13px">
+    <tr style="background:#252525;color:#fbbf24">
+      <th style="padding:8px;text-align:left">區間</th><th style="padding:8px;text-align:left">當前價</th><th style="padding:8px;text-align:left">變動%</th><th style="padding:8px;text-align:left">趨勢方向</th><th style="padding:8px;text-align:left">關鍵點位</th>
+    </tr>
+    <tr style="border-bottom:1px solid #2f2f2f">
+      <td style="padding:8px">日線</td><td style="padding:8px">≈$59.7K</td><td style="padding:8px">約 -2.2%（CoinDesk）</td><td style="padding:8px">反彈失敗、偏弱</td><td style="padding:8px">撐 $58.7K／壓 $62.1K</td>
+    </tr>
+    <tr style="border-bottom:1px solid #2f2f2f">
+      <td style="padding:8px">週線</td><td style="padding:8px">≈$59.7K</td><td style="padding:8px">7 日約 +0.6%（週日收盤前）</td><td style="padding:8px">低檔橫盤</td><td style="padding:8px">撐 $58.7K／壓 $62K–$64K（買權集中區）</td>
+    </tr>
+    <tr>
+      <td style="padding:8px">月線</td><td style="padding:8px">≈$59.7K</td><td style="padding:8px">11 月約 -20%</td><td style="padding:8px">空頭</td><td style="padding:8px">200 日 SMA 約 $72K／EMA50 約 $71.2K／EMA200 約 $74.4K</td>
+    </tr>
+  </table>
+  <p style="margin:8px 0">週五高點約 $62.1K、華爾街開盤時探到 <strong style="color:#fbbf24;font-weight:700">$58.7K</strong>，週六在 $59.5K–$59.9K 盤整。衍生品資料顯示週五反彈主要是<strong style="color:#fbbf24;font-weight:700">空單回補</strong>（當日清算 $242M、71% 是空單），不是新多單進場；資金費率接近中性。價格距 200 日 SMA 約 <strong style="color:#fbbf24;font-weight:700">低 17%</strong>。</p>
+  <p style="margin:8px 0;font-size:13px;color:#a1a1aa">💬 白話：<strong style="color:#e2e8f0">EMA（指數移動平均）</strong>給近期價格較大權重，所以比 <strong style="color:#e2e8f0">SMA（簡單移動平均）</strong>轉得快——這就是為什麼 EMA 死叉先到、SMA 還沒到。</p>
+
+  <h3 style="margin:16px 0 6px;font-size:15px;color:#ffffff">四策略視角</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">順勢</strong>：價格在所有長均線之下且<strong style="color:#fbbf24;font-weight:700">EMA 已死叉</strong>，順勢框架沒有做多條件。</li>
+    <li><strong style="color:#e2e8f0">均值回歸</strong>：若回測 $58.7K 一帶且日線 RSI 低於 30，是情境上的反彈觀察點；但距 200 日線 17% 不代表「一定會回去」。</li>
+    <li><strong style="color:#e2e8f0">突破</strong>：若日線收上 <strong style="color:#fbbf24;font-weight:700">$62.1K</strong> 並站穩，技術面才打開向 $64K 區間的空間；空單回補式的上衝先當假突破看。</li>
+    <li><strong style="color:#e2e8f0">宏觀</strong>：12 月升息機率約 99%、穩定幣供給 90 日 -6.6%，流動性面仍偏緊。</li>
+  </ul>
+
+  <h3 style="margin:16px 0 6px;font-size:15px;color:#ffffff">加密圈新聞</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li>BTC 50 日 SMA 只比 200 日高約 3.45%（一個月前 12%），死亡交叉在即；歷史 13 次中位數後續跌約 24%，但也有 3 次幾乎沒跌 🔗 <a href="https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13" style="color:#fbbf24">CoinDesk</a></li>
+    <li>BTC 週六吐回週五反彈，週五清算降 61% 至 $242M、七成為空單，週日收盤決定七連週黑是否終結 🔗 <a href="https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/" style="color:#fbbf24">Eurasia Business News</a></li>
+  </ul>
+
+  <div style="margin-top:16px;background:#252525;border-left:3px solid #f59e0b;border-radius:8px;padding:12px 16px">
+    <div style="font-weight:700;color:#f59e0b;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li><strong style="color:#e2e8f0">死亡交叉</strong>是落後確認，通常發生在跌勢已走一大段之後</li>
+      <li>先問清楚是 <strong style="color:#e2e8f0">SMA 還是 EMA</strong>，否則你和別人看的不是同一個訊號</li>
+      <li><strong style="color:#e2e8f0">空單回補</strong>的反彈缺燃料，別把它當趨勢反轉的證據</li>
+      <li>13 次的歷史樣本太小，只能拿來<strong style="color:#e2e8f0">估風險範圍</strong>，不能拿來預測</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ═══ US ═══ -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:18px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px">🇺🇸 美股大盤區塊</span>
+  <table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:13px">
+    <tr style="background:#252525;color:#93c5fd">
+      <th style="padding:8px;text-align:left">區間</th><th style="padding:8px;text-align:left">指標</th><th style="padding:8px;text-align:left">當前價</th><th style="padding:8px;text-align:left">變動%</th><th style="padding:8px;text-align:left">趨勢方向</th><th style="padding:8px;text-align:left">關鍵點位</th>
+    </tr>
+    <tr style="border-bottom:1px solid #2f2f2f">
+      <td style="padding:8px">日線</td><td style="padding:8px">SPY / QQQ</td><td style="padding:8px">$728.32 / $650.99</td><td style="padding:8px">+1.62% / +2.69%</td><td style="padding:8px">半日盤強彈</td><td style="padding:8px">SPY 撐 $700／壓 $735</td>
+    </tr>
+    <tr style="border-bottom:1px solid #2f2f2f">
+      <td style="padding:8px">週線</td><td style="padding:8px">SPY / QQQ</td><td style="padding:8px">$728.32 / $650.99</td><td style="padding:8px">+5.58% / +6.99%</td><td style="padding:8px">修正後反彈</td><td style="padding:8px">S&amp;P 2025/4 以來最佳單週</td>
+    </tr>
+    <tr>
+      <td style="padding:8px">月線</td><td style="padding:8px">S&amp;P / Nasdaq</td><td style="padding:8px">7,297.49 / 24,129.50</td><td style="padding:8px">-3.73% / -5.14%（vs 10/30）</td><td style="padding:8px">月線仍黑</td><td style="padding:8px">200 日線＋21 日 EMA 收斂於 7,324–7,440</td>
+    </tr>
+  </table>
+  <p style="margin:8px 0"><strong style="color:#e2e8f0">SPY</strong>：11/27 收 <strong style="color:#fbbf24;font-weight:700">$728.32</strong>，S&amp;P 500 收 7,297.49，一週 <strong style="color:#fbbf24;font-weight:700">+5.6%</strong>，但仍<strong style="color:#fbbf24;font-weight:700">壓在 200 日線帶之下</strong>，距上緣 7,440 約 2%。</p>
+  <p style="margin:8px 0"><strong style="color:#e2e8f0">QQQ</strong>：收 <strong style="color:#fbbf24;font-weight:700">$650.99</strong>，一週 <strong style="color:#fbbf24;font-weight:700">+6.99%</strong>，反彈比 SPY 猛，但 Nasdaq 月線仍 <strong style="color:#fbbf24;font-weight:700">-5.14%</strong>，科技股對鷹派意外最敏感。</p>
+  <p style="margin:8px 0"><strong style="color:#e2e8f0">VIX</strong>：<strong style="color:#fbbf24;font-weight:700">23.81（-11.16%）</strong>，比上上週五 35.89 降溫但仍高於 20。10 年期殖利率 <strong style="color:#fbbf24;font-weight:700">4.934%</strong>。</p>
+  <p style="margin:8px 0;font-size:13px;color:#a1a1aa">💬 白話：<strong style="color:#e2e8f0">VIX</strong> 是市場用選擇權報價出來的「未來 30 天恐慌溫度計」，20 以上代表大家仍願意花錢買保險。</p>
+
+  <h3 style="margin:16px 0 6px;font-size:15px;color:#ffffff">四策略視角</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">順勢</strong>：S&amp;P 在 200 日線帶下方，順勢框架要等<strong style="color:#fbbf24;font-weight:700">收上 7,440</strong>才重新合格。</li>
+    <li><strong style="color:#e2e8f0">均值回歸</strong>：一週 +5.6% 已把超賣拉回中間，回歸的「便宜優勢」大致用完。</li>
+    <li><strong style="color:#e2e8f0">突破</strong>：若 SPY 帶量站上 $735 並守住，技術面打開往前高區的空間；半日盤量能偏薄要打折。</li>
+    <li><strong style="color:#e2e8f0">宏觀</strong>：非農預估約 9 萬（10 月 16.5 萬）、12 月升息幾乎定價，Waller 甚至提到 50bp 可能。</li>
+  </ul>
+
+  <h3 style="margin:16px 0 6px;font-size:15px;color:#ffffff">美股新聞</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li>本週考驗：12/1 ISM 製造業與 JOLTS、12/4 非農（預估約 9 萬），12/8–9 FOMC 前進入靜默期；200 日線與 21 日 EMA 收斂在 7,324–7,440 🔗 <a href="https://www.investing.com/analysis/the-sp-500-has-bounced-back-but-can-the-recovery-survive-coming-weeks-tests-200692456" style="color:#93c5fd">Investing.com</a></li>
+    <li>S&amp;P 500 上週 +5.6% 創 2025 年 4 月以來最佳單週，但 10 月 PCE 3.8% 讓 12 月升息幾成定局 🔗 <a href="https://premarketdaily.com/2026/11/28/sp-500-posts-best-week-since-april-as-fed-rate-hike-looms/" style="color:#93c5fd">Premarket Daily</a></li>
+  </ul>
+
+  <div style="margin-top:16px;background:#252525;border-left:3px solid #6366f1;border-radius:8px;padding:12px 16px">
+    <div style="font-weight:700;color:#818cf8;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li>200 日線更像一個<strong style="color:#e2e8f0">價格帶</strong>，不是一條精確到小數點的線</li>
+      <li>「最佳單週」仍在均線下，<strong style="color:#e2e8f0">反彈不等於趨勢回歸</strong></li>
+      <li>非農＋FOMC 連發，<strong style="color:#e2e8f0">事件風險</strong>大於任何均線訊號</li>
+      <li>VIX 高於 20 時，均線訊號的<strong style="color:#e2e8f0">假突破率</strong>通常更高</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ═══ Strategy lesson ═══ -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:18px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px">📖 今日策略學習</span>
+  <h2 style="margin:12px 0 6px;font-size:19px;color:#ffffff">移動平均的本質與常見誤用</h2>
+  <p style="margin:0 0 10px"><strong style="color:#c4b5fd">為什麼今天學這個：</strong>這週剛好同時出現兩個「均線考場」——BTC 的 <strong style="color:#fbbf24;font-weight:700">EMA 死叉已到、SMA 死叉未到</strong>，S&amp;P 則<strong style="color:#fbbf24;font-weight:700">卡在 200 日線帶下緣</strong>。搞懂均線到底在算什麼，才不會被新聞標題牽著走。</p>
+  <ul style="margin:0;padding-left:20px">
+    <li>均線就是<strong style="color:#e2e8f0">過去 N 天的平均價</strong>，天生落後約 N/2 天</li>
+    <li>它是描述趨勢的<strong style="color:#e2e8f0">後照鏡</strong>，不是會擋住價格的牆</li>
+    <li>震盪市裡交叉訊號會<strong style="color:#e2e8f0">反覆打臉</strong>，均線只在趨勢市好用</li>
+    <li>挑週期挑到回測最漂亮，就是<strong style="color:#e2e8f0">過擬合</strong>；用大家常用的就好</li>
+  </ul>
+
+  <div style="margin-top:14px;background:#252525;border-left:3px solid #8b5cf6;border-radius:8px;padding:14px 16px">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:6px">🎯 情境演練：用今天的真實點位走一遍</div>
+    <p style="margin:0 0 8px"><strong style="color:#e2e8f0">情境 A｜BTC 的落後有多大？</strong>BTC 約 <strong style="color:#fbbf24;font-weight:700">$59.7K</strong>，200 日 SMA 約 <strong style="color:#fbbf24;font-weight:700">$72K</strong>，價格已在均線下約 17%。如果你等「SMA 死叉」才判定轉空，你確認的是一段早已發生的下跌。教學重點：死叉在這裡更適合當<strong style="color:#e2e8f0">「不做多」的過濾器</strong>，而不是一個新的進場訊號。歷史上 3 次「沒什麼後續跌幅」的死叉，正好都發生在價格已遠離高點時。</p>
+    <p style="margin:0 0 8px"><strong style="color:#e2e8f0">情境 B｜S&amp;P 的「站上」怎麼定義？</strong>S&amp;P 收 <strong style="color:#fbbf24;font-weight:700">7,297.49</strong>，200 日線帶 7,324–7,440。只要漲 <strong style="color:#fbbf24;font-weight:700">0.4%</strong> 就碰到下緣、要 <strong style="color:#fbbf24;font-weight:700">約 2%</strong> 才越過上緣。若規則寫成「收盤站上 200 日線就順勢做多」，非農日一根長紅可能讓你進場、隔天 FOMC 預期又把你洗出去。</p>
+    <p style="margin:0">改良寫法（情境措辭）：「若 S&amp;P <strong style="color:#e2e8f0">連續 2 日收在 7,440 之上</strong>，且 200 日線本身不再下彎，才視為順勢條件成立」——用<strong style="color:#e2e8f0">時間濾網＋價格帶＋均線斜率</strong>三道關過濾假訊號。</p>
+  </div>
+
+  <div style="margin-top:14px;padding:12px 16px;border:1px dashed #6366f1;border-radius:8px">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:4px">🔬 今日研究速讀</div>
+    <p style="margin:0 0 6px"><strong style="color:#e2e8f0">Do Candlestick Charts Suffice?</strong>（Liu &amp; Zheng，arXiv 2611.30584）用 1,707 檔 A 股 2013–2025 的日資料，測試在 K 線（開高低收）之外再加入 7 類常用技術指標，模型的樣本外報酬有沒有變好。結論：<strong style="color:#fbbf24;font-weight:700">加了指標並沒有系統性改善</strong>，非線性模型下只用 OHLC 反而通常最好。白話：均線這類指標多半是價格的「重新包裝」，資訊本來就在 K 線裡——它們的價值在於<strong style="color:#e2e8f0">幫你寫規則與守紀律</strong>，不在於提供新的預測力。</p>
+    <div>🔗 <a href="https://arxiv.org/abs/2611.30584" style="color:#c4b5fd">arXiv:2611.30584 原文</a></div>
+  </div>
+</div>
+
+<!-- ═══ Discipline ═══ -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:18px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#10b981,#06b6d4);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px">🧭 今日交易紀律提醒｜週日・下週展望</span>
+  <p style="margin:12px 0 8px;font-size:17px;color:#6ee7b7;font-weight:700">「下週的劇本寫兩頁就好：均線之上我做什麼、均線之下我做什麼。數據公布時，你只翻頁，不改稿。」</p>
+  <p style="margin:0"><strong style="color:#e2e8f0">應用情境：</strong>12/4 非農、12/8–9 FOMC 連發。今天先替 S&amp;P（7,440）與 BTC（$62.1K／$58.7K）各寫下「站上／跌破」時的動作與部位上限。週五數據一出，<strong style="color:#fbbf24;font-weight:700">只核對價格落在哪一頁</strong>，不在盤中臨時寫第三頁。</p>
+</div>
+
+<!-- Reflection -->
+<div style="background:linear-gradient(135deg,#10b981,#06b6d4);padding:1px;border-radius:12px;margin-bottom:18px">
+  <div style="background:#1a1a1a;border-radius:11px;padding:18px">
+    <h2 style="margin:0 0 8px;font-size:17px;color:#ffffff">💭 今日反思</h2>
+    <ul style="margin:0;padding-left:20px">
+      <li>我用的均線是 SMA 還是 EMA？我能說出自己為什麼選這一種嗎？</li>
+      <li>過去一個月，我有沒有把「碰到均線」當成支撐而進場，結果被直接穿過？</li>
+      <li>如果 S&amp;P 非農日收上 7,440、隔天又跌回，我的規則會讓我做幾次決定？</li>
+    </ul>
+    <p style="margin:12px 0 0;font-size:12px;color:#a1a1aa">挑一題寫進交易日誌，這就是今天的功課。</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<div style="padding:14px;font-size:12px;color:#71717a;text-align:center;line-height:1.6">
+  <p style="margin:0 0 6px">📅 資料截止：BTC — CoinGecko 2026-11-28 11:00 UTC（via Eurasia Business News）、Coinbase 11/28 08:10 ET（The Company Chronicle）；SPY/QQQ/S&amp;P/Nasdaq/VIX/10Y — 2026-11-27 收盤（Investing.com、stl.news、swingfolio）；均線 — CoinDesk／Crypto Briefing 11/27；週行事曆 — Investing.com 11/28。</p>
+  <p style="margin:0 0 6px">免責聲明：本電子報內容僅供個人學習與研究，不構成任何投資建議、要約或招攬。加密貨幣與股票交易具高度風險，可能損失全部本金；所有情境演練皆為教學假設，過去表現不代表未來結果。</p>
+  <p style="margin:0 0 6px">本報為 Darren 的個人學習報。</p>
+  <p style="margin:0">本信件由 AI 自動生成。</p>
+</div>
+
+</div>
+</body>
+</html>
