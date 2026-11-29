@@ -1577,3 +1577,19 @@
 {"date": "2026-11-29", "title": "主軸：AI 交差的驗收單變長了——不只問測試過了沒，還要問每一行誰改的、該不該在、證據夠不夠（DRA 過度修改＋REFORGE 多重驗證＋SmartLens 歸因＋n8n 軌跡；改動歸因/必要性 facet）"}
 {"date": "2026-11-29", "title": "概念：消融測試（Ablation）——拿掉一塊看結果變不變，沒變不等於沒用，需防雜訊與評估盲區"}
 {"date": "2026-11-29", "title": "半導體專區：EDA 工具｜代工廠把設計規則打包給 agent 讀：台積電 AI Design Kit 與 agentic 實體設計（據報導 Tom's Hardware 11/27＋Synopsys A14 背景）"}
+{"date": "2026-11-30", "title": "LangChain deepagents-code 0.2.16：專案 .env 不得改導模型/LangSmith 端點、MCP 核准綁定展開後啟動值、fetch_url SSRF 強化（11/28）"}
+{"date": "2026-11-30", "title": "GitHub Copilot CLI 1.0.118 預覽版：沙箱內 Git 設定與 hooks 一律唯讀、/sandbox policy 顯示額外信任 CA（11/27 UTC）"}
+{"date": "2026-11-30", "title": "The Detour Is the Danger：agent 失敗後重規劃造成流程安全降級，ARGUS 於 864 次評估攔下所有觀察到的保護遺失（arXiv 2611.33605）"}
+{"date": "2026-11-30", "title": "AgentLens：5 個 2.4 萬星以上 agent 應用找到 44 個可觸發漏洞、12 個 CVE、為 AgentFuzz 3.67 倍（arXiv 2611.34380）"}
+{"date": "2026-11-30", "title": "PRECEPT：coding agent 新 session 重犯同類漏洞 26.7%，演化安全原則庫最弱 97.1% vs 原生最強 81.9%（arXiv 2611.33519）"}
+{"date": "2026-11-30", "title": "自我演化安全策略遭投毒：單次提示注入致過度拒絕，10 次 Nemotron 實驗皆錯拒正當任務（arXiv 2611.33385）"}
+{"date": "2026-11-30", "title": "Microsoft Agent Framework 供應鏈事件後續：GHSA-764m-3ppc-5m73（11/18 發布、11/24 更新）、PyPI 仍停 1.26.0、無事後檢討"}
+{"date": "2026-11-30", "title": "Google Research 可驗證社交推理：12 個模型聽使用者轉述時判斷動機變差、偏見放大，釋出 2 萬筆資料（11/25）"}
+{"date": "2026-11-30", "title": "Microsoft AI RL 框架 Rocket：MAI Base 2 三兆參數、MXFP8 權重、同步約 15 秒、sampler/learner 位元級一致（11/23）"}
+{"date": "2026-11-30", "title": "DeepMind Antigravity Mass Spec Skills：質譜判讀不到 4%→約 97%、1 萬名科學家免費 6 個月（11/25）"}
+{"date": "2026-11-30", "title": "AI 程式審查 effort 研究：Opus 高 effort 錯誤放行 0.45 vs 低 0.67、中等省 20%、皆放行≥45% 錯誤修補（arXiv 2611.33639）"}
+{"date": "2026-11-30", "title": "NEVA：LLM 以自然語言演化快取/預取策略，最多 +4.8%、40 候選 2.2 天約 320 美元（arXiv 2611.33346）"}
+{"date": "2026-11-30", "title": "llama.cpp b12845–b12847：MiniCPM5 MoE、WebGPU 權重縮放留 GPU 與 FA prefill 加速（11/28–11/29）"}
+{"date": "2026-11-30", "title": "主軸：agent 的破口在縫隙——設定檔、失敗後的繞路、修過又忘的洞（deepagents-code .env/MCP 核准綁定＋Copilot CLI hooks 唯讀＋Detour 流程安全降級＋PRECEPT；工作區/恢復路徑安全 facet）"}
+{"date": "2026-11-30", "title": "概念：失效安全（Fail-Safe）——fail-closed vs fail-open，依可逆性分級"}
+{"date": "2026-11-30", "title": "半導體專區：IC 製造｜CD-SEM 量測影像的 AI 去噪：單張抵 64 張平均（imec×NVIDIA GAN，SNR 5.5 倍、PSD 驗證，背景）"}
