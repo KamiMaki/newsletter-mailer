@@ -1593,3 +1593,21 @@
 {"date": "2026-11-30", "title": "主軸：agent 的破口在縫隙——設定檔、失敗後的繞路、修過又忘的洞（deepagents-code .env/MCP 核准綁定＋Copilot CLI hooks 唯讀＋Detour 流程安全降級＋PRECEPT；工作區/恢復路徑安全 facet）"}
 {"date": "2026-11-30", "title": "概念：失效安全（Fail-Safe）——fail-closed vs fail-open，依可逆性分級"}
 {"date": "2026-11-30", "title": "半導體專區：IC 製造｜CD-SEM 量測影像的 AI 去噪：單張抵 64 張平均（imec×NVIDIA GAN，SNR 5.5 倍、PSD 驗證，背景）"}
+{"date": "2026-12-01", "title": "AWS Glue Data Catalog 自動匯入後設資料＋語意搜尋＋context API（可掛 agent skills/範例查詢），32 區 GA（11/29）"}
+{"date": "2026-12-01", "title": "AWS Glue Data Catalog 內建欄位級資料血統（OpenLineage，SageMaker AI/EMR/Glue 預設開啟）（11/29）"}
+{"date": "2026-12-01", "title": "SageMaker AI 自動將模型/特徵群組/評測器/資料集編目進 Glue Data Catalog（11/29）"}
+{"date": "2026-12-01", "title": "AWS system tables 擴至 20 服務、100+ 張 Iceberg 表，可由 Kiro 等 agent 查詢（11/29）"}
+{"date": "2026-12-01", "title": "阿里雲 2026 Agent 開發者問卷 1,906 份：檢索不準 54% 居首、記憶更新 48%、僅 18% 上線（11/30）"}
+{"date": "2026-12-01", "title": "IBM Granite Docling V2（2B/500M，Apache 2.0，DocLang，500M 每秒 18.49 頁）（11/30）"}
+{"date": "2026-12-01", "title": "ChipArc：驗證器把關共用記憶的多 agent RTL 生成/修復，CVDP 89/92（arXiv 2611.37679）"}
+{"date": "2026-12-01", "title": "Amazon S3 Files/EFS 可由 VPC 外的 AgentCore/Lambda MicroVM agent 掛載，預設關閉（11/29）"}
+{"date": "2026-12-01", "title": "NVIDIA AutoFA 開源失敗分析：4,110 筆失敗找出 31 種失敗模式（11/30）"}
+{"date": "2026-12-01", "title": "Ai2 Olmicro 275M–2.7B 全開放混合架構小模型，64K 記憶體 1.55 vs 7.50 GiB（11/30）"}
+{"date": "2026-12-01", "title": "GitHub Copilot for JetBrains 排程自動化預覽、接 Foundry/Azure OpenAI 模型（11/30）"}
+{"date": "2026-12-01", "title": "QiMeng-TheoremV：LLM agent 以 Lean 4 證明 RTL 等價（Fudian/NVDLA CMAC/PicoRV32，找到 Sail FENCE bug）（arXiv 2611.36857）"}
+{"date": "2026-12-01", "title": "Arm 手機 CPU 離線即時翻譯四段管線，Hy-MT2 2-bit 約 600MB（11/30）"}
+{"date": "2026-12-01", "title": "Amazon Bedrock Guardrails 有狀態護欄限定預覽（多輪/工具結果攻擊偵測）（11/29）"}
+{"date": "2026-12-01", "title": "PILOT-Agent：階段感知 MCTS＋LLM 提案的實體設計多目標調參，hypervolume 誤差 −31%（arXiv 2611.37032，ASP-DAC 2027）"}
+{"date": "2026-12-01", "title": "主軸：AI 用不用得上資料取決於資料的說明書與履歷——後設資料層（目錄、語意標註、血統）成為 agent 地基（AWS Glue 語意搜尋/血統/system tables＋阿里雲問卷檢索不準 54%＋Docling；資料可發現性/後設資料 facet）"}
+{"date": "2026-12-01", "title": "概念：資料血統（Data Lineage）——資料從哪來、經過什麼處理、被誰使用，只追來源不保證正確"}
+{"date": "2026-12-01", "title": "半導體專區：EDA 工具｜實體設計流程多目標調參：階段感知 MCTS＋LLM 提案＋代理模型篩選（PILOT-Agent arXiv 2611.37032，近期研究）"}
