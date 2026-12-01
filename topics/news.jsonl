@@ -1611,3 +1611,17 @@
 {"date": "2026-12-01", "title": "主軸：AI 用不用得上資料取決於資料的說明書與履歷——後設資料層（目錄、語意標註、血統）成為 agent 地基（AWS Glue 語意搜尋/血統/system tables＋阿里雲問卷檢索不準 54%＋Docling；資料可發現性/後設資料 facet）"}
 {"date": "2026-12-01", "title": "概念：資料血統（Data Lineage）——資料從哪來、經過什麼處理、被誰使用，只追來源不保證正確"}
 {"date": "2026-12-01", "title": "半導體專區：EDA 工具｜實體設計流程多目標調參：階段感知 MCTS＋LLM 提案＋代理模型篩選（PILOT-Agent arXiv 2611.37032，近期研究）"}
+{"date": "2026-12-02", "title": "AWS Greenlight（預覽）：自然語言規則轉數學規則，在 agent 推理迴圈外逐步檢查並阻擋違規動作，Kiro power／Claude Code、Codex 外掛（12/1）"}
+{"date": "2026-12-02", "title": "AWS Project C2：LLM＋Lean 證明找並行/分散式 bug，22 個開源專案 800+ bug，限量開放（11/30）"}
+{"date": "2026-12-02", "title": "Anthropic 以未發表 Claude 模型產出四篇格子密碼學理論論文，21 位密碼學家 CIRG 先審，稱對現行系統無實際影響（據 Fortune，11/30）"}
+{"date": "2026-12-02", "title": "Google DeepMind Antigravity 科學文獻擴充：Citation Checker 兩層引用核對、Dataset Curator 數值連回出處（12/1）"}
+{"date": "2026-12-02", "title": "AWS×OpenAI 擴大合作：GPT-6 Cyber 經 Daybreak 上 Bedrock、2,500 萬美元額度、Codex 掃描＋Continuum 修補建議（12/1）"}
+{"date": "2026-12-02", "title": "Amazon Ergo 開源權重 coding 模型（AI SWE 65.4）＋Trainium3SR SRAM 解碼晶片，Ergo 最高 2,200 tok/s（限量預覽，12/1）"}
+{"date": "2026-12-02", "title": "Mistral Multimodal Embed（Clipstral）1.24B Apache 2.0 圖/影/多語文字嵌入（11/30）"}
+{"date": "2026-12-02", "title": "Mistral Voxtral Transcribe 3 技術深讀：53 語、FLEURS WER 4.0%、上下文偏置召回 81.4%→94.6%（12/1）"}
+{"date": "2026-12-02", "title": "Microsoft Copilot harness（Foundry 預覽）12/1 起計費：vCPU 小時 0.0994、GiB 小時 0.0118 美元"}
+{"date": "2026-12-02", "title": "Amazon Athena 改用 DuckDB 引擎預覽：最多快 2 倍、100GB+ 查詢最多省 50%（12/1）"}
+{"date": "2026-12-02", "title": "GitHub Copilot 下架 Claude Opus 4.8（fast）（11/30）"}
+{"date": "2026-12-02", "title": "主軸：從「測過很多次」到「證明每一種情況」——自動推理/形式證明成為 agent 的護欄與審查員（AWS Greenlight＋Project C2＋Anthropic 格子密碼論文驗證瓶頸；可證明正確性/形式方法 facet）"}
+{"date": "2026-12-02", "title": "概念：形式驗證（Formal Verification）——證明所有輸入與執行順序都符合規格，只保證符合規格不保證規格寫對"}
+{"date": "2026-12-02", "title": "半導體專區：IC 製造｜蝕刻製程模擬的 AI 代理模型：電漿預測與蝕刻輪廓加速（NVIDIA PhysicsNeMo／Lam SEMulator3D NanoVDB 規劃中／arXiv 2409.12925 感測器→蝕刻率分佈，背景）"}
