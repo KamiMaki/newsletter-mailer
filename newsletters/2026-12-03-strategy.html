@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>企鵝的AI交易策略學習報 2026-12-03</title></head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#d4d4d8;">
+<div style="max-width:650px;margin:0 auto;padding:16px;">
+
+<!-- Header -->
+<div style="background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:14px;padding:26px 22px;text-align:center;">
+  <div style="font-size:13px;color:#fff7ed;letter-spacing:2px;">🐧 企鵝的AI交易策略學習報</div>
+  <h1 style="margin:6px 0 4px;font-size:24px;color:#ffffff;">BTC × 美股大盤｜每日策略學習</h1>
+  <div style="font-size:14px;color:#fff7ed;">2026-12-03（週四）｜今日課綱：交易成本、滑價與頻率的權衡</div>
+</div>
+
+<!-- Disclaimer banner -->
+<div style="margin:14px 0;padding:10px 14px;border:1px solid #f59e0b;border-radius:10px;background:#1a1a1a;color:#f59e0b;font-size:13px;">
+  ⚠️ 本報為個人交易學習筆記，所有點位皆為「情境演練」，不構成任何投資建議。
+</div>
+
+<!-- Overview -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <h2 style="margin:0 0 10px;font-size:19px;color:#ffffff;">⚡ 今日總覽</h2>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:6px;">BTC 12/2 早盤約 <strong style="color:#fbbf24;font-weight:700">$59,817.79（較前一日早盤 -2.3%）</strong>，再度<strong style="color:#fbbf24;font-weight:700">跌回 $60K 下方</strong>；現貨 ETF 12/1 流出 <strong style="color:#fbbf24;font-weight:700">$3.14 億</strong>，連 <strong style="color:#fbbf24;font-weight:700">10 日</strong>流出、累計約 <strong style="color:#fbbf24;font-weight:700">$41.8 億</strong>。</li>
+    <li style="margin-bottom:6px;">S&amp;P 500 收 <strong style="color:#fbbf24;font-weight:700">7,401.26（-0.04%）</strong>持平、Nasdaq <strong style="color:#fbbf24;font-weight:700">24,689.01（-0.45%）</strong>、Dow <strong style="color:#fbbf24;font-weight:700">連 7 漲</strong>；費半 <strong style="color:#fbbf24;font-weight:700">-2.59%</strong>，Nvidia 因黃仁勳國會作證遭批評 <strong style="color:#fbbf24;font-weight:700">-3.00%</strong>。</li>
+    <li style="margin-bottom:6px;">VIX <strong style="color:#fbbf24;font-weight:700">18.35（-4.72%）</strong>續降，但 10 年期殖利率 <strong style="color:#fbbf24;font-weight:700">5.075%</strong> 創兩週高、ADP 新增僅 <strong style="color:#fbbf24;font-weight:700">7.6 萬</strong>；12/9 升息一碼機率 <strong style="color:#fbbf24;font-weight:700">逾 90%</strong>。</li>
+    <li>📖 今日學習：<strong style="color:#e2e8f0">交易成本、滑價與頻率的權衡</strong>——BTC 現貨成交量單日少了約兩成四，薄量時每一次進出都更貴。</li>
+  </ul>
+</div>
+
+<!-- ===== BTC ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <div style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px;">₿ BTC 區塊</div>
+  <p style="margin:12px 0;">BTC 12/1 一度上探 <strong style="color:#fbbf24;font-weight:700">$61,457–$61,479</strong>（各平台高點略有差異），12/2 回落至約 <strong style="color:#fbbf24;font-weight:700">$59,700</strong>，24 小時區間 <strong style="color:#fbbf24;font-weight:700">$59,450–$61,479</strong>。價格仍<strong style="color:#fbbf24;font-weight:700">低於 20 日線 $61,690</strong>、更遠低於 <strong style="color:#fbbf24;font-weight:700">200 日線 $71,373</strong> 與 <strong style="color:#fbbf24;font-weight:700">50 日線 $72,028</strong>——三條均線都在頭上，趨勢判斷仍是<strong style="color:#fbbf24;font-weight:700">空頭結構</strong>。日線 RSI <strong style="color:#fbbf24;font-weight:700">29.44</strong>（RSI 像「速度計」，低於 30 代表短期跌得太快、進入超賣區），恐懼貪婪指數 <strong style="color:#fbbf24;font-weight:700">11–12</strong>。</p>
+
+  <table style="width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0;">
+    <tr style="background:#252525;color:#fbbf24;">
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">區間</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">當前價</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">變動%</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">趨勢方向</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">關鍵點位</th>
+    </tr>
+    <tr>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">日線</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">$59,817.79</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">-2.3%</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">反彈受阻、跌回 $60K 下</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">撐 $59.5K / 壓 $61.5K</td>
+    </tr>
+    <tr>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">週線</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">約 $59.7K</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">約持平（11/26 約 $60.5K）</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">$55K–$62K 區間震盪</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">撐 $58K / 壓 $64K</td>
+    </tr>
+    <tr>
+      <td style="padding:8px;">月線</td>
+      <td style="padding:8px;">約 $59.7K</td>
+      <td style="padding:8px;">11 月約 -23%；較一個月前 -23% 以上</td>
+      <td style="padding:8px;">空頭，低於 200 日線約 16%</td>
+      <td style="padding:8px;">撐 $55K / 壓 $68.5K（200 週線）</td>
+    </tr>
+  </table>
+
+  <h3 style="margin:16px 0 8px;font-size:16px;color:#ffffff;">🔭 四策略視角</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">順勢：</strong>三條均線全部在價格之上、50 日線仍高於 200 日線但差距收斂，順勢者的劇本是「站回 <strong style="color:#fbbf24;font-weight:700">20 日線 $61,690</strong> 之前不談多頭」。</li>
+    <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">均值回歸：</strong>RSI <strong style="color:#fbbf24;font-weight:700">29.44</strong> 進超賣區；若回測 <strong style="color:#fbbf24;font-weight:700">$57.8K</strong> 前低附近且 RSI 仍 &lt; 30，是均值回歸型交易者會觀察的情境。</li>
+    <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">突破：</strong>$61.2K–$61.5K 已是兩次失敗的突破區；若放量站上，技術面打開向 <strong style="color:#fbbf24;font-weight:700">$64,450</strong> 區間的空間，否則都先當假突破處理。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>10 年期 <strong style="color:#fbbf24;font-weight:700">5.075%</strong> + 升息機率逾九成，無收益資產的持有成本變高，ETF 資金流仍是<strong style="color:#fbbf24;font-weight:700">淨流出</strong>主導。</li>
+  </ul>
+
+  <h3 style="margin:16px 0 8px;font-size:16px;color:#ffffff;">📰 加密圈新聞</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:6px;">現貨 BTC ETF 12/1 淨流出 <strong style="color:#fbbf24;font-weight:700">$3.144 億</strong>、IBIT 單檔 <strong style="color:#fbbf24;font-weight:700">-$3.984 億</strong>；但扣除 IBIT 後其他 ETF 合計 <strong style="color:#fbbf24;font-weight:700">+$8,400 萬</strong>，是 11/9 以來首度淨流入——賣壓高度集中在單一產品。🔗 <a href="https://www.tradingnews.com/news/bitcoin-holds-59700-at-the-60k-pivot-68500-usd-upside-target-needs-the-etf-bleed-to-stop" style="color:#60a5fa;">TradingNews：BTC 守 $59,700、ETF 失血</a></li>
+    <li>過去 24 小時全市場清算約 <strong style="color:#fbbf24;font-weight:700">$3.84–3.86 億</strong>，其中空單約三分之二；永續合約資金費率 <strong style="color:#fbbf24;font-weight:700">0.0073%/8h（年化約 8%）</strong>，接近中性。🔗 <a href="https://bitcoinmagazine.com/markets/bitcoin-price-under-60000-rate-hike" style="color:#60a5fa;">Bitcoin Magazine：BTC 跌破 $60K、升息押注升溫</a></li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #f59e0b;border-radius:8px;padding:12px 16px;margin-top:14px;">
+    <div style="font-weight:700;color:#fbbf24;margin-bottom:6px;">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px;">
+      <li><strong style="color:#e2e8f0">ATR $2,947</strong>（約 4.9%）代表一天正常晃動就近 $3K，停損太近只是在付手續費。</li>
+      <li>現貨成交量單日 <strong style="color:#e2e8f0">-23.75%</strong>，薄量時市價單的<strong style="color:#e2e8f0">滑價</strong>會悄悄放大。</li>
+      <li>反覆在 $60K 上下進出，<strong style="color:#e2e8f0">來回成本</strong>可能比方向判斷錯誤更傷。</li>
+      <li>持有永續多單也有成本：<strong style="color:#e2e8f0">資金費率</strong>每 8 小時扣一次，要算進持有期。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== US Stocks ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <div style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px;">🇺🇸 美股大盤區塊</div>
+
+  <p style="margin:12px 0;"><strong style="color:#e2e8f0">SPY / S&amp;P 500：</strong>S&amp;P 500 12/2 收 <strong style="color:#fbbf24;font-weight:700">7,401.26（-2.94 點，-0.04%）</strong>，表面持平，但 S&amp;P 成分股約<strong style="color:#fbbf24;font-weight:700">三分之二上漲</strong>——是權值科技股拖住指數。本週至今 <strong style="color:#fbbf24;font-weight:700">+1.4%</strong>、年初至今 <strong style="color:#fbbf24;font-weight:700">+8.1%</strong>。指數仍卡在先前觀察的 <strong style="color:#fbbf24;font-weight:700">200 日線帶約 7,324–7,440</strong> 之中（200 日線＝過去約 10 個月的平均成本，常被當成牛熊分界）。SPY 12/1 收 <strong style="color:#fbbf24;font-weight:700">$739.05（+0.84%）</strong>，12/2 正式收盤價今日資料不足。</p>
+
+  <p style="margin:12px 0;"><strong style="color:#e2e8f0">QQQ / Nasdaq：</strong>Nasdaq 收 <strong style="color:#fbbf24;font-weight:700">24,689.01（-0.45%）</strong>，連三漲<strong style="color:#fbbf24;font-weight:700">中斷</strong>；費城半導體 <strong style="color:#fbbf24;font-weight:700">-2.59%</strong>、Nvidia <strong style="color:#fbbf24;font-weight:700">-3.00%</strong>、Intel -3.26%。QQQ 12/1 收 <strong style="color:#fbbf24;font-weight:700">$670.12（+1.82%）</strong>，12/2 盤中約 $666.62（-0.51%），正式收盤價資料不足。</p>
+
+  <p style="margin:12px 0;"><strong style="color:#e2e8f0">VIX：</strong>收 <strong style="color:#fbbf24;font-weight:700">18.35（-4.72%）</strong>，自 11/20 高點 35.89 幾乎<strong style="color:#fbbf24;font-weight:700">腰斬</strong>。VIX 是市場對未來 30 天 S&amp;P 波動的「保險報價」，跌到 20 以下代表恐慌明顯降溫；但 10 年期殖利率 <strong style="color:#fbbf24;font-weight:700">5.075%</strong>、美元指數 <strong style="color:#fbbf24;font-weight:700">104.78</strong> 雙雙走高，宏觀壓力沒有一起退場。</p>
+
+  <table style="width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0;">
+    <tr style="background:#252525;color:#67e8f9;">
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">區間</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">當前價</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">變動%</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">趨勢方向</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">關鍵點位</th>
+    </tr>
+    <tr>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">日線</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">S&amp;P 7,401.26</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">-0.04%（Nasdaq -0.45%）</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">持平、內部輪動</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">SPY $730 / $740</td>
+    </tr>
+    <tr>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">週線</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">S&amp;P 7,401.26</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">+1.4%（Nasdaq +2.3%）</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">反彈延續、動能放緩</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">S&amp;P 7,300 / 7,440</td>
+    </tr>
+    <tr>
+      <td style="padding:8px;">月線</td>
+      <td style="padding:8px;">S&amp;P 7,401.26</td>
+      <td style="padding:8px;">11 月 -3.1%；年初至今 +8.1%</td>
+      <td style="padding:8px;">在 200 日線帶中段拉鋸</td>
+      <td style="padding:8px;">S&amp;P 7,324–7,440 帶</td>
+    </tr>
+  </table>
+
+  <h3 style="margin:16px 0 8px;font-size:16px;color:#ffffff;">🔭 四策略視角</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">順勢：</strong>指數還在 200 日線帶<strong style="color:#fbbf24;font-weight:700">中段</strong>，方向未定；順勢系統等收盤明確站上 <strong style="color:#fbbf24;font-weight:700">7,440</strong> 或跌破 <strong style="color:#fbbf24;font-weight:700">7,324</strong> 再表態。</li>
+    <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">均值回歸：</strong>VIX 從 35.89 跌到 <strong style="color:#fbbf24;font-weight:700">18.35</strong>，恐慌溢價已大幅回吐，「買恐慌」的均值回歸空間變小。</li>
+    <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">突破：</strong>Dow 連 7 漲、Nasdaq 走弱，是<strong style="color:#fbbf24;font-weight:700">輪動</strong>而非全面突破；若 SPY 站上 $740 且廣度維持，才算突破訊號成立。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>ADP 僅 <strong style="color:#fbbf24;font-weight:700">7.6 萬</strong>、10 月下修至 6.7 萬，但升息機率仍<strong style="color:#fbbf24;font-weight:700">逾 90%</strong>、50bp 機率升至約 10%——週五非農是 FOMC 前最後一塊拼圖。</li>
+  </ul>
+
+  <h3 style="margin:16px 0 8px;font-size:16px;color:#ffffff;">📰 美股新聞</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:6px;">S&amp;P 持平、Dow 連 7 漲、Nasdaq 跌 0.45%：國會領袖批評復任執行長黃仁勳作證閃爍其詞，Nvidia 再跌；油價續漲推升公債殖利率。🔗 <a href="https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-2-2026" style="color:#60a5fa;">AP / WTOP：美股主要指數 12/2 表現</a></li>
+    <li>費半 -2.59%、Macy's 因財測疲弱 <strong style="color:#fbbf24;font-weight:700">-15.44%</strong>，Amgen +3.41%、UnitedHealth +2.50% 撐盤；Brent <strong style="color:#fbbf24;font-weight:700">$95.43</strong>、WTI <strong style="color:#fbbf24;font-weight:700">$86.99</strong>。🔗 <a href="https://en.bloomingbit.io/feed/news/125750" style="color:#60a5fa;">Bloomingbit：美股漲跌互見、AI 反彈停頓</a></li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #6366f1;border-radius:8px;padding:12px 16px;margin-top:14px;">
+    <div style="font-weight:700;color:#a5b4fc;margin-bottom:6px;">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px;">
+      <li>指數持平不等於沒事，<strong style="color:#e2e8f0">市場廣度</strong>（上漲家數）常比指數本身更誠實。</li>
+      <li>VIX 回落讓<strong style="color:#e2e8f0">買賣價差</strong>收窄，波動低時交易成本通常較便宜。</li>
+      <li>在 200 日線帶裡來回進出最容易<strong style="color:#e2e8f0">被雙巴</strong>，手續費和滑價會一起累積。</li>
+      <li>FOMC 前一週的事件日，<strong style="color:#e2e8f0">跳空</strong>是停損單最大的隱形成本。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== Strategy Learning ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <div style="display:inline-block;background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px;">📖 今日策略學習</div>
+  <h2 style="margin:12px 0 6px;font-size:19px;color:#ffffff;">交易成本、滑價與頻率的權衡</h2>
+  <p style="margin:0 0 10px;"><strong style="color:#e2e8f0">為什麼今天學這個：</strong>BTC 在 <strong style="color:#fbbf24;font-weight:700">$59.5K–$61.5K</strong> 之間反覆拉扯，現貨成交量又少了 <strong style="color:#fbbf24;font-weight:700">23.75%</strong>；美股則在 200 日線帶裡原地踏步。這種「方向不明、量能變薄」的盤，最容易讓人頻繁進出——而每一次進出都在付費。</p>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff;">核心概念</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">總成本</strong>＝手續費＋買賣價差的一半＋滑價＋（合約）資金費率。</li>
+    <li style="margin-bottom:5px;">成本是<strong style="color:#e2e8f0">確定的</strong>，優勢是機率的；交易越頻繁，確定的那項越大。</li>
+    <li style="margin-bottom:5px;">每筆預期獲利要大於<strong style="color:#e2e8f0">來回成本</strong>數倍，否則勝率再高也是白忙。</li>
+    <li><strong style="color:#e2e8f0">交易門檻</strong>：訊號變化太小就不調整，少交易常比預測更準更有用。</li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #8b5cf6;border-radius:8px;padding:14px 16px;margin-top:14px;">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:6px;">🧪 情境演練：用今天的 BTC 算一次帳</div>
+    <p style="margin:0 0 8px;">假設（費率為示意值，非任何交易所報價）：每邊手續費 <strong style="color:#fbbf24;font-weight:700">0.10%</strong>＋薄量滑價 <strong style="color:#fbbf24;font-weight:700">0.05%</strong>，一次來回約 <strong style="color:#fbbf24;font-weight:700">0.30%</strong>，以 $59,817 計約 <strong style="color:#fbbf24;font-weight:700">$180</strong>。</p>
+    <ul style="margin:0;padding-left:20px;">
+      <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">短打型：</strong>在 $59.5K 撐、$60.5K 附近出，目標約 $1,000（≈1.7%），成本吃掉約 <strong style="color:#fbbf24;font-weight:700">18%</strong> 毛利；一天兩趟、一個月 20 天，就是 40 次 × 0.30% ≈ <strong style="color:#fbbf24;font-weight:700">12%</strong> 的部位價值。</li>
+      <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">波段型：</strong>若以 1 ATR（<strong style="color:#fbbf24;font-weight:700">$2,947</strong>）當停損、2 ATR 當目標，同樣 $180 成本只占目標約 <strong style="color:#fbbf24;font-weight:700">3%</strong>。</li>
+      <li style="margin-bottom:5px;"><strong style="color:#e2e8f0">永續多單：</strong>資金費率 0.0073%/8h，持有 10 天約 30 次 ≈ <strong style="color:#fbbf24;font-weight:700">0.22%</strong>，已接近一次現貨來回的成本。</li>
+      <li><strong style="color:#e2e8f0">結論：</strong>同樣看對方向，頻率決定成本占比；在震盪薄量盤，拉長週期比提高頻率更符合數學。</li>
+    </ul>
+  </div>
+
+  <div style="background:#252525;border-radius:8px;padding:14px 16px;margin-top:14px;">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:6px;">💡 今日研究速讀</div>
+    <p style="margin:0 0 8px;"><strong style="color:#e2e8f0">Where Trading Costs Belong in a Machine-Learning Portfolio</strong>（Out of Sample，12/1，經 Quantocracy 收錄）：研究用機器學習預測美股報酬（2000–2024），發現最準的預測集中在<strong style="color:#fbbf24;font-weight:700">流動性最差</strong>的股票。以 $5 億資金、依預測比例持股，扣成本前 Sharpe <strong style="color:#fbbf24;font-weight:700">1.86</strong>，扣掉每月約 <strong style="color:#fbbf24;font-weight:700">219 bps</strong> 成本後變成 <strong style="color:#fbbf24;font-weight:700">-0.38</strong>。</p>
+    <p style="margin:0 0 8px;">改成按流動性加權＋「預測變動要超過半個買賣價差才調倉」後，月成本降到 <strong style="color:#fbbf24;font-weight:700">33 bps</strong>、週轉率 20%，扣成本後 Sharpe 回到 <strong style="color:#fbbf24;font-weight:700">0.42</strong>。白話說：改善績效的不是更聰明的模型，而是<strong style="color:#fbbf24;font-weight:700">少做不必要的交易</strong>。</p>
+    <p style="margin:0;">🔗 <a href="https://danielebianchi.substack.com/p/where-trading-costs-belong-in-a-machine" style="color:#60a5fa;">原文：Where Trading Costs Belong in a Machine-Learning Portfolio</a></p>
+  </div>
+</div>
+
+<!-- ===== Discipline ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <div style="display:inline-block;background:linear-gradient(135deg,#10b981,#06b6d4);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px;">🧭 今日交易紀律提醒｜週四：交易日誌</div>
+  <blockquote style="margin:14px 0;padding:10px 16px;border-left:3px solid #10b981;background:#252525;border-radius:8px;color:#e2e8f0;font-size:16px;">
+    「日誌裡每筆單都要寫三個價格：計畫價、成交價、扣費後淨值。看不到滑價的日誌，只是在幫你美化績效。」
+  </blockquote>
+  <p style="margin:0;"><strong style="color:#e2e8f0">應用情境：</strong>今天 BTC 在 <strong style="color:#fbbf24;font-weight:700">$60K</strong> 上下來回，若你計畫在 $59,500 進場、實際市價單成交在 $59,620，日誌就記下 <strong style="color:#fbbf24;font-weight:700">$120 滑價</strong>與手續費。月底加總一次「成本欄」，再對照「毛損益欄」——多數人第一次算完，才發現自己最大的對手不是市場，而是交易頻率。</p>
+</div>
+
+<!-- ===== Reflection ===== -->
+<div style="background:linear-gradient(135deg,#10b981,#06b6d4);padding:1px;border-radius:12px;margin-bottom:16px;">
+  <div style="background:#1a1a1a;border-radius:11px;padding:18px;">
+    <h2 style="margin:0 0 10px;font-size:18px;color:#ffffff;">💭 今日反思</h2>
+    <ul style="margin:0;padding-left:20px;">
+      <li style="margin-bottom:6px;">我上個月的交易總成本（手續費＋滑價＋資金費率）占毛損益的幾成？我真的算過嗎？</li>
+      <li style="margin-bottom:6px;">BTC 在 $59.5K–$61.5K 震盪時，我有沒有因為「想做點什麼」而多出幾筆計畫外的單？</li>
+      <li>我的系統有沒有「訊號變化太小就不動」的門檻？如果沒有，該設在哪裡？</li>
+    </ul>
+    <p style="margin:12px 0 0;font-size:12.5px;color:#9ca3af;">挑一題寫進交易日誌，這就是今天的功課。</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<div style="text-align:center;font-size:12px;color:#6b7280;padding:14px 8px 24px;line-height:1.6;">
+  <p style="margin:0 0 6px;">資料截止：BTC 價格 Fortune（12/2 6:45 a.m. ET）、TradingNews（12/2 12:03 PM ET）、Bitcoin Magazine（12/2）；美股收盤 AP/WTOP（12/2 收盤）、Bloomingbit（12/2）；SPY/QQQ 12/1 收盤 Benzinga；研究速讀 Out of Sample（12/1）。</p>
+  <p style="margin:0 0 6px;">免責聲明：本電子報內容僅供個人學習與交易紀律訓練，所有點位與情境皆為教學演練，不構成任何投資建議或買賣邀約。加密貨幣與股票投資具高度風險，可能損失全部本金，請自行判斷並承擔風險。</p>
+  <p style="margin:0 0 6px;">本報為 Darren 的個人學習報。</p>
+  <p style="margin:0;">本信件由 AI 自動生成。</p>
+</div>
+
+</div>
+</body>
+</html>
