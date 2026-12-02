@@ -1625,3 +1625,21 @@
 {"date": "2026-12-02", "title": "主軸：從「測過很多次」到「證明每一種情況」——自動推理/形式證明成為 agent 的護欄與審查員（AWS Greenlight＋Project C2＋Anthropic 格子密碼論文驗證瓶頸；可證明正確性/形式方法 facet）"}
 {"date": "2026-12-02", "title": "概念：形式驗證（Formal Verification）——證明所有輸入與執行順序都符合規格，只保證符合規格不保證規格寫對"}
 {"date": "2026-12-02", "title": "半導體專區：IC 製造｜蝕刻製程模擬的 AI 代理模型：電漿預測與蝕刻輪廓加速（NVIDIA PhysicsNeMo／Lam SEMulator3D NanoVDB 規劃中／arXiv 2409.12925 感測器→蝕刻率分佈，背景）"}
+{"date": "2026-12-03", "title": "AWS Ops Agent 程式變更風險分析 GA：部署前檢查告警/IAM 政策/資料流，PR 自動觸發、分支分級（靜態 vs 驗證測試），2027/2/2 前免費（12/2）"}
+{"date": "2026-12-03", "title": "AWS Continuum 持續滲透測試（CI/CD 部署時跑）＋STRIDE 威脅建模 GA，15 區（12/1）"}
+{"date": "2026-12-03", "title": "AWS Assurance GA：AI 持續合規監控，15+ 框架 4,000+ 控制、600+ 資源類型含 AgentCore agent、MCP 伺服器、60 天試用（12/1）"}
+{"date": "2026-12-03", "title": "AWS Ops Agent 指揮式緩解計畫：人定可執行動作、逐一核准、執行後驗證（12/2）"}
+{"date": "2026-12-03", "title": "VeriPower：coding agent 晶片前端螺旋式設計與檢查同步，3 任務 2 個完整驗收 vs 單獨 0、Coral-NPU 12/19 vs 6/19（arXiv 2612.01084）"}
+{"date": "2026-12-03", "title": "Aurora PostgreSQL 資料庫分支預覽：每個開發者/agent/PR 一份 copy-on-write 生產資料分支，PG17+（12/2）"}
+{"date": "2026-12-03", "title": "RTLuminate：參考波形挖斷言＋小模型翻譯失敗回饋修 RTL，VerilogEval-Human v2 最多 +34.6pp、RTLLM v2.1 +22.0pp（arXiv 2611.41490）"}
+{"date": "2026-12-03", "title": "Beyond Equivalence：任務層級驗證合約讓 LLM agent RTL 優化面積×時間降 82% vs 等價 62%，能耗導向省 28%（arXiv 2612.01783，NeurIPS 2026 AI for Chip Design）"}
+{"date": "2026-12-03", "title": "Google Gemini 4 Live／Live Translate：首段語音 0.39 秒、Tau Voice v2 79.6%、主動視訊、70+ 語言 2 秒內翻譯（12/2）"}
+{"date": "2026-12-03", "title": "🔄 OpenAI dots 擴大到 ChatGPT Plus：GPT-6.2 Sol、寄訊/購物前核准、沙箱外指令獨立模型審查（系統卡 12/2）"}
+{"date": "2026-12-03", "title": "GitHub AI 用量 REST API 依模型拆 6 種 token（含快取讀寫），自 12/1 累積（12/2）"}
+{"date": "2026-12-03", "title": "AWS AI Factories 在客戶資料中心提供 Claude 與 OpenAI 模型（Bedrock API、Nitro 零營運存取，12/2）"}
+{"date": "2026-12-03", "title": "Ai2 MolmoWeb 2 開源網頁 agent 4B–27B，Online-Mind2Web 75.3%、拒絕率 95.5%（12/2）"}
+{"date": "2026-12-03", "title": "SDCoder：14B 本地 SDC 時序約束生成，SFT＋GRPO（OpenSTA 獎勵）＋弱類型補訓，SDCBench-X 87/100、少見類型 39/40（arXiv 2611.39330）"}
+{"date": "2026-12-03", "title": "EvoPath：SRAM 電晶體級時序簽核 false path 辨識 agent，每條例外附 SAT/SPICE 證據，12 個 SRAM（arXiv 2611.39308，DATE 2027）"}
+{"date": "2026-12-03", "title": "主軸：檢查不再排在最後一關——從定期體檢變成跟著每次改動觸發、依風險分級（AWS Ops Agent 變更風險分析＋Continuum 持續滲透測試＋Assurance 持續合規＋VeriPower 螺旋式晶片前端；檢查頻率/觸發節奏 facet）"}
+{"date": "2026-12-03", "title": "概念：左移（Shift-Left）——把檢查移到流程早期，不是取消後段，需依風險分級"}
+{"date": "2026-12-03", "title": "半導體專區：IC 設計｜SDC 時序約束的 AI 生成：從跑得過到約束狀態比對（SDCoder arXiv 2611.39330＋EvoPath SAT/SPICE 證據，近期研究）"}
