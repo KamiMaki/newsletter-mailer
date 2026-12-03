@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>企鵝的AI交易策略學習報 2026-12-04</title></head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#d4d4d8;">
+<div style="max-width:650px;margin:0 auto;padding:16px;">
+
+<!-- Header -->
+<div style="background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:14px;padding:26px 22px;text-align:center;">
+  <div style="font-size:13px;color:#fff7ed;letter-spacing:2px;">🐧 企鵝的AI交易策略學習報</div>
+  <h1 style="margin:6px 0 4px;font-size:24px;color:#ffffff;">BTC × 美股大盤｜每日策略學習</h1>
+  <div style="font-size:14px;color:#fff7ed;">2026-12-04（週五）｜今日課綱：均值回歸的進出場設計</div>
+</div>
+
+<!-- Disclaimer banner -->
+<div style="margin:14px 0;padding:10px 14px;border:1px solid #f59e0b;border-radius:10px;background:#1a1a1a;color:#f59e0b;font-size:13px;">
+  ⚠️ 本報為個人交易學習筆記，所有點位皆為「情境演練」，不構成任何投資建議。
+</div>
+
+<!-- Overview -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <h2 style="margin:0 0 10px;font-size:19px;color:#ffffff;">⚡ 今日總覽</h2>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:6px;">美國 NSA 呼籲加速改用「抗量子」加密，BTC 12/3 <strong style="color:#fbbf24;font-weight:700">單日重挫約 9–12%</strong>，盤中探 <strong style="color:#fbbf24;font-weight:700">約 $50.7K</strong>、為 <strong style="color:#fbbf24;font-weight:700">2024 年 8 月以來最低</strong>；全網清算約 <strong style="color:#fbbf24;font-weight:700">$18–27 億</strong>，日線 RSI <strong style="color:#fbbf24;font-weight:700">跌破 20</strong>。</li>
+    <li style="margin-bottom:6px;">美股反而很冷靜：S&amp;P 500 收 <strong style="color:#fbbf24;font-weight:700">7,405.98（+0.06%）</strong>、Nasdaq <strong style="color:#fbbf24;font-weight:700">24,773.02（+0.34%）</strong>、Dow <strong style="color:#fbbf24;font-weight:700">-0.20%</strong>；VIX <strong style="color:#fbbf24;font-weight:700">18.46</strong> 幾乎不動，但 Strategy（MSTR）<strong style="color:#fbbf24;font-weight:700">-12.94%</strong>。</li>
+    <li style="margin-bottom:6px;">今晚 21:30（台北）公布 11 月非農，市場預估 <strong style="color:#fbbf24;font-weight:700">8–9.2 萬人</strong>、失業率 <strong style="color:#fbbf24;font-weight:700">4.1%</strong>；10 年期殖利率 <strong style="color:#fbbf24;font-weight:700">5.08%</strong>，12/9 升息一碼機率約 <strong style="color:#fbbf24;font-weight:700">95%</strong>。</li>
+    <li>📖 今日學習：<strong style="color:#e2e8f0">均值回歸的進出場設計</strong>——RSI 跌破 20 很「便宜」，但便宜不等於訊號，進場、出場與失效條件要先寫好。</li>
+  </ul>
+</div>
+
+<!-- ===== BTC ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <div style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px;">₿ BTC 區塊</div>
+  <p style="margin:12px 0;">Fortune 12/3 早上 6:45（美東）報價 <strong style="color:#fbbf24;font-weight:700">$52,877</strong>，比前一天早上<strong style="color:#fbbf24;font-weight:700">少了 $6,940.94（約 -11.6%）</strong>；美股收盤時 Yahoo 顯示約 <strong style="color:#fbbf24;font-weight:700">$53,755（-9.10%）</strong>，盤中一度<strong style="color:#fbbf24;font-weight:700">跌破 $51K</strong>（多家報導低點約 $50,713）。導火線是 NSA 週三呼籲國安系統加速轉向抗量子加密，加上 Cloudflare 執行長提醒 RSA／橢圓曲線加密都應視為有風險——市場把它解讀成比特幣簽章安全的疑慮。Bernstein 則指出目前並不存在能破解的量子電腦，Saylor、CZ 也出面安撫。</p>
+  <p style="margin:12px 0;">技術面：價格遠<strong style="color:#fbbf24;font-weight:700">低於 20 日線約 $61,570</strong> 與 <strong style="color:#fbbf24;font-weight:700">200 日線約 $71,300</strong>（距 200 日線約 -25%），趨勢判斷仍是<strong style="color:#fbbf24;font-weight:700">空頭加速</strong>。日線 RSI 各家讀數 <strong style="color:#fbbf24;font-weight:700">17–25</strong>（RSI 像「速度計」，低於 30 代表短期跌太快；低於 20 是極端超賣，但速度計破表不代表車會馬上停）。</p>
+
+  <table style="width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0;">
+    <tr style="background:#252525;color:#fbbf24;">
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">區間</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">當前價</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">變動%</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">趨勢方向</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">關鍵點位</th>
+    </tr>
+    <tr>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">日線</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">約 $53,755</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">-9.1%～-11.6%（依時點）</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">恐慌性下殺、極端超賣</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">撐 $50.7K（盤中低）/ 壓 $56K</td>
+    </tr>
+    <tr>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">週線</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">約 $53.8K</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">約 -11%（11/26 約 $60.5K）</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">跌破 $55K–$62K 區間下緣</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">撐 $50K / 壓 $60K</td>
+    </tr>
+    <tr>
+      <td style="padding:8px;">月線</td>
+      <td style="padding:8px;">約 $53.8K</td>
+      <td style="padding:8px;">11 月約 -22%；自 11 月初約 $77.85K 計約 -31%</td>
+      <td style="padding:8px;">空頭，低於 200 日線約 25%</td>
+      <td style="padding:8px;">撐 $50K / 壓 $61.5K（20 日線）</td>
+    </tr>
+  </table>
+
+  <h3 style="margin:16px 0 8px;font-size:16px;color:#ffffff;">🧭 四策略視角</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:6px;"><strong style="color:#e2e8f0">順勢：</strong>三條均線全在頭上且距離拉大，順勢者的劇本只有「空方未失效」，反彈到 <strong style="color:#fbbf24;font-weight:700">$60K–$61.5K</strong> 才是檢驗區。</li>
+    <li style="margin-bottom:6px;"><strong style="color:#e2e8f0">均值回歸：</strong>RSI <strong style="color:#fbbf24;font-weight:700">低於 20</strong> 是教科書的超賣，但經典規則要求價格在 200 日線之上——今天這個濾網<strong style="color:#fbbf24;font-weight:700">不成立</strong>。</li>
+    <li style="margin-bottom:6px;"><strong style="color:#e2e8f0">突破：</strong>向下突破 <strong style="color:#fbbf24;font-weight:700">$55K</strong> 區間下緣已發生；若之後收盤站回 $56K 之上，才可能是假突破的情境。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>殖利率 <strong style="color:#fbbf24;font-weight:700">5.08%</strong>＋升息預期＋量子安全的敘事衝擊，同時壓在風險資產上，週末流動性更薄。</li>
+  </ul>
+
+  <h3 style="margin:16px 0 8px;font-size:16px;color:#ffffff;">📰 加密圈新聞</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:6px;">NSA 抗量子加密警示引爆拋售，四個中本聰時代的休眠錢包各移動 50 BTC；抗量子題材幣 QRL 單日約 <strong style="color:#fbbf24;font-weight:700">+50%</strong>。🔗 <a href="https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead" style="color:#60a5fa;">CoinDesk</a></li>
+    <li>崩跌前一天的 12/2，現貨 BTC ETF 其實<strong style="color:#fbbf24;font-weight:700">淨流入 $1.902 億</strong>（IBIT +$2.215 億），終結 10 日連續流出；12 月至今合計 <strong style="color:#fbbf24;font-weight:700">-$1.242 億</strong>。🔗 <a href="https://www.tftc.io/bitcoin-etf-flows/december-2026" style="color:#60a5fa;">TFTC ETF Flows</a></li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #f59e0b;border-radius:8px;padding:12px 16px;margin-top:16px;">
+    <div style="font-weight:700;color:#fbbf24;margin-bottom:6px;">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px;">
+      <li><strong style="color:#e2e8f0">極端超賣</strong>描述的是速度，不是方向；空頭裡超賣可以持續很多天。</li>
+      <li>新聞型崩跌的<strong style="color:#e2e8f0">清算連鎖</strong>常讓低點超跌，停損別貼在整數關卡下。</li>
+      <li>ETF 前一天才轉正，隔天就崩——<strong style="color:#e2e8f0">單日資金流</strong>不是護身符。</li>
+      <li>敘事衝擊（量子安全）沒有歷史樣本，<strong style="color:#e2e8f0">部位要比平常小</strong>才扛得住未知。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== US Stocks ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <div style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px;">🇺🇸 美股大盤區塊</div>
+
+  <p style="margin:12px 0;"><strong style="color:#e2e8f0">SPY：</strong>收 <strong style="color:#fbbf24;font-weight:700">$739.27（+0.06%）</strong>，S&amp;P 500 收 <strong style="color:#fbbf24;font-weight:700">7,405.98</strong>，本週目前 <strong style="color:#fbbf24;font-weight:700">+1.5%</strong>。指數仍卡在先前報導的 <strong style="color:#fbbf24;font-weight:700">200 日線帶 7,324–7,440</strong> 之間（200 日線＝過去約 10 個月的平均成本，常被視為多空分水嶺），屬於<strong style="color:#fbbf24;font-weight:700">均線帶內盤整</strong>。</p>
+  <p style="margin:12px 0;"><strong style="color:#e2e8f0">QQQ：</strong>收 <strong style="color:#fbbf24;font-weight:700">$672.16</strong>（MarketAlleys 報 +0.89%，Nasdaq 指數 +0.34%，兩者差距請以券商資料為準）。Nvidia 黃仁勳參院聽證後股價收 <strong style="color:#fbbf24;font-weight:700">$150.48（-0.82%）</strong>，盤中曾跌約 1.5%，科技股<strong style="color:#fbbf24;font-weight:700">震盪但未破底</strong>。</p>
+  <p style="margin:12px 0;"><strong style="color:#e2e8f0">VIX：</strong><strong style="color:#fbbf24;font-weight:700">18.46（+0.44%）</strong>，盤中一度 19.43。VIX 是 S&amp;P 選擇權隱含的「未來 30 天預期波動」，20 以下通常代表市場不太緊張——BTC 崩了 10%，美股恐慌指數幾乎沒動，說明<strong style="color:#fbbf24;font-weight:700">這次是加密圈自己的事件</strong>。</p>
+
+  <table style="width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0;">
+    <tr style="background:#252525;color:#a5b4fc;">
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">區間</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">當前價</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">變動%</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">趨勢方向</th>
+      <th style="padding:8px;text-align:left;border-bottom:1px solid #333;">關鍵點位</th>
+    </tr>
+    <tr>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">日線</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">SPY $739.27 / QQQ $672.16</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">+0.06% / +0.89%</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">持平、窄幅</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">SPY 撐 $730 / 壓 $745</td>
+    </tr>
+    <tr>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">週線</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">S&amp;P 7,405.98</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">+1.5%（SPY 11/27 收 $728.32）</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">連兩週反彈</td>
+      <td style="padding:8px;border-bottom:1px solid #2a2a2a;">S&amp;P 撐 7,300 / 壓 7,440</td>
+    </tr>
+    <tr>
+      <td style="padding:8px;">月線</td>
+      <td style="padding:8px;">S&amp;P 7,405.98</td>
+      <td style="padding:8px;">11 月 -3.1%；年初至今 +8.2%</td>
+      <td style="padding:8px;">200 日線帶內拉鋸</td>
+      <td style="padding:8px;">50 日線：資料不足，今日略過</td>
+    </tr>
+  </table>
+  <p style="margin:6px 0 12px;font-size:13px;color:#9ca3af;">VIX：18.46，盤中高 19.43；仍低於 20 的「平靜區」。</p>
+
+  <h3 style="margin:16px 0 8px;font-size:16px;color:#ffffff;">🧭 四策略視角</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:6px;"><strong style="color:#e2e8f0">順勢：</strong>指數在 200 日線帶內，趨勢者的訊號是「等收盤<strong style="color:#fbbf24;font-weight:700">站上 7,440</strong> 或跌破 7,324」再表態。</li>
+    <li style="margin-bottom:6px;"><strong style="color:#e2e8f0">均值回歸：</strong>11/25 的「10 天跌 9 天」洗盤訊號後，S&amp;P 從 7,182.78 回到 7,405.98，<strong style="color:#fbbf24;font-weight:700">約 +3.1%</strong>，回歸已走了一段。</li>
+    <li style="margin-bottom:6px;"><strong style="color:#e2e8f0">突破：</strong>連續數日在 7,400 附近窄幅收斂，非農是最可能的<strong style="color:#fbbf24;font-weight:700">區間突破觸發器</strong>。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>10 年期 <strong style="color:#fbbf24;font-weight:700">5.08%</strong>、WTI 跌 <strong style="color:#fbbf24;font-weight:700">3.01% 至 $84.37</strong>；非農若過熱，升息一碼外的「續升」預期會被重新定價。</li>
+  </ul>
+
+  <h3 style="margin:16px 0 8px;font-size:16px;color:#ffffff;">📰 美股新聞</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:6px;">黃仁勳參院銀行委員會聽證，議員指其閉門作證時承認部分晶片流向中國；Nvidia 盤中 -1.5% 後收斂至 <strong style="color:#fbbf24;font-weight:700">-0.82%</strong>。🔗 <a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html" style="color:#60a5fa;">Yahoo Finance</a></li>
+    <li>11 月非農今晚公布：FactSet 預估 <strong style="color:#fbbf24;font-weight:700">9 萬</strong>、Dow Jones 約 8.6 萬，ADP 僅 7.6 萬；期貨隱含 12/9 升息一碼約 <strong style="color:#fbbf24;font-weight:700">95%</strong>。🔗 <a href="https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring" style="color:#60a5fa;">Morningstar</a></li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #6366f1;border-radius:8px;padding:12px 16px;margin-top:16px;">
+    <div style="font-weight:700;color:#a5b4fc;margin-bottom:6px;">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px;">
+      <li>BTC 崩、VIX 不動：先分辨<strong style="color:#e2e8f0">系統性</strong>還是<strong style="color:#e2e8f0">局部</strong>事件，再決定要不要全面降風險。</li>
+      <li>MSTR -12.94% 是 BTC 的<strong style="color:#e2e8f0">槓桿代理</strong>，美股帳戶裡也藏著加密曝險。</li>
+      <li>均值回歸已走完一段，<strong style="color:#e2e8f0">出場條件</strong>比進場更該先檢查。</li>
+      <li>非農前在 200 日線帶內加碼，等於把<strong style="color:#e2e8f0">事件跳空</strong>當成免費的。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== Strategy Learning ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <div style="display:inline-block;background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px;">📖 今日策略學習</div>
+  <h2 style="margin:12px 0 6px;font-size:19px;color:#ffffff;">均值回歸的進出場設計</h2>
+  <p style="margin:0 0 12px;"><strong style="color:#c4b5fd">為什麼今天學這個：</strong>BTC 一天跌 10%、RSI <strong style="color:#fbbf24;font-weight:700">跌破 20</strong>，是所有「抄底」直覺最強烈的時刻；而 S&amp;P 剛好示範了另一面——洗盤訊號後回歸 <strong style="color:#fbbf24;font-weight:700">約 3%</strong>。同一個工具，在兩個市場的答案完全不同，差別就在進出場規則有沒有寫清楚。</p>
+
+  <h3 style="margin:12px 0 8px;font-size:16px;color:#ffffff;">核心概念</h3>
+  <ul style="margin:0;padding-left:20px;">
+    <li style="margin-bottom:6px;"><strong style="color:#e2e8f0">進場三件套：</strong>偏離程度（RSI/距均線）＋制度濾網（如價在 200 日線上）＋止跌確認。</li>
+    <li style="margin-bottom:6px;"><strong style="color:#e2e8f0">出場看「回到均值」：</strong>經典 RSI(2) 規則是收盤站回 5 日線就走，不貪趨勢段。</li>
+    <li style="margin-bottom:6px;"><strong style="color:#e2e8f0">時間停損：</strong>N 天沒回歸就出場，因為回歸沒發生本身就是「制度變了」的證據。</li>
+    <li><strong style="color:#e2e8f0">勝率高、尾巴肥：</strong>多數小賺、偶爾大賠，所以部位要用最壞情境算，不用勝率算。</li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #8b5cf6;border-radius:8px;padding:14px 16px;margin:16px 0;">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:6px;">🎯 情境演練（純教學，非操作建議）</div>
+    <p style="margin:0 0 8px;"><strong style="color:#e2e8f0">第一關：濾網。</strong>BTC 約 <strong style="color:#fbbf24;font-weight:700">$53.8K</strong>，200 日線約 <strong style="color:#fbbf24;font-weight:700">$71.3K</strong>——經典 Connors 規則（價在 200 日線上才做超賣）<strong style="color:#fbbf24;font-weight:700">不觸發</strong>。按規則，今天沒有均值回歸訊號；RSI 再低也一樣。</p>
+    <p style="margin:0 0 8px;"><strong style="color:#e2e8f0">若硬要演練「逆勢版」：</strong>規則需改成更嚴格的確認——例如「收盤重新站上 $55K（前一日跌破的區間下緣）」才算止跌。若以 $55K 為假設進場、失效點放在盤中低點下方 <strong style="color:#fbbf24;font-weight:700">$50.5K</strong>，風險 $4.5K；「均值」取 20 日線 <strong style="color:#fbbf24;font-weight:700">$61.5K</strong>，潛在空間 $6.5K，約 <strong style="color:#fbbf24;font-weight:700">1.4R</strong>。</p>
+    <p style="margin:0;"><strong style="color:#e2e8f0">時間停損：</strong>若 10 個交易日內沒回到 20 日線就出場。<strong style="color:#e2e8f0">部位：</strong>因為濾網不成立，演練中的風險額度只用平常的一半——這就是「逆制度做回歸」要付的代價。</p>
+  </div>
+
+  <div style="background:#252525;border-radius:8px;padding:14px 16px;">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:6px;">💡 今日研究速讀</div>
+    <p style="margin:0 0 8px;">《Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration》（arXiv 2612.02302，12/1）用事先登記、不調參數的方式測試散戶常用的圖表腳本。最貼近今天主題的發現：「上升回歸通道、在下軌買進」這條典型均值回歸規則，<strong style="color:#fbbf24;font-weight:700">通過全部 9 道發現期檢驗</strong>，到了驗證期卻<strong style="color:#fbbf24;font-weight:700">每個交易時段虧 22 bps</strong>，而且所有圖形規則都輸給單純持有。白話：回歸規則在樣本內看起來最漂亮，也最容易在樣本外失靈——濾網與時間停損就是為這種失靈準備的保險。</p>
+    <p style="margin:0;">🔗 <a href="https://arxiv.org/abs/2612.02302" style="color:#60a5fa;">arXiv 原文</a>　｜　延伸閱讀：🔗 <a href="https://quantifiableedges.com/extraordinarily-strong-and-persistent-selling-suggests-possible-washout-and-intermediate-term-rally/" style="color:#60a5fa;">Quantifiable Edges：持續賣壓後的洗盤訊號（12 次中 11 次在 17 天後較高，樣本很小）</a></p>
+  </div>
+</div>
+
+<!-- ===== Discipline ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px;">
+  <div style="display:inline-block;background:linear-gradient(135deg,#10b981,#06b6d4);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px;">🛡️ 今日交易紀律提醒｜週五：週末風險管理</div>
+  <p style="margin:14px 0 8px;font-size:16px;color:#ffffff;">「抄底單過週末，先假設週一會再跳一個今天的跌幅；那個數字你能接受，這筆單才有資格留下。」</p>
+  <p style="margin:0;"><strong style="color:#e2e8f0">應用情境：</strong>BTC 週末照常 24 小時交易，但流動性比平日薄；今晚還有非農。若手上有任何超賣反彈的演練單，週五收工前做一件事：把它乘上 <strong style="color:#fbbf24;font-weight:700">-10%</strong>（約今天的單日跌幅），看帳戶總回撤會落在哪裡。超過自己的回撤門檻，就是部位太大，與方向判斷無關。</p>
+</div>
+
+<!-- ===== Reflection ===== -->
+<div style="background:linear-gradient(135deg,#10b981,#06b6d4);padding:1px;border-radius:12px;margin-bottom:16px;">
+  <div style="background:#1a1a1a;border-radius:11px;padding:18px;">
+    <h2 style="margin:0 0 10px;font-size:18px;color:#ffffff;">💭 今日反思</h2>
+    <ul style="margin:0;padding-left:20px;">
+      <li style="margin-bottom:6px;">看到 BTC RSI 跌破 20 時，我第一個念頭是「便宜」還是「我的規則說什麼」？</li>
+      <li style="margin-bottom:6px;">我的均值回歸規則裡有沒有「制度濾網」與「時間停損」？如果沒有，我其實是在做哪一種交易？</li>
+      <li>我的美股帳戶裡，有多少部位（如 MSTR、COIN）其實是 BTC 曝險換了包裝？</li>
+    </ul>
+    <p style="margin:12px 0 0;font-size:12.5px;color:#9ca3af;">挑一題寫進交易日誌，這就是今天的功課。</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<div style="text-align:center;font-size:12px;color:#6b7280;padding:14px 8px 24px;line-height:1.6;">
+  <p style="margin:0 0 6px;">資料截止：BTC 價格 Fortune（12/3 6:45 a.m. ET）、Yahoo Finance 行情列（12/3 美股收盤後）、CoinDesk（12/3 7:38 a.m. ET）；清算與 RSI 綜合 DailyCoin/CoinGlass、FX Leaders、Bitcoin.com（12/3）；ETF 資金流 TFTC/SoSoValue（12/2）；美股收盤 AP（12/3 收盤）；SPY/QQQ MarketAlleys（12/3 21:00 UTC）；10 年期、VIX、WTI 取自 Yahoo Finance（12/3）；非農預估 Morningstar/Newsquawk（12/3）；研究速讀 arXiv（12/1）。</p>
+  <p style="margin:0 0 6px;">免責聲明：本電子報內容僅供個人學習與交易紀律訓練，所有點位與情境皆為教學演練，不構成任何投資建議或買賣邀約。加密貨幣與股票投資具高度風險，可能損失全部本金，請自行判斷並承擔風險。</p>
+  <p style="margin:0 0 6px;">本報為 Darren 的個人學習報。</p>
+  <p style="margin:0;">本信件由 AI 自動生成。</p>
+</div>
+
+</div>
+</body>
+</html>
