@@ -1643,3 +1643,19 @@
 {"date": "2026-12-03", "title": "主軸：檢查不再排在最後一關——從定期體檢變成跟著每次改動觸發、依風險分級（AWS Ops Agent 變更風險分析＋Continuum 持續滲透測試＋Assurance 持續合規＋VeriPower 螺旋式晶片前端；檢查頻率/觸發節奏 facet）"}
 {"date": "2026-12-03", "title": "概念：左移（Shift-Left）——把檢查移到流程早期，不是取消後段，需依風險分級"}
 {"date": "2026-12-03", "title": "半導體專區：IC 設計｜SDC 時序約束的 AI 生成：從跑得過到約束狀態比對（SDCoder arXiv 2611.39330＋EvoPath SAT/SPICE 證據，近期研究）"}
+{"date": "2026-12-04", "title": "NSA 建議立即轉向後量子密碼：前沿 AI 公司揭露影響現行加密的新發現，ONCD/NSA/CISA 聯合聲明「無立即且廣泛威脅」（12/2）"}
+{"date": "2026-12-04", "title": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯合聲明支持 NIST PQC 遷移（12/2）"}
+{"date": "2026-12-04", "title": "英國 NCSC：高價值組織 2031/1/1 前完成最優先 PQC 遷移（12/2）"}
+{"date": "2026-12-04", "title": "Cloudflare Project Quantum Leap：全面後量子期限 2029→2027，73% 瀏覽器連線已 PQ 加密，2027 Q1 發 MTC 憑證（12/3）"}
+{"date": "2026-12-04", "title": "GitHub SHA-256 Git 儲存庫公開預覽：建立後不可改、物件 ID 64 字元、需 Git 2.30+（12/3）"}
+{"date": "2026-12-04", "title": "AWS MadPot：AI 系統漏洞利用 Q1→Q3 增 800%、新感測器首次遭攻擊中位數 107 分鐘、自主 agent 12.7 分鐘 94 動作（12/3）"}
+{"date": "2026-12-04", "title": "GitHub Copilot 新增 17 個 MCP 連接器（Azure DevOps、Trello、Cypress 等）公開預覽（12/3）"}
+{"date": "2026-12-04", "title": "Ai2 Molmo 3 開源 4B/8B 視覺語言模型：3D 理解、深度、跨視角對應（12/3）"}
+{"date": "2026-12-04", "title": "阿里雲 Qoder Serverless Harness：雲端 agent 每天 2,000 萬任務、沙箱成本約常駐 1%（12/2）"}
+{"date": "2026-12-04", "title": "ServiceNow EVA-Bench 多語版：9 語、正確性平均比英文低 17 分、日文低 35 分（12/2）"}
+{"date": "2026-12-04", "title": "NVIDIA 能效報告：FY26 範疇一二排放較 FY23 降約 85%、退出 SBTi（12/3）"}
+{"date": "2026-12-04", "title": "GitHub Actions 12/2 起預設封鎖受影響公開 repo 的 pull_request_target"}
+{"date": "2026-12-04", "title": "TSUMIKI：本地開源 LLM 在晶圓廠防火牆內做類比佈局，寫佈局意圖程式＋確定性編譯器＋獨立驗證器，155/164、65nm 18/32、16nm 11/32（arXiv 2612.03056）"}
+{"date": "2026-12-04", "title": "主軸：換鎖不再等量子電腦——AI 解開數學難題，NSA 與 8 家大廠同日呼籲立即改用後量子密碼（NSA 建議＋產業聯署＋NCSC＋Cloudflare 2027＋GitHub SHA-256；加密遷移/演算法換代時程 facet）"}
+{"date": "2026-12-04", "title": "概念：密碼敏捷性（Crypto Agility）——不大改架構即可更換加密/雜湊演算法，選項越多不等於越敏捷"}
+{"date": "2026-12-04", "title": "半導體專區：EDA 工具｜晶圓廠防火牆內的類比佈局：本地開源 LLM 寫佈局意圖＋確定性編譯器（TSUMIKI arXiv 2612.03056，近期研究）"}
