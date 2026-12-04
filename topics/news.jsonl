@@ -1659,3 +1659,17 @@
 {"date": "2026-12-04", "title": "主軸：換鎖不再等量子電腦——AI 解開數學難題，NSA 與 8 家大廠同日呼籲立即改用後量子密碼（NSA 建議＋產業聯署＋NCSC＋Cloudflare 2027＋GitHub SHA-256；加密遷移/演算法換代時程 facet）"}
 {"date": "2026-12-04", "title": "概念：密碼敏捷性（Crypto Agility）——不大改架構即可更換加密/雜湊演算法，選項越多不等於越敏捷"}
 {"date": "2026-12-04", "title": "半導體專區：EDA 工具｜晶圓廠防火牆內的類比佈局：本地開源 LLM 寫佈局意圖＋確定性編譯器（TSUMIKI arXiv 2612.03056，近期研究）"}
+{"date": "2026-12-05", "title": "Qwen4-35B-A3B（HF 部落格 12/4）：約 56B 總參數、每 token 啟動約 3.8B、256 專家、1M 上下文、Apache 2.0、H200 單請求約 330 tok/s"}
+{"date": "2026-12-05", "title": "Google MedGemma 2（12/3）：26B MoE 推論啟動 4B＋E4B 手機/筆電離線版"}
+{"date": "2026-12-05", "title": "Multiverse Ash（12/4）：π0.5 壓縮 3.62B→1.51B（−58%），8GB Jetson Orin Nano 約 2.9GB、230 ms，RoboLab 41.8% vs 30.6%"}
+{"date": "2026-12-05", "title": "llama.cpp v1.1.1（12/4）：Qwen4-35B-A3B／MiniCPM5 MoE 支援、ggml v1.2.0 FP8/NVFP4"}
+{"date": "2026-12-05", "title": "Mistral Crash Dynamics（Crashtral，12/3）：29M/358M/1.5B 撞擊變形物理模型、秒級 vs FEA 最多 24 小時、開放權重 2027/1"}
+{"date": "2026-12-05", "title": "MAI Transcribe 2.5（12/3）：FLEURS 64 語 WER 4.5%、每小時 0.10 美元、一小時音訊不到 6 秒"}
+{"date": "2026-12-05", "title": "Anthropic 誘餌密鑰 honeytokens（12/3）：Siren 回放 1,294 次逃逸攔下 1,209 次約 93%、零誤報、Rust 開源"}
+{"date": "2026-12-05", "title": "VeilPRBench：16 套程式審查 agent 平均只擋 25.0% 藏漏洞 PR、最佳 55.2%（arXiv 2612.05271）"}
+{"date": "2026-12-05", "title": "GitHub Copilot 程式審查相依套件漏洞與授權掃描公開預覽（12/3）"}
+{"date": "2026-12-05", "title": "Gemini API system_input：對話中途改系統指示/增減工具不破快取，Gemini 4 公開預覽（12/3）"}
+{"date": "2026-12-05", "title": "OpenAI Agents SDK 1.0.0-alpha.3/alpha.4：改用 Codex harness、classic 模組、JSON Schema/MCP/A2A（12/2–12/4）"}
+{"date": "2026-12-05", "title": "主軸：強模型縮進現場的機器——MoE 稀疏啟動與壓縮讓「放不放得進你的機器、每次動用多少」成為新規格（Qwen4-35B-A3B＋MedGemma 2 E4B＋Ash π0.5 壓縮＋llama.cpp；邊緣/裝置端部署足跡 facet）"}
+{"date": "2026-12-05", "title": "概念：混合專家模型（MoE）——總參數決定記憶體、啟動參數決定運算，MoE 省算力不省記憶體"}
+{"date": "2026-12-05", "title": "半導體專區：IC 製造｜計算微影 OPC/ILT 的 GPU 加速與 AI 代理模型（NVIDIA/imec arXiv 2602.15036＋Siemens Calibre cuLitho＋LithoGRPO，背景）"}
