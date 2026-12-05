@@ -1673,3 +1673,18 @@
 {"date": "2026-12-05", "title": "主軸：強模型縮進現場的機器——MoE 稀疏啟動與壓縮讓「放不放得進你的機器、每次動用多少」成為新規格（Qwen4-35B-A3B＋MedGemma 2 E4B＋Ash π0.5 壓縮＋llama.cpp；邊緣/裝置端部署足跡 facet）"}
 {"date": "2026-12-05", "title": "概念：混合專家模型（MoE）——總參數決定記憶體、啟動參數決定運算，MoE 省算力不省記憶體"}
 {"date": "2026-12-05", "title": "半導體專區：IC 製造｜計算微影 OPC/ILT 的 GPU 加速與 AI 代理模型（NVIDIA/imec arXiv 2602.15036＋Siemens Calibre cuLitho＋LithoGRPO，背景）"}
+{"date": "2026-12-06", "title": "NVIDIA Tensor Flop Utilization（TFU）：5,480 萬 GPU 小時、LLM 訓練平均 17.2%、推論 5.8%，GB200 6,144 卡與 MFU 相關 0.98（12/4）"}
+{"date": "2026-12-06", "title": "NVIDIA NIM 調校：agent 搜尋執行設定，37 模型 58 組合吞吐幾何平均 1.39 倍、最高約 2 倍（Gemma 4 26B A4B／H200，12/4）"}
+{"date": "2026-12-06", "title": "Google Agent Anomaly Detection Token Misuse 偵測器：看 session 行為不看 token 數，召回 29%→76%、精確 94%→98%，Private Preview（12/3）"}
+{"date": "2026-12-06", "title": "GitHub Copilot usage metrics API 使用者報表新增 PR 活動（agent 建立/審查/合併數，12/4）"}
+{"date": "2026-12-06", "title": "NVIDIA Mokka 開源：CPU 節點模擬 GPU/SuperNIC 介面，硬體到貨前驗證 AI 工廠軟體堆疊，36→2,304 節點（12/3）"}
+{"date": "2026-12-06", "title": "GitHub repository 程式碼覆蓋率檢視公開預覽（Cobertura、30 天趨勢、目標值不擋合併，12/4）"}
+{"date": "2026-12-06", "title": "🔄 Anthropic×OpenAI 密碼學聯合聲明：未發表模型各自找到現行加密數學弱點、不影響 NIST PQC、自家遷移提前至 2027 上半年（12/5）"}
+{"date": "2026-12-06", "title": "Z.ai GLM 5.4 於 Amazon Bedrock GA：Loop Transformer 28 層跑兩輪、750B、1M context、128K 輸出（12/4）"}
+{"date": "2026-12-06", "title": "GitHub Copilot in VS Code 11 月版（v1.145–1.148）：Browser Use 預覽、Inbox 模式、聊天視窗、沙箱密碼提示（12/4）"}
+{"date": "2026-12-06", "title": "阿里雲 Qoder Forge 模式：需求→拆解→驗證修補→附證據交付（12/4）"}
+{"date": "2026-12-06", "title": "阿里雲開源《AI Agent 手冊》：智慧表面積（通用能力 vs 業務深度）、30 章（12/4）"}
+{"date": "2026-12-06", "title": "Physics-Grounded Graph Agents DRC 收斂：相依圖＋驗證經驗檢索＋相容修補組合，DAC26 DRC Benchmark DRV −91.0%（arXiv 2612.05220）"}
+{"date": "2026-12-06", "title": "主軸：儀表板上的 100% 在說謊——AI 算力改量真正有產出的那一份（NVIDIA TFU 17.2%＋NIM 只改設定 1.39 倍＋Google Token Misuse 行為偵測；有效利用率/浪費可觀測性 facet）"}
+{"date": "2026-12-06", "title": "概念：設備綜合效率（OEE）——可用率×性能率×良率，三因子相乘，衝高不等於健康"}
+{"date": "2026-12-06", "title": "半導體專區：EDA 工具｜DRC 收斂的多 agent 協同修復：違規相依圖＋驗證過修補經驗檢索＋相容修補組合（arXiv 2612.05220，近期研究）"}

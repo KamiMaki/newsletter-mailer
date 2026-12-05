@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企鵝的 AI 每日電子報🐧 2026-12-06</title>
+</head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#cbd5e1;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#0f0f0f;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:650px;width:100%;">
+
+<!-- Header -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:28px 24px;text-align:center;">
+<div style="font-size:24px;font-weight:800;color:#ffffff;">企鵝的 AI 每日電子報🐧</div>
+<div style="font-size:14px;color:#e0e7ff;margin-top:6px;">每日精選 AI 動態 · 讓你掌握未來</div>
+<div style="font-size:13px;color:#ffffff;margin-top:10px;font-weight:600;">2026-12-06（週日）</div>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 30 秒重點 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">⚡ 30 秒重點</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;">
+<li style="margin-bottom:8px;"><strong style="color:#ffffff;">今日主軸：儀表板上的「100% 使用中」不等於在做事。AI 圈開始改量「真正有產出的那一份」。</strong>NVIDIA 統計 5,480 萬 GPU 小時，發現 LLM 訓練平均只用到 GPU 張量運算峰值的 17.2%。</li>
+<li style="margin-bottom:8px;">同一批 GPU、同一個模型，<strong style="color:#a5b4fc">只改執行設定</strong>，NVIDIA NIM 量到 37 個模型的吞吐平均變成 1.39 倍。Google 則推出偵測器，<strong style="color:#a5b4fc">看 agent 的行為模式而不是 token 數</strong>，專抓空轉燒錢的 session。</li>
+<li style="margin-bottom:8px;">其他訊號：Anthropic 與 OpenAI 聯合聲明，旗下未發表模型各自找到現行密碼學的弱點，兩家把自家後量子遷移提前到 2027 上半年；GitHub 的 Copilot 指標開始逐人列出「agent 開的 PR 合併了幾個」；GLM 5.4 在 Amazon Bedrock 正式上線。</li>
+<li>對半導體工作者最相關的：晶圓廠早就用 <strong style="color:#a5b4fc">OEE（設備綜合效率）</strong>對付「機台開著卻沒產出」，AI 算力現在才開始補這門課。半導體專區介紹多個 agent 協同修 DRC 違規的新研究。</li>
+</ul>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 今天的主軸 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:13px;">
+<tr><td style="padding:22px;">
+<span style="display:inline-block;background:#312e81;color:#c7d2fe;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">🎯 今天的主軸</span>
+<div style="font-size:19px;font-weight:700;color:#ffffff;margin:12px 0 14px 0;line-height:1.5;">儀表板上的 100% 在說謊：AI 算力開始量「真正在做事的那一份」</div>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:14px;">▍共同變化</div>
+<p style="margin:6px 0;color:#cbd5e1;">想像產線上一台機台，燈號整天亮綠燈，但一半時間在等料、四分之一時間在跑測試片。說它「稼動率 100%」，帳面好看，卻沒說出實話。過去兩天三則消息講的是同一件事：GPU 和 agent 的世界也有這種綠燈。大家不再滿足於「有沒有在跑」，開始追問<strong style="color:#a5b4fc">跑的時候到底做了多少有用的事</strong>。</p>
+<p style="margin:6px 0;color:#cbd5e1;">第一則，NVIDIA 提出 <strong style="color:#a5b4fc">Tensor Flop Utilization（TFU，張量運算利用率）</strong>，衡量 GPU 的 Tensor Core 實際達到峰值吞吐的幾成。拿它掃過 5,480 萬 GPU 小時，一般 LLM 訓練平均只有 <strong style="color:#a5b4fc">17.2%</strong>，推論工作更只有 5.8%。表現好的 787 次訓練平均也才 32.3%。在一次 6,144 顆 GB200 的預訓練中，TFU 與應用程式自報的 MFU 平均差不到 1 個百分點，174 個工作的相關係數 0.98。</p>
+<p style="margin:6px 0;color:#cbd5e1;">🔗 <a href="https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/" style="color:#06b6d4;">閱讀原文</a>｜來源：NVIDIA Technical Blog（12/4）</p>
+<p style="margin:6px 0;color:#cbd5e1;">第二則，NVIDIA 說明 NIM 怎麼調出更高吞吐。條件固定：同權重、同精度、同 GPU 型號與數量、同 context 長度，<strong style="color:#a5b4fc">只換執行設定</strong>（KV cache 精度、批次、CUDA graph、推測解碼等）。做法是讓 AI agent 讀歷史 benchmark、提出假設，每輪最多試五個互不衝突的修改，候選設定必須守住平均 token 間隔 20 ms 並通過準確度驗證。結果是 37 個模型、58 種模型與 GPU 組合，吞吐幾何平均 <strong style="color:#a5b4fc">1.39 倍</strong>，最高約 2 倍（Gemma 4 26B A4B 跑在單張 H200）。也有模型只多了約 3%，因為預設值本來就貼近效率極限。</p>
+<p style="margin:6px 0;color:#cbd5e1;">🔗 <a href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/" style="color:#06b6d4;">閱讀原文</a>｜來源：NVIDIA Technical Blog（12/4）</p>
+<p style="margin:6px 0;color:#cbd5e1;">第三則把同樣的問題搬到 agent 層。Google 在 Agent Anomaly Detection 加入 <strong style="color:#a5b4fc">Token Misuse 偵測器</strong>，專抓失控輸出、反覆重新摘要、無止盡改寫這類「空轉 session」。它<strong style="color:#a5b4fc">看 session 的行為，不數 token 總量</strong>，所以不會誤傷正當的重度使用者。在模擬法律文件審閱的 A/B 測試中，失控浪費的召回率從 29% 提高到 76%，精確率從 94% 到 98%，對誠實的重度使用者零誤報。</p>
+<p style="margin:6px 0;color:#cbd5e1;">🔗 <a href="https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/" style="color:#06b6d4;">閱讀原文</a>｜來源：Google Developers Blog（12/3）</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:14px;">▍為什麼放在一起看</div>
+<p style="margin:6px 0;color:#cbd5e1;">三則都在把量測從「<strong style="color:#a5b4fc">忙不忙</strong>」換成「<strong style="color:#a5b4fc">產出多少</strong>」：TFU 量硬體層、NIM 調校處理執行層、Token Misuse 盯應用層。單看任何一則都像小工具更新，放在一起才看得出來：AI 基礎設施正在從「先求有」進入「求良率」的階段。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:14px;">▍過去 vs. 現在</div>
+<p style="margin:6px 0;color:#cbd5e1;"><strong style="color:#a5b4fc">過去：</strong>大多數儀表板顯示的「GPU utilization」，意思是這段時間 GPU 有沒有 kernel 在跑。只要有東西在跑，就算大半時間卡在搬資料，也能顯示接近 100%。agent 的帳單只看 token 總數，用得多就被當成浪費。<br><strong style="color:#a5b4fc">現在：</strong>TFU 只計 Tensor Core 真正在算的部分，NVIDIA 自己形容它是「比一般儀表板嚴格得多的標準」。token 的問題也從「用多少」變成「這一串呼叫像不像在原地打轉」。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:14px;">▍背後邏輯</div>
+<p style="margin:6px 0;color:#cbd5e1;">TFU 不需要在程式裡套 FLOPs 公式，只用既有的 DCGM 遙測（每 30 秒內取樣一次），把 tensor pipe 活躍度乘上「目前時脈 ÷ 參考時脈」。也就是說，<strong style="color:#a5b4fc">不必改任何人的訓練程式</strong>，就能替整個機隊排名。NVIDIA 給的經驗法則是：訓練工作的 TFU 低於約 5%，通常代表有能修的問題。Google 的偵測器分兩段：先用便宜的統計篩全部流量，有異狀才交給 Gemini 讀完整 session 判斷。分析比 agent 慢約兩分鐘跑，不增加延遲，也不擋執行。<strong style="color:#a5b4fc">先便宜廣篩、再昂貴精查</strong>，跟晶圓廠先線上抽檢、再送分析實驗室的邏輯一樣。</p>
+<div style="background:#252525;border-radius:8px;padding:12px;margin:10px 0;">
+<div style="color:#a5b4fc;font-size:12px;font-weight:700;">👤 延伸解讀（官方 Blog 作者說明）</div>
+<p style="margin:6px 0 0 0;color:#cbd5e1;font-size:14px;">Google 偵測器作者、資深軟體工程師 Kevin Islas 在文中提醒，這套偵測器是用文件審閱流程調校的，換成寫程式或資料管線類的 agent，token 成長曲線可能長得不一樣。他也建議，與其設一個單一的 session token 總上限，不如<strong style="color:#a5b4fc">限制單輪輸出長度</strong>。</p>
+</div>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:14px;">▍對你的工作</div>
+<p style="margin:6px 0;color:#cbd5e1;">如果你管 GPU 叢集或 EDA 運算農場：<strong style="color:#a5b4fc">下次申請擴充硬體前，先問「現在的機器實際用到幾成」</strong>。17.2% 這個數字的意思是，很多團隊的瓶頸可能不在 GPU 數量，而在資料載入、通訊或設定。如果你在部署內部推論服務：NIM 的結果顯示，同一個開源模型光是調設定就可能多出三到九成吞吐，換新卡之前先把設定掃一輪。如果你在推 agent：預算告警不要只綁 token 總數，要能分辨「重度但有效」和「空轉繞圈」，否則最認真用的人最先被封鎖。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:14px;">▍限制與待驗證</div>
+<p style="margin:6px 0;color:#cbd5e1;">TFU 只計 Tensor Core。工作中有重算（recomputation）時，它可能比 MFU 高，而本來就不用 Tensor Core 的工作（傳統 CPU 模擬、很多 EDA 工具）它根本量不到。NIM 的 1.39 倍是 NVIDIA 自己的 benchmark，比較基準是開源引擎的「預設值」，團隊若已手動調過，增益會小很多。Google 的數字來自 7 小時、6 個 agent 的<strong style="color:#a5b4fc">模擬流量</strong>，目前仍是 Private Preview。三則都是供應商自評，尚待第三方在真實機隊重現。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:14px;">▍重點一句話</div>
+<p style="margin:6px 0;color:#ffffff;font-weight:700;">「在跑」和「在產出」是兩個數字。先量清楚真正有用的那一份，再決定要不要買更多機器。</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 1 -->
+<tr><td style="padding:0 0 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:18px 22px;">
+<span style="display:inline-block;background:#164e63;color:#a5f3fc;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px 0;">GitHub Copilot 指標開始逐人列出「agent 開的 PR 最後合併了幾個」</div>
+<p style="margin:6px 0;color:#cbd5e1;">Copilot usage metrics API 的使用者層級 1 日與 28 日報表，新增 <strong style="color:#a5b4fc">pull_requests</strong> 欄位：每個人建立了幾個 PR、其中幾個由 Copilot cloud agent 發起、審查了幾個，以及<strong style="color:#a5b4fc">最後合併的有幾個是 agent 發起或 agent 審查的</strong>。和主軸的關係：量測從「用了 Copilot 幾次」往下走到「agent 的產出有沒有被收下」，等於把 AI 的工作從活動量換算成成品數。注意：使用者只在用過 Copilot 的日子才會出現，兩位審查者會各算一次。</p>
+<p style="margin:8px 0;color:#94a3b8;font-style:italic;">💡 重點一句話：agent 開了幾個 PR 是活動量，被合併的才算產出。</p>
+<p style="margin:6px 0;">🔗 <a href="https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/" style="color:#06b6d4;">閱讀原文</a>｜<span style="color:#64748b;">來源：GitHub Changelog（12/4）</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 2 -->
+<tr><td style="padding:0 0 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:18px 22px;">
+<span style="display:inline-block;background:#164e63;color:#a5f3fc;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px 0;">NVIDIA Mokka：GPU 還沒到貨，先把整座 AI 工廠的軟體跑一遍</div>
+<p style="margin:6px 0;color:#cbd5e1;">NVIDIA 開源 Mokka，在一般 CPU 節點上<strong style="color:#a5b4fc">模擬 GPU、SuperNIC 與交換網路的介面</strong>。它不執行 CUDA kernel，而是讓 nvidia-smi、DCGM、GPU Operator 這些工具以為真的有 GPU。搭配 DSX Air 模擬網路拓撲，可以從 36 個節點一路放大到 2,304 個節點找出規模極限，也能注入故障、放進 CI 跑。和主軸的關係：昂貴的硬體到貨後若還要花幾週除錯軟體堆疊，那段時間的利用率就是零。<strong style="color:#a5b4fc">把 bring-up 提前到硬體到貨前</strong>，是另一種提高有效產出的方法。</p>
+<p style="margin:8px 0;color:#94a3b8;font-style:italic;">💡 重點一句話：硬體到貨後才開始除錯的每一天，利用率都是零。</p>
+<p style="margin:6px 0;">🔗 <a href="https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/" style="color:#06b6d4;">閱讀原文</a>｜<span style="color:#64748b;">來源：NVIDIA Technical Blog（12/3）</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 3 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:18px 22px;">
+<span style="display:inline-block;background:#164e63;color:#a5f3fc;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px 0;">GitHub 程式碼覆蓋率檢視公開預覽：測試到底跑到幾行</div>
+<p style="margin:6px 0;color:#cbd5e1;">GitHub 在 Code Quality 區塊新增 <strong style="color:#a5b4fc">repository 覆蓋率檢視</strong>：上傳 Cobertura XML 報告後，會顯示預設分支的行覆蓋率與 30 天趨勢。多份報告會合併計算，同一行被多份報告覆蓋只算一次。管理者可以設目標值，但<strong style="color:#a5b4fc">只顯示、不擋合併</strong>。和主軸的關係：這是軟體端的「有效利用率」——寫了上千個測試，真正執行到的程式碼是幾成？在 agent 大量產生程式與測試的時代，這個數字比測試數量更誠實。</p>
+<p style="margin:8px 0;color:#94a3b8;font-style:italic;">💡 重點一句話：測試寫了幾個不重要，跑到哪幾行才重要。</p>
+<p style="margin:6px 0;">🔗 <a href="https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/" style="color:#06b6d4;">閱讀原文</a>｜<span style="color:#64748b;">來源：GitHub Changelog（12/4）</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 其他快訊 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">📎 其他快訊</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;">
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">🔄 後續追蹤：Anthropic 與 OpenAI 發表密碼學聯合聲明。</strong>兩家研究員在測試未發表模型時，各自找到部分現行網路加密底層數學的弱點。兩家表示這不影響 NIST 後量子標準，也已通報美國政府，並把自家系統的後量子遷移提前到 2027 上半年；方法與發現時程都不公開。這補上了 12/2 美國政府聲明背後的來源，加密遷移的時程壓力是真的。🔗 <a href="https://www.anthropic.com/news/joint-statement-cryptography" style="color:#06b6d4;">來源：Anthropic（12/5）</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">Z.ai GLM 5.4 在 Amazon Bedrock 正式上線。</strong>這是 Z.ai 第一個 Loop Transformer 模型：把 GLM-5 基底的 28 層跑兩輪，規模 750B，支援 1M context、最多 128K 輸出，推理強度有三檔。重複使用同一組層來換取能力，是「每次動用多少」之外的另一條效率路線；企業可以透過 Bedrock 在 US／Global 跨區推論使用。🔗 <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/" style="color:#06b6d4;">來源：AWS What's New（12/4）</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">GitHub Copilot in VS Code 11 月版：Browser Use 與 Inbox 模式。</strong>Agent 可以操作你已登入的 Chrome／Edge（需逐站核准，登入等敏感步驟由你自己完成）；實驗性 Inbox 模式則像信箱一樣，把需要你處理的 agent session 排到最上面。同時盯好幾個 agent 時，人的注意力成了瓶頸，介面開始往「待辦匣」的方向設計。🔗 <a href="https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/" style="color:#06b6d4;">來源：GitHub Changelog（12/4）</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">阿里雲 Qoder 推出 Forge 模式。</strong>使用者給一個開發目標，Forge 依序釐清需求、拆分子任務並行或串行執行、跑冒煙測試並修補，最後交出附驗證證據的成果；擴大範圍、花錢、改權限、對外發布與破壞性操作都要人決定。官方也提醒「通過驗證不代表沒有風險」，而且文中沒有效能數據。🔗 <a href="https://www.alibabacloud.com/blog/qoder-forge-from-requirements-to-a-deliverable-you-can-verify_603849" style="color:#06b6d4;">來源：Alibaba Cloud Blog（12/4）</a></li>
+<li><strong style="color:#e2e8f0;">阿里雲發布開源《AI Agent 手冊》，提出「智慧表面積」框架。</strong>手冊把 agent 能力分成兩軸：記憶、規劃、多 agent 協作這類通用能力，建議直接用平台的；業務事實、流程規則、產業知識則必須企業自己累積。全書 30 章，取代 9 月的白皮書，可以當作導入 agent 時「哪些自己做、哪些不要重造」的參考清單。🔗 <a href="https://www.alibabacloud.com/blog/alibaba-cloud-releases-the-alibaba-cloud-ai-agent-handbook-explaining-the-intelligence-surface-area_603847" style="color:#06b6d4;">來源：Alibaba Cloud Blog（12/4）</a></li>
+</ul>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 今日概念 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">📖 今日概念｜設備綜合效率（OEE）</div>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;">定義</div>
+<p style="margin:4px 0 10px 0;color:#cbd5e1;">OEE = <strong style="color:#a5b4fc">可用率 × 性能率 × 良率</strong>：機台有開的時間佔幾成、開著時跑到額定速度的幾成、做出來的東西有幾成是好的，三個比例相乘，就是真正有效的產出比例。</p>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;">生活化比喻</div>
+<p style="margin:4px 0 10px 0;color:#cbd5e1;">一間早餐店營業 10 小時（可用率 100%），但一半時間沒客人、煎台只開一半火力（性能率 50%），做出的蛋餅一成要重做（良率 90%）。OEE 只有 45%，而不是老闆以為的「整天都開著」。</p>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;">工作中的例子</div>
+<p style="margin:4px 0 10px 0;color:#cbd5e1;">晶圓廠會把機台時間拆成生產、待料、工程、計畫保養、非計畫停機等狀態，再追 OEE 損失落在哪一塊。套到 GPU 叢集：「GPU utilization」比較接近可用率，TFU 更接近可用率乘性能率，訓練結果能不能用（有沒有因 loss spike 重跑）才是良率。</p>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;">常見誤解</div>
+<p style="margin:4px 0 10px 0;color:#cbd5e1;">「OEE 越接近 100% 越好」不完全對。為了衝 OEE 而不排保養、不留工程時間，長期反而會讓良率與可用率一起崩。另外，三個因子相乘，任何一個偏低都會把總數拉下來，只盯單一指標會看錯問題在哪裡。</p>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;">與今天主軸的關係</div>
+<p style="margin:4px 0 0 0;color:#cbd5e1;">今天三則新聞，其實是 AI 算力在補 OEE 這門課：TFU 拆出性能率，NIM 調校提高性能率，Token Misuse 揪出「做了但白做」的良率損失。半導體人可以直接拿 OEE 的思維去審 AI 專案的算力報告。</p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 半導體 AI 專區 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:8px;">🏭 半導體 AI 專區｜DRC 收斂：多個 agent 協同修違規</div>
+<div style="margin-bottom:10px;">
+<span style="display:inline-block;background:#312e81;color:#c7d2fe;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">EDA 工具</span>
+<span style="display:inline-block;background:#3f3f46;color:#e4e4e7;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-left:6px;">近期研究（arXiv 12/3）＋背景知識</span>
+</div>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:10px;">▍問題與流程位置</div>
+<p style="margin:6px 0;color:#cbd5e1;"><strong style="color:#a5b4fc">背景知識：</strong>DRC（設計規則檢查）確認佈局的線寬、間距、通孔等符合代工廠規則。繞線後還剩下的違規最麻煩，因為它們常常<strong style="color:#a5b4fc">在實體上互相牽連</strong>：A 區把線挪開，可能剛好擠到 B 區的間距；兩邊各修各的，常常越修越多。這是實體設計 tape-out 前的最後一哩路，非常耗工程師的時間。</p>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:10px;">▍AI 如何介入</div>
+<p style="margin:6px 0;color:#cbd5e1;"><strong style="color:#a5b4fc">研究事實：</strong>12/3 上 arXiv 的論文提出一個圖導向的多 agent 框架。過去的流程是工程師或繞線器逐點修、再整片重跑 DRC 看有沒有打到別處；這套方法先建一張<strong style="color:#a5b4fc">相依圖（Graph State）</strong>，標出哪些違規區域在實體上耦合，讓負責這些區域的 agent 一起協商。接著從<strong style="color:#a5b4fc">驗證過的成功與失敗修補紀錄</strong>中檢索經驗（Graph Experience），再建一張候選修補的相容圖，挑出物理上可以同時成立的修補組合（Graph Action），提交前先做全版面聯合驗證。實際動手的引擎採 LLM 規劃加上<strong style="color:#a5b4fc">確定性的幾何執行</strong>，所以每個修補都能被工具檢查。</p>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:10px;">▍資料與產出</div>
+<p style="margin:6px 0;color:#cbd5e1;">輸入是繞線後的佈局與 DRC 報告；產出是經工具驗證、保持連通性的修補。作者在 DAC26 DRC Benchmark 上報告 <strong style="color:#a5b4fc">DRV（設計規則違規）減少 91.0%</strong>，同時維持連通性。</p>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:10px;">▍如何驗證</div>
+<p style="margin:6px 0;color:#cbd5e1;">關鍵在「提交前全版面聯合驗證」：不只確認局部違規消失，也確認沒有在別處製造新違規、沒有斷線。<strong style="color:#a5b4fc">編輯分析：</strong>導入時還應追加 LVS 與時序回歸檢查，因為少了 DRV 不代表繞線長度或耦合電容沒有變差。</p>
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:10px;">▍限制與風險</div>
+<p style="margin:6px 0;color:#cbd5e1;">這是 7 頁的 v1 預印本，尚未經同儕審查，只在單一 benchmark 上評估，沒有公開與商用工具在先進節點的對比，也沒有交代執行時間成本。先進製程的規則數量與複雜度遠高於學術 benchmark，論文<strong style="color:#a5b4fc">沒有宣稱已在量產流程導入</strong>。</p>
+<p style="margin:6px 0;">🔗 <a href="https://arxiv.org/abs/2612.05220" style="color:#06b6d4;">閱讀論文</a>｜<span style="color:#64748b;">來源：arXiv 2612.05220（Physics-Grounded Graph Agents for Coordinated DRC Closure）</span></p>
+<p style="margin:12px 0 0 0;color:#67e8f9;font-weight:700;">👷 對半導體工作者的意義：實體設計與 CAD 團隊可以先整理一件事——過去 DRC 修補的「成功與失敗紀錄」有沒有被保存成可檢索的格式？這篇論文的經驗檢索靠的就是這份資料，它也是日後導入任何 DRC agent 的關鍵資產。</p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 反思時間 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:13px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">🪞 反思時間</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;">
+<li style="margin-bottom:8px;">如果你們的 GPU 或 EDA 運算農場，真正的有效利用率只有兩成左右，你會先把錢花在加機器、調設定，還是改排程？要用什麼數據說服主管？</li>
+<li style="margin-bottom:8px;">你的團隊現在用哪些指標評估 AI 工具的成效？哪一個其實只是「活動量」，換成「被採用的產出」該怎麼量？</li>
+<li style="margin-bottom:8px;">當 agent 能自動提出並驗證調參方案（像 NIM 的調校流程），工程師在效能優化工作中的角色會變成什麼？哪些判斷仍然不該交出去？</li>
+</ul>
+<p style="margin:14px 0 0 0;color:#a5b4fc;font-weight:700;">🎒 今日帶走：綠燈亮著不等於在產出，先用 OEE 的眼光把 AI 算力拆開量，再談擴充。</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 歷史電子報 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:18px 22px;">
+<div style="font-size:16px;font-weight:700;color:#ffffff;margin-bottom:6px;">📚 想回顧之前的內容？</div>
+<p style="margin:0 0 8px 0;color:#cbd5e1;">所有歷史電子報都整理在 Notion，你可以回頭複習主題、概念與反思題。</p>
+<a href="https://app.notion.com/p/penguin-ai-newsletter/23f4347deda7421789bbc1a268641b6a?v=bf5682be5903477c8af499c20f1e7312&amp;source=copy_link" style="color:#06b6d4;text-decoration:underline">查看歷史電子報</a>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- Footer -->
+<tr><td style="padding:8px 0 0 0;text-align:center;">
+<p style="margin:0 0 6px 0;color:#94a3b8;font-size:13px;">📬 分享給朋友：<a href="https://docs.google.com/forms/d/e/1FAIpQLSdlEPKY-WVX04AwPuY-HLF3JCW3Nu3x_dbDnivVlvtxrBNKCw/viewform" style="color:#06b6d4;text-decoration:underline">訂閱這份電子報</a></p>
+<p style="margin:0 0 6px 0;color:#64748b;font-size:13px;">不想再收到？<a href="https://docs.google.com/forms/d/e/1FAIpQLSfpyCEqZ0ls8fPpJBMI96RuDxkrPI6hO-1ryiOYXN9hfRXuUQ/viewform" style="color:#64748b;text-decoration:underline">點此退訂（10 秒，下期生效）</a></p>
+<p style="margin:0;color:#475569;font-size:12px;">© 2026 企鵝的 AI 每日電子報🐧 · 本信件由 AI 自動生成，所有正式資訊均來自第一手官方來源</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>
