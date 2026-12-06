@@ -1688,3 +1688,19 @@
 {"date": "2026-12-06", "title": "主軸：儀表板上的 100% 在說謊——AI 算力改量真正有產出的那一份（NVIDIA TFU 17.2%＋NIM 只改設定 1.39 倍＋Google Token Misuse 行為偵測；有效利用率/浪費可觀測性 facet）"}
 {"date": "2026-12-06", "title": "概念：設備綜合效率（OEE）——可用率×性能率×良率，三因子相乘，衝高不等於健康"}
 {"date": "2026-12-06", "title": "半導體專區：EDA 工具｜DRC 收斂的多 agent 協同修復：違規相依圖＋驗證過修補經驗檢索＋相容修補組合（arXiv 2612.05220，近期研究）"}
+{"date": "2026-12-07", "title": "MiniMax M4 技術文：2.74T 總參數/66B 啟動、1M 上下文，RL 算力達預訓練 20%、計畫 50%，28 領域專家合併（12/3）"}
+{"date": "2026-12-07", "title": "MiniMax Forge V2.0 RL 框架：約 1 萬加速器、每天數百萬沙箱、MOPD 40+ 專家蒸餾、預測排程 rollout +51%、短前綴蒸餾 10–15% 算力補 80% 差距（HF 12/4）"}
+{"date": "2026-12-07", "title": "程式搜尋經濟學：同成本演化系統不勝貪婪搜尋、模型比方法重要、1,000→3,000 次成本三倍無提升、SFPG 0.16–0.70 倍成本（arXiv 2612.04951）"}
+{"date": "2026-12-07", "title": "Harness or Fine-Tuning：Qiskit→CUDA-Q 外殼 0%→93.8%、無工具後訓練模型迴圈無效、微調 7B 約 1/5 算力、級聯 98.9%（arXiv 2612.04403）"}
+{"date": "2026-12-07", "title": "ARFA 執行殘差路由：先記預期結果、落差大才叫慢模型，Gemma 省 21.5% 時間、37 vs 28 題（arXiv 2612.04727）"}
+{"date": "2026-12-07", "title": "Cancellation Is Not Reclamation：取消於 ID 回傳前的 6 次建立全部殘留容器 >30 秒、預設約 600 秒回收（arXiv 2612.04803，AgenticSE@AAAI 2027）"}
+{"date": "2026-12-07", "title": "Vercel Token Pass 加入 Amazon Ergo 1.0：每月 30 美元得 150 美元額度（12/4）"}
+{"date": "2026-12-07", "title": "GitHub 新 GitHub App/OAuth App 自 2027/1/5 起強制 8 小時過期使用者 token＋refresh token（12/4）"}
+{"date": "2026-12-07", "title": "CodeQL 2.27.5/2.27.6：追蹤流進 MCP 伺服器輸入、Rust 不安全反序列化、更新內建 JDK（12/4）"}
+{"date": "2026-12-07", "title": "阿里雲 Qoder QBot：全天候雲端 AI 團隊、多 QBot 分工、合併/送訊前依權限確認（12/4）"}
+{"date": "2026-12-07", "title": "Vercel Sandbox 支援 arm64 公開測試（iad1，12/4）"}
+{"date": "2026-12-07", "title": "IC-Atlas 晶片設計 agent 基準：24 數位＋9 類比任務、396 次執行僅 25.0% 數位/35.2% 類比合格（arXiv 2612.04375）"}
+{"date": "2026-12-07", "title": "MonteBianco：Claude Code 驗證閘門 LLM 管線把香山 Chisel 改寫成可讀 SystemVerilog，1,617 SEC 證明 0 失敗、縮小 6.2 倍（arXiv 2612.04389）"}
+{"date": "2026-12-07", "title": "主軸：算力該花在「練」還是「試」——RL 練功房占訓練預算上升，推論端多試報酬遞減，強模型＋簡單迴圈＋驗證器最划算（MiniMax M4＋Forge V2.0＋程式搜尋經濟學＋外殼vs微調；訓練/推論算力分配 facet）"}
+{"date": "2026-12-07", "title": "概念：推論時計算（Test-Time Compute）——只能放大模型已會的能力，需驗證器且報酬遞減"}
+{"date": "2026-12-07", "title": "半導體專區：IC 設計｜HDL 語言遷移：LLM 把 Chisel 產生的 CPU 改寫成可讀 SystemVerilog，等價性檢查閘門（MonteBianco arXiv 2612.04389，近期研究）"}
