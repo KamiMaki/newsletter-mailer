@@ -1704,3 +1704,20 @@
 {"date": "2026-12-07", "title": "主軸：算力該花在「練」還是「試」——RL 練功房占訓練預算上升，推論端多試報酬遞減，強模型＋簡單迴圈＋驗證器最划算（MiniMax M4＋Forge V2.0＋程式搜尋經濟學＋外殼vs微調；訓練/推論算力分配 facet）"}
 {"date": "2026-12-07", "title": "概念：推論時計算（Test-Time Compute）——只能放大模型已會的能力，需驗證器且報酬遞減"}
 {"date": "2026-12-07", "title": "半導體專區：IC 設計｜HDL 語言遷移：LLM 把 Chisel 產生的 CPU 改寫成可讀 SystemVerilog，等價性檢查閘門（MonteBianco arXiv 2612.04389，近期研究）"}
+{"date": "2026-12-08", "title": "EvoFoundry：失敗教訓重試不改權重，Terminal-Bench 2.0 GPT-5.6-sol 76%→86%、GPT-6.1-sol 80%→92%，驗證軌跡 LoRA 首次成功率 +2–4 點（arXiv 2612.06629）"}
+{"date": "2026-12-08", "title": "S-Code 驗證經驗 Experiences：核准才入庫、兩位外部評估者確認才升級 Skill，成功率 +10.6/+12.0 點、模型呼叫 −22–23%（arXiv 2612.07455）"}
+{"date": "2026-12-08", "title": "HF Harness Adapters for All：Inkling 2 Mini 六個外殼專用 LoRA、UltraTerminal 5k 題，Pi Terminal-Bench 2.1 56.2%→70.8%，Qwen4 xhigh 轉接器低強度退步 10–18 點（12/7）"}
+{"date": "2026-12-08", "title": "Google 長期模擬評測 Health Coach：虛擬時鐘、隔離資料庫、快照重播，抓到忘記作息/記太久/假稱已調整（12/7）"}
+{"date": "2026-12-08", "title": "LangChain Harrison Chase：工單系統對 agent 異常有效、agent 工程最難是溝通（人物觀點，12/6）"}
+{"date": "2026-12-08", "title": "ReviewBench-M：100 任務/13 模型/1,300 次，90.1% 測試通過但其中 51.9% 可維護性不及格、三評審一致僅 43.3%（arXiv 2612.07307）"}
+{"date": "2026-12-08", "title": "Cursor 多人雲端 agent：Slack/Teams/Linear/GitHub/Jira @Build、團隊服務帳號、權限計費跟指揮者、不再載入個人 skills（12/7）"}
+{"date": "2026-12-08", "title": "Same Runs Different Winner：30 步上限完成制 vs 停止狀態計分翻轉冠軍，GPT-5.4-mini 領先 22–32 vs MiniMax-M3 領先 13–20（arXiv 2612.06816）"}
+{"date": "2026-12-08", "title": "GitHub Copilot Fusion GA：單一/級聯/互評逐回合路由，AA Coding Agent Index 第一、每題 4.13 vs 12.61 美元（GitHub 自報，12/7）"}
+{"date": "2026-12-08", "title": "Cohere Transcribe 2：2B/450M Apache 2.0 ASR、14 語、英文 WER 4.39%、FLEURS 2.99%（12/7）"}
+{"date": "2026-12-08", "title": "Amazon Bedrock：GPT 模型於 bedrock-runtime 使用內建 Web Search＋新版 Bedrock 主控台（12/7）"}
+{"date": "2026-12-08", "title": "Vercel 沙箱桌面串流 screen-relay：人與 agent 輪流接手控制、Vercel MCP open_sandbox_desktop（12/7）"}
+{"date": "2026-12-08", "title": "NeurIPS 2026 Sejnowski-Hinton 獎頒給 EWC〈Overcoming catastrophic forgetting〉（12/7）"}
+{"date": "2026-12-08", "title": "AION：LLM agent 為 IHP SG13G2 130nm PDK 畫設計專屬標準元件，DRC/LVS/繞線閘門＋需勝過原元件，面積 −4.6~8.4%、線長 −5~11.5%（arXiv 2612.07261）"}
+{"date": "2026-12-08", "title": "主軸：Agent 開始寫「失敗紀錄簿」——進步不必等新模型，把驗證過的經驗留下來重用（EvoFoundry＋S-Code＋HF Harness Adapters＋Google 長期模擬；經驗累積/持續學習/記憶 facet）"}
+{"date": "2026-12-08", "title": "概念：災難性遺忘（Catastrophic Forgetting）——新訓練覆蓋舊能力，EWC/LoRA 只能減緩，經驗先放權重之外"}
+{"date": "2026-12-08", "title": "半導體專區：EDA 工具｜LLM agent 擴充 PDK 標準元件庫：模型畫圖、DRC/LVS/繞線閘門裁決（AION arXiv 2612.07261，今日研究）"}

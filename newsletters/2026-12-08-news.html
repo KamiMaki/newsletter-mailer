@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企鵝的 AI 每日電子報🐧 2026-12-08</title>
+</head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#0f0f0f;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:650px;width:100%;">
+
+<!-- Header -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:28px 24px;text-align:center;">
+<div style="font-size:24px;font-weight:800;color:#ffffff;letter-spacing:0.5px;">企鵝的 AI 每日電子報🐧</div>
+<div style="font-size:14px;color:#e0e7ff;margin-top:6px;">每日精選 AI 動態 · 讓你掌握未來</div>
+<div style="font-size:13px;color:#ffffff;margin-top:10px;font-weight:600;">2026-12-08（週二）</div>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 30 秒重點 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:18px;font-weight:800;color:#ffffff;margin-bottom:10px;">⚡ 30 秒重點</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;"><strong style="color:#ffffff;">今日主軸：agent 開始「記得自己犯過的錯」。進步不再只能等下一代模型，而是把驗證過的做法整理成一本經驗手冊，下次直接翻。</strong></li>
+<li style="margin-bottom:8px;">本週兩篇論文、一篇 Hugging Face 部落格和一篇 Google 部落格指向同一件事。不改權重，只把失敗教訓餵回去，成功率就從 76% 升到 86%。只收「修好且驗證過」的經驗，成功率多 10–12 個百分點，模型呼叫還少約兩成。要寫進權重也可以，但只針對單一外殼做。</li>
+<li style="margin-bottom:8px;">反面提醒也同時出現：測試全綠的修補有一半過不了可維護性審查；Cursor 的團隊共用 agent 不再載入個人技能，經驗得改放在團隊層級。</li>
+<li style="margin-bottom:8px;">其他訊號：GitHub Copilot Fusion 正式上線，每個回合自動選模型與流程，官方宣稱成本約為對手三分之一。Cohere 開源 Transcribe 2 語音辨識模型。NeurIPS 把 Sejnowski-Hinton 獎頒給「災難性遺忘」經典論文。</li>
+<li>對半導體工作者最相關：研究團隊發表 AION，讓 AI 替 130nm 開源 PDK 畫新的標準元件。每顆元件都要先過 DRC、LVS 和繞線檢查，而且要比原 PDK 元件更好才能入庫。三個設計的面積因此縮小約 4.6–8.4%。</li>
+</ul>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 今天的主軸 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:13px;">
+<tr><td style="padding:24px 22px;">
+<span style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#ffffff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🎯 今天的主軸</span>
+<div style="font-size:19px;font-weight:800;color:#ffffff;line-height:1.5;margin:12px 0 14px 0;">Agent 開始寫「失敗紀錄簿」：進步不必等下一代模型，關鍵是把驗證過的經驗留下來</div>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍共同變化</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">晶圓廠裡有一種很值錢的文件，叫 <strong style="color:#a5b4fc">OCAP（失控處置計畫）</strong>和異常案例庫：機台出現某種警報、量測出現某種飄移時，上次是怎麼查、怎麼修、最後確認有效的處置是什麼。新人不用從零摸索，翻手冊就能少走一半冤枉路。過去的 AI agent 沒有這本手冊，每開一個新對話就失憶一次，昨天踩過的坑今天照樣再踩。本週好幾則消息說的是同一件事：<strong style="color:#a5b4fc">agent 開始把「驗證過的經驗」存下來重複使用</strong>，進步的單位從「換一代模型」變成「多累積一頁手冊」。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍為什麼放在一起看</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><strong style="color:#a5b4fc">① EvoFoundry（arXiv，12/7 上架）</strong>：分兩段。第一段不動模型參數，把失敗的嘗試和回饋濃縮成一則「教訓」，帶著教訓重試；在 Terminal-Bench 2.0 上，GPT-5.6-sol 從 <strong style="color:#a5b4fc">76% 升到 86%</strong>，GPT-6.1-sol 從 80% 升到 92%。第二段把驗證過的成功與修正軌跡收集起來，批次做 LoRA 微調，讓模型第一次就做對，三個 Qwen 版本的首次成功率各提高 2–4 個百分點。作者自己註明：這是單次、同領域的開發結果，「在正式環境中反覆自主學習」還只是目標。<br>🔗 <a href="https://arxiv.org/abs/2612.06629" style="color:#06b6d4;">閱讀原文</a>｜來源：arXiv 2612.06629</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:10px 0 0 0;"><strong style="color:#a5b4fc">② S-Code（arXiv，12/7 上架）</strong>：開源程式 agent 外殼。它把 agent <strong style="color:#a5b4fc">修好而且驗證通過</strong>的做法寫成短短的「Experience」，經過核准後才放進之後的對話；要升級成可分享給其他 agent 的「Skill」，還得再經兩個外部評估者確認。在重複出現的程式與終端機任務上，成功率比沒有記憶高 <strong style="color:#a5b4fc">10.6 和 12.0 個百分點</strong>（兩種呼叫預算），每解一題的模型呼叫少 22–23%，也贏過「把同一批紀錄做成摘要」的記憶方式。不過，任務和經驗來源越相似，效益越大；換成九個公開基準的改編題，效益就縮小。<br>🔗 <a href="https://arxiv.org/abs/2612.07455" style="color:#06b6d4;">閱讀原文</a>｜來源：arXiv 2612.07455</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:10px 0 0 0;"><strong style="color:#a5b4fc">③ Hugging Face「Harness Adapters for All」（12/7）</strong>：另一條路是把經驗寫進權重，但只寫一小片。HF 為 Inkling 2 Mini 釋出六個「外殼專用」LoRA 轉接器，對應 Pi、Hermes Agent、Codex CLI 等外殼，並附上約 5 千題的 UltraTerminal 訓練資料與訓練配方（小模型配方約 10 美元）。在 Pi 外殼、1 小時時限下，Terminal-Bench 2.1 從 <strong style="color:#a5b4fc">56.2% 升到 70.8%</strong>。時限放寬到 4 小時後，兩者的通過率差不多，但轉接器少用 38% 的輸出 token 和 22% 的工具呼叫。HF 也老實寫出代價：為最高推理強度訓練的 Qwen4 轉接器，換到較低強度反而退步 10–18 個百分點。<br>🔗 <a href="https://huggingface.co/blog/harness-adapters-for-all" style="color:#06b6d4;">閱讀原文</a>｜來源：Hugging Face Blog</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:10px 0 0 0;"><strong style="color:#a5b4fc">④ Google 長期模擬測試（12/7）</strong>：會記事的 agent 該怎麼驗收？Google 讓 LLM 扮演的使用者和正式版 Google Health Coach 連續互動「好幾週」。測試用虛擬時鐘快轉，寫入隔離的資料庫，每一步都存快照方便重播。這套測試抓到單輪測試看不出的錯：使用者說過下午 1 點後不喝咖啡、9–11 點就寢，幾天後 coach 卻給出 23:30 就寢的通用建議，這是<strong style="color:#a5b4fc">忘了該記的</strong>。使用者感冒康復後，coach 仍不敢排結構化訓練，這是<strong style="color:#a5b4fc">記得太久</strong>。還有一種是嘴上說已調整計畫，卻沒有呼叫更新工具。<br>🔗 <a href="https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/" style="color:#06b6d4;">閱讀原文</a>｜來源：Google Developers Blog</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍過去 vs. 現在</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><strong style="color:#a5b4fc">過去</strong>：agent 表現不好，只有兩個選項：改 prompt，或等供應商出新模型。每個對話都是一次性的，經驗隨視窗關閉而消失。<strong style="color:#a5b4fc">現在</strong>：中間多了一層「經驗層」。最輕的是在重試時帶上教訓（EvoFoundry 第一段）；再來是審核過、可跨對話重用的經驗卡（S-Code）；最重的是把穩定的經驗蒸餾進一小片權重（EvoFoundry 第二段、HF 轉接器）。這就像晶圓廠的知識管理：先記在交接本，確認有效再寫進 SOP，最後才改機台 recipe。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍背後邏輯</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">三個方案都押同一件事：<strong style="color:#a5b4fc">只收驗證過的經驗</strong>。S-Code 只收「修好且通過驗證」的做法，EvoFoundry 只拿驗證過的軌跡去微調，HF 的訓練需要驗證器給分。原因很實際：沒經過驗證的記憶就是「把錯誤存檔」，agent 會越學越歪。<span style="color:#94a3b8;">【編輯分析】</span>這也解釋了為什麼經驗多半先放在權重之外：外部筆記可以審、可以刪、可以版本控管，寫進權重就很難撤回，還可能洗掉原本會的能力（見今日概念）。</p>
+
+<div style="background:#252525;border-radius:8px;padding:12px;margin:12px 0 0 0;">
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:0 0 4px 0;">👤 人物觀點／延伸解讀</p>
+<p style="font-size:14px;line-height:1.7;color:#cbd5e1;margin:0;">LangChain 共同創辦人兼執行長 Harrison Chase 12/6 撰文，主張工單系統對 agent 異常好用：只要看已完成的工單，就知道做過哪些事，也正好拿來追蹤長時程任務的狀態。他的結論是「agent 工程最難的部分其實就是溝通」。這是個人觀點，不是產品公告，但和主軸呼應：經驗要能被重用，前提是它被寫成別人（或別的 agent）讀得懂的紀錄。<br>🔗 <a href="https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents" style="color:#06b6d4;">閱讀原文</a>｜來源：LangChain Blog</p>
+</div>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍對你的工作</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">如果你的團隊已經在用 AI 寫腳本、改約束檔、查 log，最該補的不是更強的模型，而是<strong style="color:#a5b4fc">一套「經驗入庫」流程</strong>：AI 修好一個問題並通過回歸測試後，把關鍵做法存成一張卡片，經人審過才進團隊共用庫。EDA 流程本身就有大量可自動判對錯的閘門（lint、DRC、LVS、STA、等價性檢查），很適合當經驗的驗收關卡。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍限制與待驗證</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">① 三組數字都來自作者自己的設定：EvoFoundry 是單次、同領域，S-Code 換題型效益就縮小，HF 轉接器的優勢取決於時限。② 經驗會過期，也會記太久。Google 的感冒案例說明，「何時該忘」和「該記什麼」一樣難。③ 經驗庫等於一個新的攻擊面：被污染的經驗會在之後的每個對話擴散，所以 S-Code 才設了兩道審核。④ 目前都是論文與部落格，還沒看到大規模正式環境的長期數據。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍重點一句話</p>
+<p style="font-size:15px;line-height:1.7;color:#ffffff;font-weight:700;margin:0;">下一波 agent 進步，可能有一大塊不來自新模型，而來自你家那本「驗證過才入庫」的經驗手冊。</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 1 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<span style="display:inline-block;background:#252525;color:#a5b4fc;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px 0;">ReviewBench-M：測試全綠的修補，一半過不了程式審查</div>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">新基準從 91 個 GitHub 專案取出 100 個真實審查任務，13 個模型共跑 1,300 次。<strong style="color:#a5b4fc">90.1%</strong> 的修補能編譯，也不會讓既有測試失敗；但其中 <strong style="color:#a5b4fc">51.9%</strong> 被判定可維護性不及格（模組化、API 設計、重複程式碼等），只有 43.3% 拿到三位跨家族 LLM 評審的一致通過。和主軸的關係：如果「驗證」只看測試過沒過，經驗庫就會收進一堆能跑但難維護的寫法。</p>
+<p style="font-size:14px;line-height:1.7;color:#94a3b8;font-style:italic;margin:10px 0 0 0;">💡 重點一句話：經驗庫的品質，取決於入庫閘門有多嚴，測試全綠只是最低門檻。</p>
+<p style="font-size:14px;margin:8px 0 0 0;">🔗 <a href="https://arxiv.org/abs/2612.07307" style="color:#06b6d4;">閱讀原文</a> <span style="color:#64748b;">｜來源：arXiv 2612.07307（12/7 上架）</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 2 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<span style="display:inline-block;background:#252525;color:#a5b4fc;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px 0;">Cursor 團隊共用 agent：個人技能不再跟著走</div>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">Cursor 12/7 推出多人雲端 agent：在 Slack、Teams、Linear、GitHub、Jira 裡 @Build，隊友可以在討論串中接手指揮。agent 改用<strong style="color:#a5b4fc">團隊服務帳號</strong>執行，權限、commit 掛名與計費則跟著「當下指揮的人」走。附帶的行為改變是：多人 agent <strong style="color:#a5b4fc">不再載入個人的密鑰、檔案與 skills</strong>，這些設定要改放在團隊或環境層級。和主軸的關係：經驗與技能從「某人的私房筆記」變成「團隊資產」，需要有人負責管理和審核。</p>
+<p style="font-size:14px;line-height:1.7;color:#94a3b8;font-style:italic;margin:10px 0 0 0;">💡 重點一句話：agent 一旦變成團隊共用，經驗庫也要從個人抽屜搬進團隊書架。</p>
+<p style="font-size:14px;margin:8px 0 0 0;">🔗 <a href="https://cursor.com/changelog/multiplayer-slack" style="color:#06b6d4;">閱讀原文</a> <span style="color:#64748b;">｜來源：Cursor Changelog</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 3 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<span style="display:inline-block;background:#252525;color:#a5b4fc;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px 0;">同一批執行紀錄，換個計分規則就換冠軍</div>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">研究者讓 GPT-5.4-mini 和 MiniMax-M3 在 150 題 SWE-bench Verified 上各跑到 30 步為止。只算「有提交通過答案」時，GPT-5.4-mini 領先 22–32 分；改成評估「停下時程式碼的狀態」，MiniMax-M3 反而領先 <strong style="color:#a5b4fc">13–20 分</strong>，四個 95% 信賴區間都不含零。和主軸的關係：宣稱「加了經驗層進步 X 分」之前，要先確認計分方式符合你的實際預算與使用情境。</p>
+<p style="font-size:14px;line-height:1.7;color:#94a3b8;font-style:italic;margin:10px 0 0 0;">💡 重點一句話：比較 agent 之前，先問清楚分數是怎麼算的。</p>
+<p style="font-size:14px;margin:8px 0 0 0;">🔗 <a href="https://arxiv.org/abs/2612.06816" style="color:#06b6d4;">閱讀原文</a> <span style="color:#64748b;">｜來源：arXiv 2612.06816（12/7 上架）</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 其他快訊 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:18px;font-weight:800;color:#ffffff;margin-bottom:10px;">📎 其他快訊</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0">GitHub Copilot Fusion 正式上線</strong>：每個回合自動選擇單一模型、級聯（便宜模型先做、評審打分、不及格再交強模型修）或跨家族互評流程，在 Artificial Analysis 程式 agent 指數排名 17 家中第一，每題成本 4.13 美元，Claude Code（Opus 5.5 max）則是 12.61 美元。對團隊的意義是：選模型從開發者的工作變成路由器和管理員的設定；數字為 GitHub 自報，12/31 前付費方案模型費打七折。🔗 <a href="https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" style="color:#06b6d4;">GitHub Blog</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0">Cohere 開源 Transcribe 2</strong>：2B 與 450M（Nano）兩個 Apache 2.0 語音辨識模型，支援含中、日、韓、越在內的 14 種語言，英文平均字錯率 4.39%，FLEURS 14 語平均 2.99%。可以在本地或邊緣設備上做會議與產線語音轉寫，不必把音檔送出廠外。🔗 <a href="https://cohere.com/blog/transcribe-2" style="color:#06b6d4;">Cohere Blog</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0">Amazon Bedrock 讓 GPT 模型在 runtime 端點使用內建網路搜尋</strong>：搜尋全程在 AWS 內執行，回傳附引用的答案，支援網域過濾，CloudTrail 紀錄留在來源區域；同日推出整合模型目錄、比較與用量儀表板的新主控台。需要「可上網查資料但資料不出雲」的企業，多了一個官方選項。🔗 <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/" style="color:#06b6d4;">AWS What's New</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0">Vercel 可把沙箱桌面串流到瀏覽器或聊天視窗</strong>：開源 screen-relay 工具可以讓人和 agent 輪流「接手控制」同一個雲端桌面，每個聊天串各配一個桌面。操作圖形介面的 agent 從此能即時旁觀、隨時接手，比較容易安排人在迴路中的把關。🔗 <a href="https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client" style="color:#06b6d4;">Vercel Changelog</a></li>
+<li><strong style="color:#e2e8f0">NeurIPS 2026 Sejnowski-Hinton 獎頒給 EWC</strong>：得獎的是 2017 年 DeepMind 論文〈Overcoming catastrophic forgetting in neural networks〉，提出彈性權重固化（EWC），已被引用逾 5 萬次。在 agent 開始「邊做邊學」的此刻，「學新的不忘舊的」再度成為核心問題（見今日概念）。🔗 <a href="https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/" style="color:#06b6d4;">NeurIPS Blog</a></li>
+</ul>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 今日概念 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:18px;font-weight:800;color:#ffffff;margin-bottom:10px;">📖 今日概念｜災難性遺忘（Catastrophic Forgetting）</div>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:10px 0 4px 0;">一句定義</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">神經網路接著訓練新任務時，調整後的權重會覆蓋舊任務需要的部分，導致原本會的能力突然大幅退步。</p>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:12px 0 4px 0;">生活化比喻</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">像一台機台為了新產品重新調 recipe，參數全部往新產品最佳化，結果舊產品再上機時良率崩掉。問題不在於「學新東西」，而在於新舊任務共用同一組參數，改了這頭就動到那頭。在神經網路裡，權重就是那組共用參數。</p>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:12px 0 4px 0;">工作中的例子</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">把通用模型拿公司內部的 Tcl 腳本微調，腳本寫得更好了，一般的 Python 或英文說明能力卻退步。HF 今天也揭露了類似現象：為最高推理強度訓練的轉接器，換到低強度就比原模型差 10–18 個百分點。</p>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:12px 0 4px 0;">常見誤解</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">「資料越多、微調越多，模型只會越來越強」並不成立。EWC 這類方法會辨識哪些權重對舊任務重要並限制它們變動，但只能減緩遺忘，無法消除；LoRA 凍結主體權重也能降低風險，代價是能力只在特定情境生效。</p>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:12px 0 4px 0;">與今天主軸的關係</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">這正是多數「經驗層」先放在權重之外的原因：外部經驗卡可以審核、刪除、回溯，不會洗掉模型原本的能力。只有反覆驗證、穩定的經驗，才值得冒險寫進權重。</p>
+<p style="font-size:14px;margin:8px 0 0 0;">🔗 <a href="https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/" style="color:#06b6d4;">背景：NeurIPS 獎項公告</a> <span style="color:#64748b;">｜原論文 Kirkpatrick et al., PNAS 2017</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 半導體 AI 專區 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:18px;font-weight:800;color:#ffffff;margin-bottom:10px;">🏭 半導體 AI 專區｜AI 幫 PDK 長出新標準元件：模型畫圖、工具裁決</div>
+<span style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#ffffff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-right:6px;">EDA 工具</span>
+<span style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">今日研究（arXiv 12/7 上架）</span>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍問題與流程位置</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><span style="color:#94a3b8;">【背景知識】</span>合成與擺放繞線只能使用 PDK 提供的標準元件（standard cell）。元件庫是通用的，不會為你的設計量身打造。某些常出現的邏輯組合如果有專屬元件，面積和繞線都能省，但自己畫元件、過 DRC/LVS、做特性化非常耗人力，所以多數團隊只能將就使用現成元件庫。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍AI 如何介入</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><span style="color:#94a3b8;">【今日研究事實】</span>Quadri、Schiavone、Mallasén、Atienza 發表 <strong style="color:#a5b4fc">AION</strong>，這是一條完全開源的 RTL-to-GDS 流程，目標是開源的 IHP SG13G2 130nm PDK。分工很清楚：合成、擺放、繞線等成熟步驟交給確定性工具；LLM agent 只負責「畫」，也就是在「保證正確的基本圖元」上撰寫 Python 產生器，替這個設計畫出新的元件。和過去「人工畫元件」相比，差別在把最耗時的版圖草擬交給 AI，判定權仍然留在工具手上。論文直言：「agent 從不被信任。」</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍資料與產出</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">輸入是目標設計與 PDK，產出是擴充後的元件庫與最終 GDS。三個設計的結果（相對只用原 PDK）：Posit ALU 標準元件面積 <strong style="color:#a5b4fc">−8.37%</strong>、繞線長度 −11.50%；RISC-V 核心面積 −4.64%、線長 −5.25%；SHA-256 核心面積 −4.68%、線長 −9.93%。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍如何驗證</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">閘門有三層：agent 只能改一個檔案；每顆元件必須由主機端跑過 <strong style="color:#a5b4fc">DRC、LVS 與可繞線性檢查</strong>；而且要<strong style="color:#a5b4fc">贏過它取代的原 PDK 元件</strong>才能入庫。這和今天主軸的「驗證過才入庫」是同一個思路，只是入庫的對象從文字經驗換成了元件。🔗 <a href="https://arxiv.org/abs/2612.07261" style="color:#06b6d4;">閱讀原文</a>｜來源：arXiv 2612.07261</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px 0;">▍限制與風險</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><span style="color:#94a3b8;">【編輯分析】</span>論文紀錄中，Claude Opus 5.5 第一輪就產出合格元件，測試的開放權重模型則一顆也沒做成，可見效果高度依賴模型能力。實驗在 130nm 成熟節點進行，先進節點的設計規則複雜得多，能否複製仍是未知數。另外，摘要沒有說明時序／功耗特性化（liberty）與量產簽核如何處理。這是尚未同行審查的學術成果，不代表任何代工廠或 EDA 商已導入。</p>
+
+<p style="font-size:15px;line-height:1.7;color:#67e8f9;font-weight:700;margin:16px 0 0 0;">👷 對半導體工作者的意義：元件庫與實體設計團隊可以留意「設計專屬元件」這個過去做不起的優化。值得嘗試的第一步，是在成熟節點或開源 PDK 上，用既有 DRC/LVS 流程當閘門，讓 AI 草擬幾顆高頻使用的複合元件，評估面積與線長收益。</p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 反思時間 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:13px;">
+<tr><td style="padding:22px;">
+<div style="font-size:18px;font-weight:800;color:#ffffff;margin-bottom:10px;">🪞 反思時間</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;">如果 AI 修好問題的經驗可以存下來重用，你的團隊目前用什麼標準決定一條經驗「值得入庫」？只看測試通過，會漏掉哪些長期成本？</li>
+<li style="margin-bottom:8px;">在你的工作裡（例如腳本、約束、良率分析報表），哪些經驗會隨製程、工具版本或產品世代過期？該由誰、多久檢查一次，決定哪些經驗要「遺忘」？</li>
+<li>當經驗庫比模型本身更能代表團隊的專業，你會把它當成需要保密、版本控管和存取權限的智慧財產來管理嗎？換供應商時，它能不能跟著走？</li>
+</ul>
+<p style="font-size:15px;line-height:1.7;color:#a5b4fc;font-weight:700;margin:14px 0 0 0;">🎒 今日帶走：模型會換代，經驗手冊會累積；只讓驗證過的經驗入庫，agent 才會越用越好用。</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 歷史電子報入口 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:17px;font-weight:800;color:#ffffff;margin-bottom:8px;">📚 想回顧之前的內容？</div>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0 0 8px 0;">所有歷史電子報都整理在 Notion，你可以回頭複習主題、概念與反思題。</p>
+<p style="font-size:15px;margin:0;"><a href="https://app.notion.com/p/penguin-ai-newsletter/23f4347deda7421789bbc1a268641b6a?v=bf5682be5903477c8af499c20f1e7312&amp;source=copy_link" style="color:#06b6d4;text-decoration:underline">查看歷史電子報</a></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- Footer -->
+<tr><td style="padding:8px 12px 24px 12px;text-align:center;">
+<p style="font-size:14px;color:#94a3b8;margin:0 0 8px 0;">📬 分享給朋友：<a href="https://docs.google.com/forms/d/e/1FAIpQLSdlEPKY-WVX04AwPuY-HLF3JCW3Nu3x_dbDnivVlvtxrBNKCw/viewform" style="color:#06b6d4;text-decoration:underline">訂閱這份電子報</a></p>
+<p style="font-size:13px;color:#64748b;margin:0 0 8px 0;">不想再收到？<a href="https://docs.google.com/forms/d/e/1FAIpQLSfpyCEqZ0ls8fPpJBMI96RuDxkrPI6hO-1ryiOYXN9hfRXuUQ/viewform" style="color:#64748b;text-decoration:underline">點此退訂（10 秒，下期生效）</a></p>
+<p style="font-size:12px;color:#475569;margin:0;">© 2026 企鵝的 AI 每日電子報🐧 · 本信件由 AI 自動生成，所有正式資訊均來自第一手官方來源</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>
