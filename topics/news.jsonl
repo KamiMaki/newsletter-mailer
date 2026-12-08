@@ -1721,3 +1721,19 @@
 {"date": "2026-12-08", "title": "主軸：Agent 開始寫「失敗紀錄簿」——進步不必等新模型，把驗證過的經驗留下來重用（EvoFoundry＋S-Code＋HF Harness Adapters＋Google 長期模擬；經驗累積/持續學習/記憶 facet）"}
 {"date": "2026-12-08", "title": "概念：災難性遺忘（Catastrophic Forgetting）——新訓練覆蓋舊能力，EWC/LoRA 只能減緩，經驗先放權重之外"}
 {"date": "2026-12-08", "title": "半導體專區：EDA 工具｜LLM agent 擴充 PDK 標準元件庫：模型畫圖、DRC/LVS/繞線閘門裁決（AION arXiv 2612.07261，今日研究）"}
+{"date": "2026-12-09", "title": "Pilato〈Reproducible but Not Robust〉：開源 RTL-to-GDS（ORFS/LibreLane）約 1,900 次跑分，等價輸入使有效時脈晃最多 8.7%（罕見種子 32%）、挑 10 次最好假進步 5.1%、28 個已發表結果 7 個與雜訊分不開（arXiv 2612.09567）"}
+{"date": "2026-12-09", "title": "四次邏輯合成回饋策略：面積/延遲分開回饋 vs 固定組合 ADP −6.77%、97.5% 區間 [−18.47,+4.94]%，依 ±1% 預訂規則無法下結論（arXiv 2612.11467）"}
+{"date": "2026-12-09", "title": "SiliconEye 硬體設計多模態基準：6,000+ 張圖、100 題、模型 55%–90%，圖嚴重劣化仍常答對疑似猜題（arXiv 2612.09904，NeurIPS AI for Chip Design 工作坊）"}
+{"date": "2026-12-09", "title": "Ai2 SPECTER3 論文/專利檢索向量模型：base 0.6B nDCG@10 0.828 vs SPECTER2 0.721，LLM 判定清理評測負例、ModernBERT 過濾訓練負例（12/8）"}
+{"date": "2026-12-09", "title": "SiliconCoder：27B 半導體程式模型，知識樹資料飛輪，10 基準平均 70.93% vs 基礎 52.47%、token −37.2%、整體持平 2.8T 老師 Kimi K3（arXiv 2612.09384，自報）"}
+{"date": "2026-12-09", "title": "EvoSVA：多代理演化生成 SVA，形式驗證＋覆蓋回饋避免空轉斷言、成敗經驗蒸餾成技能（arXiv 2612.10971）"}
+{"date": "2026-12-09", "title": "NVIDIA NeurIPS 開放模型：Nemotron-Cascade 獲最佳論文（逐領域 RL，14B 程式基準勝老師 DeepSeek-R1-0528）、Nemotron-Labs-Sigma、STRATA 氣象模擬器、NeMo User Sim（12/7）"}
+{"date": "2026-12-09", "title": "Claude Managed Agents 工作負載授權（workload authorization grants）beta：agent 以自身身分呼叫 OAuth MCP 免存密鑰；Centralized Management 結束 beta（12/8）"}
+{"date": "2026-12-09", "title": "🔄 GitHub Actions 工作流程日誌機密掃描 GA：GHEC＋Secret Protection/GHAS、預設關閉、私有 repo 每類機密最多 10 則警示（12/8）"}
+{"date": "2026-12-09", "title": "🔄 Hugging Face 後量子 SSH：12/9 09:00 UTC 輪換主機金鑰（ssh-mldsa44-ed25519）、停收 SHA-1 ssh-rsa 與 DSA（12/8 公告）"}
+{"date": "2026-12-09", "title": "Google Nano Banana 3 上架 Vercel AI Gateway：最高 4K、透明背景 PNG、可調 thinkingLevel（12/8）"}
+{"date": "2026-12-09", "title": "阿里巴巴 HappyWan 影片模型：單次生成 45 秒、最多 70 個參考輸入（12/8）"}
+{"date": "2026-12-09", "title": "Vercel Workflow SDK 持久化速率限制：共用金鑰跨專案/環境限流、等待不耗運算（12/8）"}
+{"date": "2026-12-09", "title": "主軸：AI 晶片設計的成績單先問差距有沒有大過雜訊——等價輸入重跑的雜訊底線、配對比較、預訂判定門檻、考題與答案卷也要驗（Pilato RTL-to-GDS 雜訊＋四次合成無法下結論＋SiliconEye 猜題＋SPECTER3 清理負例；評測雜訊/統計判讀 facet）"}
+{"date": "2026-12-09", "title": "概念：信賴區間（Confidence Interval）——報範圍不報單點，跨過 0 代表資料不足以分辨而非兩者相同"}
+{"date": "2026-12-09", "title": "半導體專區：IC 製造｜晶圓廠派工（Lot Dispatching）的強化學習：全廠自注意力派工員 vs 層級規則（Tassel/Infineon SMT2020 arXiv 2302.07162＋Polimi/ST 事件驅動 RL arXiv 2606.10705，背景）"}
