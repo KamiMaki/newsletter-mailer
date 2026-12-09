@@ -1737,3 +1737,18 @@
 {"date": "2026-12-09", "title": "主軸：AI 晶片設計的成績單先問差距有沒有大過雜訊——等價輸入重跑的雜訊底線、配對比較、預訂判定門檻、考題與答案卷也要驗（Pilato RTL-to-GDS 雜訊＋四次合成無法下結論＋SiliconEye 猜題＋SPECTER3 清理負例；評測雜訊/統計判讀 facet）"}
 {"date": "2026-12-09", "title": "概念：信賴區間（Confidence Interval）——報範圍不報單點，跨過 0 代表資料不足以分辨而非兩者相同"}
 {"date": "2026-12-09", "title": "半導體專區：IC 製造｜晶圓廠派工（Lot Dispatching）的強化學習：全廠自注意力派工員 vs 層級規則（Tassel/Infineon SMT2020 arXiv 2302.07162＋Polimi/ST 事件驅動 RL arXiv 2606.10705，背景）"}
+{"date": "2026-12-10", "title": "Claude Messages API 非同步工具（async tools）GA：慢工具先回 status running、Claude 續做其他事、wait 工具，Managed Agents 非同步工具 beta（12/9）"}
+{"date": "2026-12-10", "title": "Google Gemini agent 企業版分階段全球推出：雲端長流程闔上筆電續跑、排程/週期、team minis 自有 Workspace 帳號、管理員可加 Claude Opus/Sonnet 5.5、OpenAI 模型下週預覽（12/9）"}
+{"date": "2026-12-10", "title": "IBM CUGA 事件服務與頻道：CRON/PUSH（42 觸發器＋webhook）/POLL 喚醒 agent、等待不呼叫模型、GitHub 唯讀監看示範（HF 部落格 12/9）"}
+{"date": "2026-12-10", "title": "Vercel Board 支援 MCP Events：agent 訂閱看板/頻道/串，簽章 webhook 喚醒、CI 失敗自動修復回覆（12/9）"}
+{"date": "2026-12-10", "title": "Claude Managed Agents 自架版一鍵暫停 agent＋自訂工具權限政策 auto/always_ask（12/9）"}
+{"date": "2026-12-10", "title": "阿里雲 AgentCore 升級：每個 agent 獨立 Agent Identity、多版本灰度、跨 session 追蹤、自動優化人決定採用（12/9）"}
+{"date": "2026-12-10", "title": "Hugging Face recall-eval：676 題 coding agent 紀錄記憶檢索基準，BM25 前 30 漏答 19–33%、加前後文 +15–30 點（12/9）"}
+{"date": "2026-12-10", "title": "Anthropic Explore beta：Team/Enterprise 內部分享 Claude artifacts、Make your own 私人複本、公開頁（12/9）"}
+{"date": "2026-12-10", "title": "Claude Enterprise 治理：Security posture 結束 beta、Compliance API 顯示 Purview 敏感度標籤、IP 允許清單 Admin API beta（12/9）"}
+{"date": "2026-12-10", "title": "GitHub Dependabot 對一年無活動 repo 暫停並封存警示，push 自動恢復（12/8）"}
+{"date": "2026-12-10", "title": "AssertLLM-Agent：規格生成 SVA＋FPV/覆蓋/突變回饋，20 份規格 RTL 後 100% FPV、92% 突變擊殺（arXiv 2612.12814）"}
+{"date": "2026-12-10", "title": "NeuralSkeleton：生成模型預測 RSMA 繞線骨架熱度圖＋啟發式精修，距最佳解平均 0.35%，AAAI 2027（arXiv 2612.13547）"}
+{"date": "2026-12-10", "title": "主軸：AI 不再陪你乾等——工作改成交辦、掛起、被事件叫醒（Claude async tools＋Gemini agent 雲端長任務＋IBM CUGA 事件喚醒＋Vercel Board MCP Events；非同步/等待/事件觸發 facet）"}
+{"date": "2026-12-10", "title": "概念：輪詢 vs. 推送（Polling vs. Push／Webhook）——推送為主、輪詢補漏，處理端需冪等"}
+{"date": "2026-12-10", "title": "半導體專區：EDA 工具｜時序導向 Steiner 樹（RSMA）繞線骨架的生成式預測（NeuralSkeleton arXiv 2612.13547，今日研究）"}
