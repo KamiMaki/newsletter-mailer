@@ -1752,3 +1752,18 @@
 {"date": "2026-12-10", "title": "主軸：AI 不再陪你乾等——工作改成交辦、掛起、被事件叫醒（Claude async tools＋Gemini agent 雲端長任務＋IBM CUGA 事件喚醒＋Vercel Board MCP Events；非同步/等待/事件觸發 facet）"}
 {"date": "2026-12-10", "title": "概念：輪詢 vs. 推送（Polling vs. Push／Webhook）——推送為主、輪詢補漏，處理端需冪等"}
 {"date": "2026-12-10", "title": "半導體專區：EDA 工具｜時序導向 Steiner 樹（RSMA）繞線骨架的生成式預測（NeuralSkeleton arXiv 2612.13547，今日研究）"}
+{"date": "2026-12-11", "title": "NVIDIA〈The Open Data Behind Nemotron Models〉：7 個 Nemotron 3/3.5 模型 72 個公開資料集、預訓練約 25T token、3 Ultra RL 約 33.8 萬題、AA 開放指數 83（12/10）"}
+{"date": "2026-12-11", "title": "歐盟 AI 辦公室有害操縱評測報告：19 基準/10 風險情境、首批 16 個，HF 評測卡＋執行軌跡上 Hub，Sonnet 5.5 約 1/6 被內容過濾器擋下可翻轉與 GPT-6 Luna 排名（12/9 報告、12/10 HF）"}
+{"date": "2026-12-11", "title": "Ai2 預告下一代 Olmo：72.6B 總/4.1B 啟動 MoE、3,072 TPU v4、17.8 天、14T token、MFU 12%→30%、自報比 Olmo 3 32B 少約 70% 訓練算力，2027 初釋出（12/10）"}
+{"date": "2026-12-11", "title": "Coding Agents Can Hide and Restore Facts in Model Weights：13 個中救回 10 個，梯度遺忘 18 個中 13 個仍偏向舊答案 3–8 nats（arXiv 2612.15395）"}
+{"date": "2026-12-11", "title": "Google DeepMind AlphaFold Kinome：372 個人類激酶正確答案通常前 12 名，六物種 1.5 億筆預測進 AlphaFold DB（12/10）"}
+{"date": "2026-12-11", "title": "Closure Soundness：100% 功能覆蓋保證什麼，1D covergroup 保證 0、KRP 85.7–100%（arXiv 2612.14358）"}
+{"date": "2026-12-11", "title": "Claude Duet 取消候補名單、結束研究預覽，150+ 國 Pro/Max/Ultra/Team，Enterprise 私人 beta（12/10）"}
+{"date": "2026-12-11", "title": "Google Gemini Transcribe 1／Live 1：8 小時批次、93 語、2.2% WER、即時 8kHz、1,000 自訂詞（12/10）"}
+{"date": "2026-12-11", "title": "GitHub Copilot 程式化工具呼叫公開預覽：run_program 沙箱 JavaScript 串接工具（12/10）"}
+{"date": "2026-12-11", "title": "Google 開源 AX Agent Executor v0.4：YAML 宣告 agent 沙箱/網路/憑證，kind 或 GKE（12/10）"}
+{"date": "2026-12-11", "title": "Synopsys Sentaurus II TCAD：agent 工作流＋物理 AI 代理模型＋GPU，設計空間最多 100 倍、最多快 10 倍，2027 初 GA（12/10）"}
+{"date": "2026-12-11", "title": "GENIE：coding agent 在 Coyote v2 殼層做 FPGA 加速器，75 次 91% 功能正確、72% 吞吐達標 10% 內（arXiv 2612.15051）"}
+{"date": "2026-12-11", "title": "主軸：AI 開始附成分表與檢驗紀錄——公開訓練資料清單、評測執行軌跡、訓練帳本（Nemotron 開放資料＋歐盟 AI 辦公室評測卡＋Ai2 Olmo 訓練帳＋查不到≠已刪除；透明度/可重現/可稽核證據 facet）"}
+{"date": "2026-12-11", "title": "概念：模型卡與資料卡（Model Cards / Datasheets for Datasets）——發布者自寫的說明書，不保證品質，告訴你該用什麼條件驗"}
+{"date": "2026-12-11", "title": "半導體專區：IC 製造｜蝕刻配方開發的人機協作：專家先探路、貝氏最佳化接手，成本約減半（Lam Research Kanarik et al. Nature 2023，背景）"}

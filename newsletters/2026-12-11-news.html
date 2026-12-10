@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企鵝的 AI 每日電子報🐧 2026-12-11</title>
+</head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#0f0f0f;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:650px;width:100%;">
+
+<!-- Header -->
+<tr><td style="padding:0 0 20px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:28px 26px;">
+<p style="margin:0;font-size:24px;font-weight:800;color:#ffffff;">企鵝的 AI 每日電子報🐧</p>
+<p style="margin:6px 0 0 0;font-size:14px;color:#e0e7ff;">每日精選 AI 動態 · 讓你掌握未來</p>
+<p style="margin:12px 0 0 0;font-size:13px;color:#ffffff;font-weight:700;">2026-12-11（週五）</p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 30 秒重點 -->
+<tr><td style="padding:0 0 20px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:22px 24px;">
+<p style="margin:0 0 12px 0;font-size:18px;font-weight:800;color:#ffffff;">⚡ 30 秒重點</p>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;"><strong style="color:#ffffff;">今日主軸：AI 開始附上「成分表」和「檢驗紀錄」。</strong>12/9–12/10，NVIDIA 公開 Nemotron 用到的 72 個訓練資料集，歐盟 AI 辦公室的評測連每一次執行的軌跡都放上 Hugging Face，Ai2 則把一次大模型訓練的時間帳一項項攤開。</li>
+<li style="margin-bottom:8px;">成績單不再只給一個分數。歐盟評測裡有個例子：Claude Sonnet 5.5 約六分之一的情境被 API 端的內容過濾器擋下，<strong style="color:#a5b4fc">這些情境算不算失敗，會讓它和 GPT-6 Luna 的排名對調</strong>。</li>
+<li style="margin-bottom:8px;">反面提醒：一篇新論文發現，經過「遺忘」處理的模型，有 13/18 仍偏向舊答案。<strong style="color:#a5b4fc">稽核什麼都沒找到，不等於東西不在</strong>。</li>
+<li style="margin-bottom:8px;">其他訊號：Claude Duet 取消候補名單，開放 150 多國使用；Google 發布 Gemini Transcribe 1 語音轉寫模型；GitHub Copilot 預覽「寫程式一次呼叫多個工具」；Google 開源 AX，用 YAML 描述 agent 沙箱，可部署到 Kubernetes。</li>
+<li><strong style="color:#67e8f9;">對半導體工作者最相關：</strong>Synopsys 推出 Sentaurus II TCAD，加入 agent 流程與 AI 代理模型。半導體專區介紹 Lam Research 的研究：蝕刻配方開發時，資深工程師先探路、演算法再接手，成本約只要工程師單獨做的一半。</li>
+</ul>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 今天的主軸 -->
+<tr><td style="padding:0 0 20px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:13px;">
+<tr><td style="padding:24px 24px;">
+<span style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#ffffff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🎯 今天的主軸</span>
+<p style="margin:14px 0 16px 0;font-size:19px;font-weight:800;color:#ffffff;line-height:1.5;">AI 開始附上成分表與檢驗紀錄：公開的不只權重，還有訓練資料、評測軌跡和訓練帳本</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍共同變化</p>
+<p style="margin:0 0 16px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">買一瓶醬油，包裝上會有成分表；如果是要進工廠的原料，還會附一份第三方檢驗報告，寫明怎麼抽樣、用什麼方法、在哪個實驗室驗的。過去的「開源模型」比較像只給你那瓶醬油：權重可以下載，但用了哪些資料訓練、分數怎麼測出來的，多半只有一段文字說明。12/9–12/10 這兩天，三件事都在補上包裝背面：<strong style="color:#a5b4fc">訓練資料清單、每一次評測執行的原始紀錄，以及訓練過程的時間帳</strong>。說回技術：大家開始公開的是能重跑、能抽查的<strong style="color:#a5b4fc">中間產物</strong>，不只是最後的模型檔和一個分數。</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍為什麼放在一起看</p>
+<p style="margin:0 0 10px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">三件事剛好各補一段：</p>
+<p style="margin:0 0 10px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">① <strong style="color:#a5b4fc">原料（訓練資料）</strong>：NVIDIA 在 Hugging Face 整理出 7 個 Nemotron 3／3.5 模型用到的資料，共 <strong style="color:#a5b4fc">72 個公開資料集</strong>。Nano 和 Super 的預訓練約 25 兆 token，3 Ultra 的強化學習（RL）題庫約 33.8 萬題，其中約四分之一練的是「照指令做事」。每張資料集卡片都會標明它訓練過哪些模型。官方也寫明，這些只是實際訓練資料的<strong style="color:#a5b4fc">一部分</strong>，影像資料只公開標註和來源連結。<br>🔗 <a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" style="color:#06b6d4;">閱讀原文</a> ｜ 來源：NVIDIA on Hugging Face（12/10）</p>
+<p style="margin:0 0 10px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">② <strong style="color:#a5b4fc">檢驗（評測紀錄）</strong>：歐盟執委會 12/9 發布由 AI 辦公室委託的〈Evaluating AI Models for Harmful Manipulation〉報告，用 19 個基準、10 種風險情境檢查模型會不會操縱使用者，首批公開 16 個基準的結果。Hugging Face 與 EvalEval 聯盟把結果做成「評測卡」，<strong style="color:#a5b4fc">每一次執行的軌跡都放上 Hub</strong>，任何人都能點開逐筆檢查。這份公開資料立刻派上用場：Claude Sonnet 5.5 約 1/6 的情境在模型回答完之前就被供應商的內容過濾器擋下。把這些情境算成失敗，Sonnet 低於 GPT-6 Luna；不算，它就排在前面。<br>🔗 <a href="https://huggingface.co/blog/evaleval-eu-ai-office" style="color:#06b6d4;">閱讀原文</a> ｜ 來源：Hugging Face Blog（12/10，作者註明非執委會官方立場）</p>
+<p style="margin:0 0 16px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">③ <strong style="color:#a5b4fc">製程紀錄（訓練帳本）</strong>：Ai2 預告下一代 Olmo。這是一個總參數 72.6B、每個 token 只啟動 4.1B 的混合專家模型（MoE），用 3,072 顆 TPU v4 跑了 17.8 天、看過 14 兆 token。文章把 422 小時的牆鐘時間拆給你看：96.3% 在訓練、1.7% 存檔與評測、2.0% 從非預期重啟中恢復。峰值 MFU（模型實際用到的算力比例）從 10 月初的 12% 調到約 30%。Ai2 自報，初步評測已追平或超過 Olmo 3 32B，訓練算力約少 70%，目標 2027 年初釋出。<br>🔗 <a href="https://huggingface.co/blog/allenai/google-cloud-neurips" style="color:#06b6d4;">閱讀原文</a> ｜ 來源：Ai2 on Hugging Face（12/10）</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍過去 vs. 現在</p>
+<p style="margin:0 0 16px 0;font-size:15px;line-height:1.7;color:#cbd5e1;"><strong style="color:#a5b4fc">過去</strong>：排行榜上一個數字，技術報告裡一句「以高品質網頁與合成資料訓練」。分數怎麼來的、資料從哪來，外人只能相信。<strong style="color:#a5b4fc">現在</strong>：資料集可以下載，評測可以逐筆重播，訓練時間花在哪裡也看得到。NVIDIA 引用 Mozilla 9 月的報告：在 16 個開放模型系列中，Nemotron 是唯一公開任何訓練資料的。這說明攤開原料的仍是少數，但已經開始有人比「誰攤得多」。</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍背後邏輯</p>
+<p style="margin:0 0 16px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">（編輯分析）三方的動機不同，但都走到同一個方向。NVIDIA 要讓開發者在它的工具鏈上做自己的模型，公開資料等於公開「配方的半成品」，也寫明未來五年要投入 260 億美元，多數用在開放模型。監管方要的是<strong style="color:#a5b4fc">可稽核</strong>：分數一旦拿來做合規判斷，就得說清楚擋下的回應算誰的、模擬使用者是哪個模型。研究方則是靠「可重現」建立信用。共同點是：<strong style="color:#a5b4fc">一旦 AI 被拿來做採購、合規或上線決策，單一分數撐不起責任</strong>，大家要看的是能重跑的證據。</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍對你的工作</p>
+<p style="margin:0 0 16px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">半導體人其實很熟這套邏輯：導入一顆新料件，不會只看規格書第一頁，還要看可靠度報告的測試條件、樣本數和失效判定。（編輯分析）選模型放進內部設計或製造流程時，可以用同樣的標準問三件事：<strong style="color:#a5b4fc">訓練資料有沒有清單、評測有沒有原始紀錄、我能不能用自己的題目重跑</strong>。像歐盟報告那種「過濾器擋下算不算失敗」的判定差異，換到內部評估 RTL 生成或良率分析助手時一樣存在：逾時、拒答、格式錯，各算成績的哪一格，要先寫死再比較。</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍限制與待驗證</p>
+<p style="margin:0 0 16px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">公開不等於乾淨。NVIDIA 公開的是部分資料，合成資料由 DeepSeek、Qwen、Mistral 等多家模型生成，文章沒有談著作權審查。歐盟評測作者自己說結果只是「起點」，任務選擇、模擬使用者用哪個模型等設定都會影響解讀；目前只測了三個閉源模型。Ai2 新模型的數字是預釋出前的初步評測，checkpoint 目前只開放非商業研究申請。另一個更根本的問題見下方衍生新聞：<strong style="color:#a5b4fc">就算資料和紀錄都公開，「查不到」也不能證明「沒有」</strong>。</p>
+
+<div style="background:#252525;border-radius:8px;padding:12px;margin:0 0 16px 0;">
+<p style="margin:0;font-size:14px;line-height:1.7;color:#cbd5e1;"><strong style="color:#a5b4fc">👤 延伸解讀</strong>：歐盟評測文章的作者群（Hugging Face 政策團隊與 EvalEval 聯盟）主張，評測的選擇，包括重跑幾次、由哪個模型當評審，都應該和分數一起記錄。他們把目標說得很直接：可稽核與可重用。這是作者觀點，不是執委會的官方立場。</p>
+</div>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍重點一句話</p>
+<p style="margin:0;font-size:15px;line-height:1.7;color:#ffffff;font-weight:700;">選模型像驗料件：先看分數，再要成分表和原始檢驗紀錄，最後用自己的題目重跑一次。</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 1 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 24px;">
+<span style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<p style="margin:10px 0 8px 0;font-size:17px;font-weight:800;color:#ffffff;">「查不到」不等於「已刪除」：coding agent 能把事實藏進權重，也能挖回來</p>
+<p style="margin:0 0 8px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">12/9 的 arXiv 論文讓一個 agent 不經梯度訓練，就把虛構事實藏進約 1B 參數的 Qwen、Llama、Gemma 模型，另一個 agent 在 13 個 checkpoint 中救回 10 個。更關鍵的是：用梯度做「遺忘」處理的 18 個模型，agent 雖然一個都沒救回，但其中 <strong style="color:#a5b4fc">13 個仍偏向被「遺忘」的答案</strong>，每個 token 高出 3–8 nats。這是主軸的反面：公開與稽核很重要，但<strong style="color:#a5b4fc">稽核方法本身也有盲區</strong>。</p>
+<p style="margin:0 0 8px 0;font-size:14px;color:#94a3b8;font-style:italic;">💡 重點一句話：稽核報告該寫「沒能找回」，而不是「已經移除」。</p>
+<p style="margin:0;font-size:14px;"><a href="https://arxiv.org/abs/2612.15395" style="color:#06b6d4;">🔗 閱讀原文</a> <span style="color:#64748b;">｜ 來源：arXiv 2612.15395（12/9，單一作者預印本）</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 2 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 24px;">
+<span style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<p style="margin:10px 0 8px 0;font-size:17px;font-weight:800;color:#ffffff;">AlphaFold Kinome：1.5 億筆預測直接公開進資料庫</p>
+<p style="margin:0 0 8px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">Google DeepMind 以 AlphaFold 3 為基礎，預測細胞裡哪一種激酶會在哪個位點加上磷酸根。已知位點中，超過 95% 不知道是哪個激酶負責。在 372 個人類激酶中，正確答案通常排在前 12 名，濕實驗的胜肽篩選則約在前 33 名。DeepMind 和 EMBL-EBI 把<strong style="color:#a5b4fc">六個物種、超過 1.5 億筆預測</strong>放進 AlphaFold 資料庫，非商業研究可免費使用。和主軸的關係：公開的不是模型分數，而是可以逐筆驗證的<strong style="color:#a5b4fc">預測結果本身</strong>。</p>
+<p style="margin:0 0 8px 0;font-size:14px;color:#94a3b8;font-style:italic;">💡 重點一句話：把每一筆預測攤開，等於邀請全世界的實驗室幫你抽檢。</p>
+<p style="margin:0;font-size:14px;"><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" style="color:#06b6d4;">🔗 閱讀原文</a> <span style="color:#64748b;">｜ 來源：Google DeepMind Blog（12/10）</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 3 -->
+<tr><td style="padding:0 0 20px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 24px;">
+<span style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<p style="margin:10px 0 8px 0;font-size:17px;font-weight:800;color:#ffffff;">覆蓋率 100% 到底保證什麼？驗證界的「分數 vs. 證據」</p>
+<p style="margin:0 0 8px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">12/9 的 arXiv 論文提出「收斂健全度」（closure soundness）：一組功能覆蓋群組在 100% 收斂後，保證能暴露的錯誤比例。實驗發現，一維覆蓋群組對保留下來的 axi_addr 錯誤<strong style="color:#a5b4fc">一個都不保證</strong>；作者提出的 KRP 方法在兩個模組上保證 85.7–100%，第三個模組只有 54.5–63.6%。和主軸同一個道理：<strong style="color:#a5b4fc">一個漂亮的數字，要搭配它「保證了什麼」一起看</strong>。</p>
+<p style="margin:0 0 8px 0;font-size:14px;color:#94a3b8;font-style:italic;">💡 重點一句話：覆蓋率收斂是里程碑，不是錯誤已清空的證明。</p>
+<p style="margin:0;font-size:14px;"><a href="https://arxiv.org/abs/2612.14358" style="color:#06b6d4;">🔗 閱讀原文</a> <span style="color:#64748b;">｜ 來源：arXiv 2612.14358（12/9）</span></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 其他快訊 -->
+<tr><td style="padding:0 0 20px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:22px 24px;">
+<p style="margin:0 0 12px 0;font-size:18px;font-weight:800;color:#ffffff;">📎 其他快訊</p>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0">Claude Duet 取消候補名單</strong>：Anthropic 的主動式工作 agent 結束研究預覽，開放 150 多個國家的 Pro、Max、Ultra、Team 方案使用，Enterprise 為私人 beta；歐洲經濟區、英國、瑞士尚未開放。它會自己看信箱和行事曆、主動接任務，付款或刪除等動作仍需要你核准。🔗 <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" style="color:#06b6d4;">來源：Claude（12/10）</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0">Gemini Transcribe 1／Live 1</strong>：Google 推出兩款語音轉寫模型。批次版可處理最長 8 小時的音訊、93 種語言、最多分辨 8 位說話者，字錯率 2.2%；即時版支援 8kHz 電話音質，可加入最多 1,000 個自訂詞彙。會議紀錄、客服錄音這類工作，現在可以塞進專有名詞表，降低術語被聽錯的機率。🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" style="color:#06b6d4;">來源：Google Blog（12/10）</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0">GitHub Copilot 程式化工具呼叫（公開預覽）</strong>：模型改成寫一小段 JavaScript，在受限沙箱裡一次串接、迴圈、篩選多個工具呼叫，只把最後結果交回模型；需 Copilot CLI v1.0.123 以上，預設關閉。這延續了「用程式碼調度工具」的路線，GitHub 沒有公布效能數字。🔗 <a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" style="color:#06b6d4;">來源：GitHub Changelog（12/10）</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0">Google 開源 AX（Agent Executor）</strong>：用 YAML 宣告 agent 的沙箱、檔案、網路規則與憑證，同一份設定可以在本機 kind 叢集或 GKE 上跑，目前是開發者預覽 v0.4。對 IT 團隊來說，agent 的權限可以像其他 Kubernetes 工作負載一樣做版本控管和審查。🔗 <a href="https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/" style="color:#06b6d4;">來源：Google Developers Blog（12/10）</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0">Synopsys Sentaurus II TCAD</strong>：新一代製程與元件模擬平台改成以 Python 為主，加入 agent 工作流（從設定一路到用晶圓廠數據校準）、以 TCAD 結果訓練的物理 AI 代理模型，以及 GPU 加速。官方宣稱可探索的設計空間最多擴大 100 倍、出結果最多快 10 倍（與未加入這些功能的 Synopsys TCAD 相比）；目前開放早期使用，首批功能預計 2027 年初正式推出。🔗 <a href="https://news.synopsys.com/2026-12-10-Synopsys-Announces-Next-Generation-TCAD-Platform-to-Advance-Semiconductor-R-D-and-Manufacturing" style="color:#06b6d4;">來源：Synopsys News（12/10）</a></li>
+<li><strong style="color:#e2e8f0">GENIE：讓 coding agent 直接做 FPGA 加速器</strong>：ETH 團隊讓 agent 根據白話需求，在 Coyote v2 殼層的固定介面上開發 FPGA 加速器。75 次 Claude 實驗中，91% 在 FPGA 上功能正確，72% 的吞吐量與目標差距在 10% 以內，每次成本最多幾十美元。固定介面就像給 agent 的護欄，是硬體設計交給 AI 的一種可行切法。🔗 <a href="https://arxiv.org/abs/2612.15051" style="color:#06b6d4;">來源：arXiv 2612.15051（12/9）</a></li>
+</ul>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 今日概念 -->
+<tr><td style="padding:0 0 20px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:22px 24px;">
+<p style="margin:0 0 12px 0;font-size:18px;font-weight:800;color:#ffffff;">📖 今日概念｜模型卡與資料卡（Model Cards / Datasheets for Datasets）</p>
+<p style="margin:0 0 10px 0;font-size:15px;line-height:1.7;color:#cbd5e1;"><strong style="color:#a5b4fc">定義</strong>：隨模型或資料集一起發布的標準化說明文件。模型卡寫用途、評測條件、已知限制；資料卡寫資料從哪來、怎麼收集與清理、適合和不適合拿來做什麼。這兩個概念分別由 Google 研究者（Mitchell 等，2019）與 Gebru 等（2018）提出。</p>
+<p style="margin:0 0 10px 0;font-size:15px;line-height:1.7;color:#cbd5e1;"><strong style="color:#a5b4fc">生活化比喻</strong>：模型卡像藥品仿單，寫適應症、副作用和禁忌；資料卡像食材的產地履歷。說回技術：它們不保證品質，只是讓你知道<strong style="color:#a5b4fc">該拿什麼條件去驗</strong>。</p>
+<p style="margin:0 0 10px 0;font-size:15px;line-height:1.7;color:#cbd5e1;"><strong style="color:#a5b4fc">工作中的例子</strong>：團隊想用開源模型做製程異常報告摘要。模型卡說它主要用英文網頁和程式碼訓練、沒有測過長表格，你就知道要先準備中英夾雜的報告和大表格當驗收題，而不是直接相信排行榜分數。</p>
+<p style="margin:0 0 10px 0;font-size:15px;line-height:1.7;color:#cbd5e1;"><strong style="color:#a5b4fc">常見誤解</strong>：「有卡片就代表透明、可信。」卡片內容是發布者自己寫的，可能不完整，也可能過時。今天的歐盟評測卡更進一步，附上原始執行軌跡，讓別人能拿紀錄對照卡片上寫的東西。</p>
+<p style="margin:0;font-size:15px;line-height:1.7;color:#cbd5e1;"><strong style="color:#a5b4fc">與今天主軸的關係</strong>：Nemotron 的每張資料集卡片都標明它訓練過哪些模型，歐盟評測把結果做成評測卡。主軸講的「成分表與檢驗紀錄」，具體形式就是這些卡片，加上卡片背後可以下載、可以重跑的檔案。</p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 半導體 AI 專區 -->
+<tr><td style="padding:0 0 20px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:22px 24px;">
+<p style="margin:0 0 10px 0;font-size:18px;font-weight:800;color:#ffffff;">🏭 半導體 AI 專區｜蝕刻配方開發：人先探路、演算法接手</p>
+<p style="margin:0 0 14px 0;"><span style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">IC 製造</span> <span style="display:inline-block;background:#252525;color:#fbbf24;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;">背景知識</span></p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍問題與流程位置</p>
+<p style="margin:0 0 14px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">新節點或新結構導入時，製程工程師要開發一套蝕刻配方：調氣體流量、壓力、功率等參數，讓孔洞深度、側壁角度、關鍵尺寸同時達標。每試一次都要消耗晶圓和量測時間。<strong style="color:#a5b4fc">背景知識</strong>：Lam Research 2023 年發表在 Nature 的研究，用一個虛擬製程模擬「在二氧化矽上蝕刻高深寬比孔洞」，共有 11 個輸入參數、6 個輸出指標。完全隨機挑一組配方，命中目標的機率只有 0.003%。</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍AI 如何介入</p>
+<p style="margin:0 0 14px 0;font-size:15px;line-height:1.7;color:#cbd5e1;"><strong style="color:#a5b4fc">過去</strong>是工程師憑經驗一批一批試。研究中最好的資深工程師達標成本是 10.5 萬美元，資深者大約只要資淺者一半的成本。<strong style="color:#a5b4fc">只用演算法</strong>（三種貝氏最佳化）從零開始，300 次嘗試只有 13 次比專家便宜，不到 5%，因為一開始沒有資料，只能亂猜。<strong style="color:#a5b4fc">改良做法是「人先、機器後」</strong>：專家先跑一段，把試過的數據和縮小後的參數範圍交給演算法接手。在最佳交接點，成本中位數降到 5.2 萬美元，約為專家單獨做的一半。交接點也很關鍵：太早交接，演算法常常失敗；太晚交接，成本又回升，成本對交接時間呈 V 形。</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍資料與產出</p>
+<p style="margin:0 0 14px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">輸入是「配方 → 量測結果」的成對資料加上專家劃定的參數範圍，產出是下一批建議嘗試的配方。研究的成本假設是每個配方 1,000 美元（晶圓加量測），每批機台操作另計 1,000 美元。</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍如何驗證</p>
+<p style="margin:0 0 14px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">研究在虛擬製程上比較 6 位博士製程工程師（3 資深、3 資淺）和演算法，模擬器每次執行約有 ±2 nm 的雜訊；參與者看不到模擬器的內部運作。比較基準是「達標所花的總成本」，而不是單看某個指標的誤差。</p>
+
+<p style="margin:0 0 4px 0;font-size:13px;font-weight:700;color:#a5b4fc;">▍限制與風險</p>
+<p style="margin:0 0 14px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">這是模擬器上單一製程的研究，不是產線實測；作者也坦言 V 形結論來自相對少量的測試案例，而且只在特定條件下成立。真實產線還有機台漂移和腔體差異，最佳交接點事前並不知道。（編輯分析）它沒有證明「AI 取代製程工程師」，反而證明演算法最缺的是專家前期累積的資料和直覺。</p>
+
+<p style="margin:0 0 10px 0;font-size:14px;">🔗 <a href="https://www.nature.com/articles/s41586-023-05773-7" style="color:#06b6d4;">閱讀原文</a> <span style="color:#64748b;">｜ 來源：Kanarik et al.（Lam Research），Nature 616, 2023</span></p>
+<p style="margin:0;color:#67e8f9;font-weight:700;font-size:15px;line-height:1.7;">👷 對半導體工作者的意義：製程整合與蝕刻工程師可以把「何時交給演算法」當成一個要設計的決策。前幾輪試驗的數據和參數邊界要記錄得乾淨完整，這些就是讓貝氏最佳化接手時不必從零亂猜的燃料。</p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 反思時間 -->
+<tr><td style="padding:0 0 20px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:13px;">
+<tr><td style="padding:22px 24px;">
+<p style="margin:0 0 12px 0;font-size:18px;font-weight:800;color:#ffffff;">🪞 反思時間</p>
+<ul style="margin:0 0 14px 0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;">如果模型供應商只給分數、不給評測紀錄，你會用哪三道自己工作上的題目來驗收它？逾時、拒答、格式錯，各自要怎麼計分？</li>
+<li style="margin-bottom:8px;">你團隊裡哪一份「100% 通過」的報告（覆蓋率、DRC clean、良率目標），最可能被誤讀成「沒有問題」？要補上什麼說明才不會誤導？</li>
+<li>在你負責的流程裡，哪個階段最適合「人先探路、演算法接手」？要記錄哪些資料，交接時演算法才不必從零開始？</li>
+</ul>
+<p style="margin:0;color:#a5b4fc;font-weight:700;font-size:15px;line-height:1.7;">🎒 今日帶走：分數只是封面，能重跑的資料和紀錄才是證據；「查不到」和「100%」都要問清楚到底保證了什麼。</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 歷史電子報入口 -->
+<tr><td style="padding:0 0 20px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 24px;">
+<p style="margin:0 0 8px 0;font-size:17px;font-weight:800;color:#ffffff;">📚 想回顧之前的內容？</p>
+<p style="margin:0 0 10px 0;font-size:15px;line-height:1.7;color:#cbd5e1;">所有歷史電子報都整理在 Notion，你可以回頭複習主題、概念與反思題。</p>
+<p style="margin:0;font-size:15px;"><a href="https://app.notion.com/p/penguin-ai-newsletter/23f4347deda7421789bbc1a268641b6a?v=bf5682be5903477c8af499c20f1e7312&amp;source=copy_link" style="color:#06b6d4;text-decoration:underline">查看歷史電子報</a></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- Footer -->
+<tr><td style="padding:8px 12px 0 12px;text-align:center;">
+<p style="margin:0 0 8px 0;font-size:14px;color:#94a3b8;">📬 分享給朋友：<a href="https://docs.google.com/forms/d/e/1FAIpQLSdlEPKY-WVX04AwPuY-HLF3JCW3Nu3x_dbDnivVlvtxrBNKCw/viewform" style="color:#06b6d4;text-decoration:underline">訂閱這份電子報</a></p>
+<p style="margin:0 0 8px 0;font-size:13px;color:#64748b;">不想再收到？<a href="https://docs.google.com/forms/d/e/1FAIpQLSfpyCEqZ0ls8fPpJBMI96RuDxkrPI6hO-1ryiOYXN9hfRXuUQ/viewform" style="color:#64748b;text-decoration:underline">點此退訂（10 秒，下期生效）</a></p>
+<p style="margin:0;font-size:12px;color:#475569;">© 2026 企鵝的 AI 每日電子報🐧 ・ 本信件由 AI 自動生成，所有正式資訊均來自第一手官方來源</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>
