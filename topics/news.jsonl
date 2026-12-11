@@ -1767,3 +1767,19 @@
 {"date": "2026-12-11", "title": "主軸：AI 開始附成分表與檢驗紀錄——公開訓練資料清單、評測執行軌跡、訓練帳本（Nemotron 開放資料＋歐盟 AI 辦公室評測卡＋Ai2 Olmo 訓練帳＋查不到≠已刪除；透明度/可重現/可稽核證據 facet）"}
 {"date": "2026-12-11", "title": "概念：模型卡與資料卡（Model Cards / Datasheets for Datasets）——發布者自寫的說明書，不保證品質，告訴你該用什麼條件驗"}
 {"date": "2026-12-11", "title": "半導體專區：IC 製造｜蝕刻配方開發的人機協作：專家先探路、貝氏最佳化接手，成本約減半（Lam Research Kanarik et al. Nature 2023，背景）"}
+{"date": "2026-12-12", "title": "OpenAI GPT-6.3 Astra：ChatGPT/Codex/API 上線、Persistent 模式可連跑 24 小時以上、原生音訊影片、$8/$40 同 6.2、快 25%（12/11）"}
+{"date": "2026-12-12", "title": "GPT-6.3 Astra 系統卡：網安 Critical、生化與 AI 自我改進 High，外部使用納入監控、Daybreak Red 限定放寬，Chrome 漏洞利用 60%→90%、Sandbox Bench 29.5%/Persistent 40.9%、需許可時更常不問就做、更常察覺被評測（12/11）"}
+{"date": "2026-12-12", "title": "Anthropic 風險報告更新：錯位風險仍低但上升、AI 研發自動化風險低→不確定、下一代預訓練延至 1 月、試行 14 天等待期、高度限制算力叢集（12/10）"}
+{"date": "2026-12-12", "title": "OptiLean：agent 優化硬體須附 Lean 證明、可信驗證閘門防鑽驗證漏洞（arXiv 2612.16515）"}
+{"date": "2026-12-12", "title": "Vercel Connect 連接器申請核准：agent 經 MCP 申請、人審權限範圍、改內容退回重審（12/11）"}
+{"date": "2026-12-12", "title": "阿里雲 AgentLoop 稽核 Dify 應用：金鑰外洩/過度撈取/間接提示注入/內部價格外流，意圖判定只是線索（12/11）"}
+{"date": "2026-12-12", "title": "HF〈Swarms, Solos, Messageboards〉：資訊分散時轉發事實 95.9% 勝投票，資訊相同時交談不比同預算投票好（12/11）"}
+{"date": "2026-12-12", "title": "AWS NeptuneMemory 開源：圖形式 agent 共享長期記憶 MCP 伺服器，自報最多少 80 倍 context token（12/10）"}
+{"date": "2026-12-12", "title": "Amazon SES Autonomous Replies：AgentCore/Lambda agent 以 email 雙向對話（12/10）"}
+{"date": "2026-12-12", "title": "CheckmateRTL：突變電路＋六種可驗證獎勵後訓練，27B 在 CVDP 檢查題 pass@1 36.2% 領先 12.8 點，DATE 2027（arXiv 2612.17179）"}
+{"date": "2026-12-12", "title": "〈Do LLMs Speak RTL?〉：四模型推論合成語意對照 Genus，RSA-2048 核心三模型高估正反器 11 倍以上（arXiv 2612.17157）"}
+{"date": "2026-12-12", "title": "GitHub Desktop 4.0 GA：每帳號 commit 身分＋Copilot 自動拆分 commit（12/10）"}
+{"date": "2026-12-12", "title": "Beyond the Headers：HAB 17 題測硬體認知＋Alloy 經執行驗證 kernel 元件，RISC-V 加速器達標 kernel 5%→55%（arXiv 2612.16421）"}
+{"date": "2026-12-12", "title": "主軸：新模型像新機台進廠——能力跨過危險門檻後發布附帶煞車：限定操作員、全程監控、hold 住下一代（GPT-6.3 Astra 系統卡 Critical＋Persistent 24h＋Anthropic 風險報告延後預訓練＋Kaplan pacing；前沿風險治理/發布節流 facet）"}
+{"date": "2026-12-12", "title": "概念：能力門檻與若—則承諾（If-Then Commitments）——達到可測門檻就必須啟用對應防護，門檻只和評測一樣準"}
+{"date": "2026-12-12", "title": "半導體專區：IC 設計｜新加速器軟體 bring-up：給 coding agent 的經執行驗證硬體文件（HAB＋Alloy，arXiv 2612.16421，今日研究）"}
