@@ -1783,3 +1783,18 @@
 {"date": "2026-12-12", "title": "主軸：新模型像新機台進廠——能力跨過危險門檻後發布附帶煞車：限定操作員、全程監控、hold 住下一代（GPT-6.3 Astra 系統卡 Critical＋Persistent 24h＋Anthropic 風險報告延後預訓練＋Kaplan pacing；前沿風險治理/發布節流 facet）"}
 {"date": "2026-12-12", "title": "概念：能力門檻與若—則承諾（If-Then Commitments）——達到可測門檻就必須啟用對應防護，門檻只和評測一樣準"}
 {"date": "2026-12-12", "title": "半導體專區：IC 設計｜新加速器軟體 bring-up：給 coding agent 的經執行驗證硬體文件（HAB＋Alloy，arXiv 2612.16421，今日研究）"}
+{"date": "2026-12-13", "title": "GitHub Copilot 決策模型公開預覽：gpt-6-luna-decisions／microsoft-decision-1-1 只回是非/選項/分數＋機率，SDK decisions.ask 一次 32 題、CLI --decision JSONL（12/12）"}
+{"date": "2026-12-13", "title": "LangChain Robin 依首則訊息分流：70% GPT-6.1 Sol／30% Opus 5.5，每串成本 1.94→1.13 美元（−42%），決策模型評任務完成（12/12）"}
+{"date": "2026-12-13", "title": "Expedia×LangSmith 評測守則：程式檢查→分類器→LLM 評審，評審高一級異家族且先對人工標註校準、評審卡、評審貼標程式計數（12/11）"}
+{"date": "2026-12-13", "title": "阿里雲 QoderWake 數位員工架構：確定性 Task Coordinator、三道過濾篩選模型無拍板權，延續性 +86.56／及時性 −6.90（12/11）"}
+{"date": "2026-12-13", "title": "NVIDIA 零售助理藍圖：每輪僅 3 步呼叫模型，4×H100 前綴快取 64 併發 3.2→5.4 req/s、TTFT 1168→602ms，100 req/s 需 76–128 GPU（12/11）"}
+{"date": "2026-12-13", "title": "GitHub Copilot 用量報表修正：程式碼審查不計雲端 agent、每審查一 session，12/10 起生效、1 月採用階段 v2（12/11）"}
+{"date": "2026-12-13", "title": "Google DeepMind CANOS-PST／CANOS-Switch：GNN＋可微分潮流求解器，過載 −31%／−21%、快 2–3 數量級，研究階段（12/11）"}
+{"date": "2026-12-13", "title": "Hugging Face hf-s3ream：S3→HF Buckets 1,017 TiB／1,170 萬檔 5h40m、約 50 GiB/s、每 TiB 不到 1 美元（12/11）"}
+{"date": "2026-12-13", "title": "🔄 GPT-6.3 Astra 上架 GitHub Copilot（Pro+/Max/Business/Enterprise 用量計費）、Amazon Bedrock、Vercel AI Gateway（12/11）"}
+{"date": "2026-12-13", "title": "阿里雲 Qwen-SVG：圖/動畫/文字/音訊全以 SVG 程式碼生成，107 行重建 73,168 音訊取樣（12/11）"}
+{"date": "2026-12-13", "title": "Vercel 2027/1/20 起所有帳號強制 2FA 驗證器 App（12/11）"}
+{"date": "2026-12-13", "title": "ArcoSim：LLM agent 校準光線追蹤 GPU 模擬器、私有工作負載驗收，週期誤差 270%→16.5%、快 7.8 倍（arXiv 2612.17039）"}
+{"date": "2026-12-13", "title": "主軸：判斷也要分診——程式碼能判的別叫模型、小模型能判的別叫大模型、大模型評審先跟人對答案（GitHub 決策模型＋LangChain Robin 分流−42%＋Expedia 評審階梯；判斷/評審成本分級 facet）"}
+{"date": "2026-12-13", "title": "概念：模型校準（Calibration）——說 80% 把握就約八成對，準確≠校準、會隨分布漂移，門檻設定的前提"}
+{"date": "2026-12-13", "title": "半導體專區：EDA 工具｜驗證回歸失敗分桶（Regression Failure Bucketing：簽章規則→log/波形分群→低信心轉人工；VCDiag arXiv 2506.03590／BugGen arXiv 2506.10501／ICCAD 2026 Problem B Synopsys，背景）"}
