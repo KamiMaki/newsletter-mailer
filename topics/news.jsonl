@@ -1798,3 +1798,14 @@
 {"date": "2026-12-13", "title": "主軸：判斷也要分診——程式碼能判的別叫模型、小模型能判的別叫大模型、大模型評審先跟人對答案（GitHub 決策模型＋LangChain Robin 分流−42%＋Expedia 評審階梯；判斷/評審成本分級 facet）"}
 {"date": "2026-12-13", "title": "概念：模型校準（Calibration）——說 80% 把握就約八成對，準確≠校準、會隨分布漂移，門檻設定的前提"}
 {"date": "2026-12-13", "title": "半導體專區：EDA 工具｜驗證回歸失敗分桶（Regression Failure Bucketing：簽章規則→log/波形分群→低信心轉人工；VCDiag arXiv 2506.03590／BugGen arXiv 2506.10501／ICCAD 2026 Problem B Synopsys，背景）"}
+{"date": "2026-12-14", "title": "白宮 NSPM-19〈超級智慧時代的美國資安強化〉：聯邦機關 30 天盤點對外 IT/OT、90 天風險評估並移除非必要網際網路曝露、180 天擴及全部系統、12 個月 EOL 汰換路線圖、無法修補的 IT/OT 90 天更換或零信任、SI 測試環境、善意揭露罰則減免（12/11）"}
+{"date": "2026-12-14", "title": "加州 N-16-26：72 小時內汰換已知/疑似弱加密改用抗 AI 與量子攻擊方法、Cal OES 更新關鍵基礎設施風險評估（12/11）"}
+{"date": "2026-12-14", "title": "加州 N-16-26：GovOps 擬自動化 AI 研發指標草案以支撐 RSI 上限、Cal OES 前沿開發者風險圍堵/緊急關機規範，待立法授權（12/11）"}
+{"date": "2026-12-14", "title": "CISA KEV 新增 Vite CVE-2026-140097：dev server 以 --host/server.host 對外即可未驗證讀檔與 RCE，CVSS 4.0 9.1，修補 11/10 釋出（12/11）"}
+{"date": "2026-12-14", "title": "OpenAI Codex CLI 0.177：OpenTelemetry 經託管閘道匯出、Cloud /plugins 搜尋，0.177.3 GPT-6.3 Astra 為預設並支援 Bedrock/Vertex AI（12/11）"}
+{"date": "2026-12-14", "title": "Vigil：RTL 無界活性性質演繹式驗證，排序函數證書＋LLM 修正，340 題解 338（99.4%）vs nuXmv 241（arXiv 2612.16181）"}
+{"date": "2026-12-14", "title": "VeriTune：合成器當 pass/fail 裁判做偏好對齊，7–8B 模型合成通過率最高 96.0%、VerilogEval 98.7%（arXiv 2612.15841）"}
+{"date": "2026-12-14", "title": "SparseHBF：原生稀疏注意力 KV 快取放高頻寬快閃，選擇性寫入/分條讀取/預取，吞吐平均 HBFlex 2.06 倍（arXiv 2612.15728）"}
+{"date": "2026-12-14", "title": "主軸：AI 讓試門變便宜，防守先做門窗清單——盤點對外 IT/OT、移除非必要曝露、限期汰換無法修補的舊系統（NSPM-19＋加州 N-16-26＋CISA KEV Vite；資產盤點/曝險縮減/舊系統汰換 facet）"}
+{"date": "2026-12-14", "title": "概念：攻擊面（Attack Surface）——所有可被接觸的入口總和，先封不用的門而非每扇裝貴鎖，過度封閉也會阻礙修補"}
+{"date": "2026-12-14", "title": "半導體專區：IC 製造｜設備預測維護（PdM）：機台感測器時序預測故障時間與剩餘壽命 RUL（Jalali arXiv 1904.07686／Sensors 2025 PHM2018 離子研磨／SEMI E187 機台電腦 OS，背景）"}
