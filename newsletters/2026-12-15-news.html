@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企鵝的 AI 每日電子報🐧 2026-12-15</title>
+</head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#0f0f0f;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:650px;width:100%;">
+
+<!-- Header -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:28px 24px;text-align:center;">
+<div style="font-size:24px;font-weight:800;color:#ffffff;">企鵝的 AI 每日電子報🐧</div>
+<div style="font-size:14px;color:#e0e7ff;margin-top:6px;">每日精選 AI 動態 · 讓你掌握未來</div>
+<div style="font-size:13px;color:#ffffff;margin-top:10px;font-weight:600;">2026-12-15（週二）</div>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 30 秒重點 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin-bottom:10px;">⚡ 30 秒重點</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;"><strong style="color:#a5b4fc;">今日主軸：模型會換、供應商的服務會收，留得住的是你自己的「考卷」。</strong>客製化的重心正從「在某家平台上微調權重」，搬回你自己手上的評測集、工作軌跡與驗證流程。</li>
+<li style="margin-bottom:8px;">OpenAI 今天（12/15）起停止受理自助微調新工作，官方沒有指定替代方案；同一天前後，NVIDIA 撰文直說「公司的評測、流程與人工修正才是最值錢的資產」，Claude Code 則推出能用你過去 PR 當考題的 <code style="color:#67e8f9;">/eval-builder</code>。</li>
+<li style="margin-bottom:8px;">其他訊號：Google 推出免費的消費者版 Gemini agent；npm 宣布將淘汰可繞過 2FA 的直接發布 token；GitHub 套件防火牆擴及 PyPI；阿里雲發表整套 agentic 資安方案。</li>
+<li style="margin-bottom:0;">對半導體工作者最相關：一篇研究讓 LLM agent 用 Rust 從零重寫 EDA 工具——小型設計可與開源流程匹敵，但大設計與先進製程仍做不到。關鍵是「誰握有參考答案」。</li>
+</ul>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 今天的主軸 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:13px;">
+<tr><td style="padding:22px 22px;">
+<span style="display:inline-block;background:#252525;color:#a5b4fc;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🎯 今天的主軸</span>
+<div style="font-size:19px;font-weight:800;color:#ffffff;line-height:1.5;margin:12px 0 14px 0;">微調的家當要能搬家——模型三個月換一代、供應商說收就收，真正屬於你的是評測集、工作軌跡與驗收關卡</div>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 4px 0;">▍共同變化</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">想像你在一台租來的機台上調了三年的配方，某天機台商通知：「下個月起不再開放改配方，舊配方可以跑到這台機器退役為止。」你會發現，真正值錢的從來不是那組參數，而是<strong style="color:#a5b4fc;">你用來判斷配方好壞的那套量測與驗收標準</strong>。今天的四則新聞講的都是同一件事：<strong style="color:#a5b4fc;">AI 的客製化資產，正從「供應商平台上的微調權重」搬回「你自己的評測與流程」。</strong></p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 4px 0;">▍為什麼放在一起看</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">① <strong style="color:#a5b4fc;">OpenAI 今天（12/15）停止受理自助微調新工作</strong>，並移除平台後台的 Fine-tuning 分頁，連用 job ID 查舊工作、列 checkpoint 也不行；已訓練好的微調模型可繼續推論，但只到它底下的基礎模型下架為止。官方頁面<strong style="color:#a5b4fc;">沒有指定替代方案</strong>，只建議先存好 job、檔案與 checkpoint ID。而就在 12/11，GPT-5、o3 系列剛從 API 退役。<br>
+🔗 <a href="https://developers.openai.com/api/docs/deprecations" style="color:#06b6d4;">OpenAI Deprecations（官方）</a></p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:10px 0 0 0;">② <strong style="color:#a5b4fc;">NVIDIA（12/14）〈模型一直變強，公司該投資什麼？〉</strong>答案很直白：投資你自己的評測集、可觀測性（記錄 agent 每一步、工具呼叫、成本與人工修正）、審查流程與上線後監控。它舉 Shopify 為例：以正式環境資料連續六輪夜間後訓練，任務分數從約 37 升到 74 以上，推論成本降九成（廠商與合作夥伴自報，未經獨立驗證）。<br>
+🔗 <a href="https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/" style="color:#06b6d4;">NVIDIA Blog</a></p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:10px 0 0 0;">③ <strong style="color:#a5b4fc;">Claude Code 2.1.347（12/14）新增 <code style="color:#67e8f9;">/eval-builder</code>（付費方案 beta）</strong>：拿你<strong style="color:#a5b4fc;">過去的 pull request 當考題</strong>測試 <code style="color:#67e8f9;">/code-review</code>，看改了 REVIEW.md（審查規範）之後到底有沒有變好。考題來自你的歷史，不是公開排行榜。<br>
+🔗 <a href="https://github.com/anthropics/claude-code/releases" style="color:#06b6d4;">Claude Code Releases（官方 GitHub）</a></p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:10px 0 0 0;">④ <strong style="color:#a5b4fc;">IBM Research「Programmatic Inference」（12/14）</strong>：把每個請求編譯成一段帶檢查與局部重試的 Python 小程式。在 Granite 4.1 上，3B 模型的指令遵循平均分從 37.4 升到 42.1，略勝直接回答的 8B（41.0）。客製化的價值放在<strong style="color:#a5b4fc;">程式與檢查規則</strong>裡，換模型時可以帶著走。<br>
+🔗 <a href="https://huggingface.co/blog/ibm-research/programmatic-inference" style="color:#06b6d4;">Hugging Face Blog（IBM Research）</a></p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 4px 0;">▍過去 vs. 現在</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><strong style="color:#a5b4fc;">過去</strong>：挑一家平台，上傳資料、按下微調，得到一個只活在那家雲端的模型 ID，客製化成果和供應商綁在一起。<strong style="color:#a5b4fc;">現在</strong>：前沿模型幾週就換一版，舊基礎模型會退役，微調服務本身也可能關閉。押在單一平台權重上的投資，到期就歸零；評測集、軌跡紀錄、檢查程式則可以拿去考下一個模型。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 4px 0;">▍背後邏輯</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">供應商方面，同時維護成百上千個客製化舊模型很貴，模型換代越快，負擔越重。使用者方面，基礎模型進步的速度常常超過自己微調的增益，所以「先有好考卷，再決定換模型還是補訓練」比較划算。NVIDIA 文中的順序是：先改提示、資料與工具，<strong style="color:#a5b4fc;">只有模型一直犯同一種錯</strong>，才考慮後訓練；而且建議用開放權重模型，讓權重留在自己手上。</p>
+<div style="background:#252525;border-radius:8px;padding:12px;margin:12px 0 0 0;">
+<p style="font-size:13px;color:#a5b4fc;font-weight:700;margin:0 0 4px 0;">👤 人物觀點／延伸解讀</p>
+<p style="font-size:14px;line-height:1.7;color:#cbd5e1;margin:0;">NVIDIA 的 Joey Conway 在該文中主張：專門化模型如果不持續更新，會隨業務需求和新基礎模型出現而「漂移」，因此要有團隊專門負責版本測試與更新決策。編輯提醒：這篇文章同時在推廣 NVIDIA 自家的 Nemotron 開放模型與工具鏈，立場並不中立。</p>
+</div>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 4px 0;">▍對你的工作</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">如果你的團隊有任何微調模型（例如用來分類測試 log、整理 ECO 說明），今天先做三件事：盤點模型 ID 與基礎模型的退役日期；把訓練資料、評測題和期望輸出存成<strong style="color:#a5b4fc;">跟供應商無關的格式</strong>；把「什麼叫做對」寫成可以自動跑的檢查。換個角度想：你們的 regression suite 和 golden reference，本來就是半導體界最好的「考卷」，現在它也是 AI 時代的核心資產。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 4px 0;">▍限制與待驗證</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">第一，評測集本身也會過期：業務變了、資料分布變了，考卷沒跟著更新，分數再高也沒有意義。第二，開放權重模型也要自己承擔部署、安全與維運成本，並不是免費的自由。第三，NVIDIA 與 IBM 的數字多為自報，IBM 的訓練版程式產生器還沒公開。第四，OpenAI 是否推出其他形式的客製化服務，目前沒有官方說法，<strong style="color:#a5b4fc;">屬未知</strong>。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 4px 0;">▍重點一句話</p>
+<p style="font-size:15px;line-height:1.7;color:#ffffff;font-weight:700;margin:0;">權重會過期，考卷不會：先把「怎麼判斷做對」變成自己的資產，再決定要用誰的模型。</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 1 -->
+<tr><td style="padding:0 0 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:18px 22px;">
+<span style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px 0;">DeepSeek V4.1 Flash 1214 上架 Vercel AI Gateway</div>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">DeepSeek V4.1 Flash 的 12/14 更新版當天就能透過 Vercel AI Gateway 呼叫：加強 agent 長任務與<strong style="color:#a5b4fc;">平行工具呼叫</strong>，用同一把 API key、不必另開供應商帳號，內建自動備援與花費追蹤。和主軸的關係是：模型閘道讓「換模型」變成改一行設定，所以真正的門檻變成<strong style="color:#a5b4fc;">你有沒有一套考卷能在十分鐘內判斷新版本值不值得換</strong>。</p>
+<p style="color:#94a3b8;font-style:italic;font-size:14px;margin:10px 0 6px 0;">💡 重點一句話：換模型的成本快降到零了，判斷要不要換的成本才是你要準備的。</p>
+<p style="margin:0;font-size:14px;">🔗 <a href="https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway" style="color:#06b6d4;">閱讀原文 ｜ 來源：Vercel Changelog</a></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 衍生新聞 2 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:18px 22px;">
+<span style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px 0;">Claude Plugins API 正式脫離 beta：企業可從自家 pipeline 發布外掛版本</div>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">Anthropic 12/14 宣布 Plugins API 結束 beta，Claude Enterprise 組織可以用 API <strong style="color:#a5b4fc;">盤點外掛、從自家 CI 發布新版本，並控制誰能使用</strong>。注意一個破壞性變更：<code style="color:#67e8f9;">content_scan.reason</code> 的值從連字號改成底線，升級前要檢查比對字串的程式。和主軸的關係是：把團隊知識包成可版本控管、可測試的外掛與技能，是另一種「不寫進權重」的客製化。</p>
+<p style="color:#94a3b8;font-style:italic;font-size:14px;margin:10px 0 6px 0;">💡 重點一句話：客製化開始像軟體一樣有版本、有發布流程，也就能回滾、能稽核。</p>
+<p style="margin:0;font-size:14px;">🔗 <a href="https://platform.claude.com/docs/en/release-notes/overview" style="color:#06b6d4;">閱讀原文 ｜ 來源：Claude Platform Release Notes</a></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 其他快訊 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin-bottom:10px;">📎 其他快訊</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">Google 推出消費者版 Gemini agent：</strong>Gemini app 新增「Agent」分頁，12/14 起在美、加、澳、韓免費開放，可以安排行事曆、草擬 Gmail 回覆、比價、代打電話給商家。個人助理型 agent 開始成為免費的標準配備，競爭焦點轉向信任與授權設計。🔗 <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" style="color:#06b6d4;">Google Blog</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">npm 將淘汰可繞過 2FA 的直接發布 token：</strong>目標 2027/2/28 讓這類 token 全數失效，改用 trusted publishing，或由維護者以 2FA 逐版核准的 staged publishing。有在 CI 自動發布套件的團隊要提早改流程。🔗 <a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" style="color:#06b6d4;">GitHub Changelog</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">GitHub 套件防火牆擴及 PyPI（公開預覽）：</strong>安裝前依企業政策攔截含惡意程式公告、漏洞超標、發布太新或驗證降級的 Python 套件。在 agent 會自己跑 <code style="color:#67e8f9;">pip install</code> 的年代，這是很實際的一道閘門。🔗 <a href="https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/" style="color:#06b6d4;">GitHub Changelog</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">阿里雲發表 AI 驅動資安方案：</strong>涵蓋上線前程式掃描、執行期五個面向的防護，以及 agentic SOC，自報程式掃描誤報率從 50% 以上降到 10% 以下。攻防兩端都在 agent 化，資安工具採購的評估標準也要跟著改。🔗 <a href="https://www.alibabacloud.com/blog/the-era-of-ai-driven-attacks-alibaba-cloud-officially-launches-ai-security-solutions_603876" style="color:#06b6d4;">Alibaba Cloud Blog</a></li>
+<li style="margin-bottom:0;"><strong style="color:#e2e8f0;">Vercel Agent 能自動清理過期 feature flag：</strong>找出已全面上線的 flag，開 PR 把它從程式碼移除，但不會自己合併或部署（Pro/Enterprise 公開 beta）。agent 開始接手技術債清理這類「沒人想做但一定要做」的雜務。🔗 <a href="https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags" style="color:#06b6d4;">Vercel Changelog</a></li>
+</ul>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 今日概念 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin-bottom:10px;">📖 今日概念｜供應商鎖定與切換成本（Vendor Lock-in / Switching Cost）</div>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0 0 8px 0;"><strong style="color:#a5b4fc;">定義：</strong>當離開某個供應商的代價（重做、遷移、重新驗證、停機）高到讓你實際上走不了，就叫做被「鎖定」；這個代價就是切換成本。</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0 0 8px 0;"><strong style="color:#a5b4fc;">生活化比喻：</strong>手機換品牌最痛的通常不是新手機的價格，而是照片、聊天紀錄、App 購買紀錄搬不過去。放到 AI 上：讓你走不了的，往往是只存在對方平台上的微調模型、提示格式和專有工具呼叫。</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0 0 8px 0;"><strong style="color:#a5b4fc;">工作中的例子：</strong>半導體廠導入一套新的量測機台或 EDA 工具，真正的成本往往在重新做相關性驗證（correlation）、改腳本與重新簽核，而不是授權費。AI 模型也一樣：換模型的 API 很容易，重新驗證輸出品質才難。</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0 0 8px 0;"><strong style="color:#a5b4fc;">常見誤解：</strong>「用開放權重模型就不會被鎖定。」錯。你仍可能被推論框架、硬體或自己的流程綁住。另一個誤解是「完全不鎖定才是對的」：為了保持可攜性而拒絕所有專有功能，也可能讓你錯過真正的效率。重點是<strong style="color:#a5b4fc;">知道自己鎖在哪裡，並刻意保留退路</strong>。</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><strong style="color:#a5b4fc;">與今天主軸的關係：</strong>降低 AI 切換成本最有效的方法，就是把「判斷品質的能力」留在自己手上：評測集、期望輸出、檢查程式。有了這些，換模型就只是一次回歸測試。</p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 半導體 AI 專區 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:20px 22px;">
+<span style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">EDA 工具</span>
+<span style="display:inline-block;background:#252525;color:#fbbf24;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-left:6px;">背景知識／近期研究</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 10px 0;">🏭 半導體 AI 專區｜LLM agent 從零重寫 EDA 工具鏈：做得到哪、卡在哪</div>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:12px 0 4px 0;">▍問題與流程位置</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">EDA 工具（合成、時序分析、電路模擬、擺放、繞線）是晶片設計的生產線，過去只能由少數廠商或大型開源專案花多年打造。問題是：coding agent 能不能把這些工具重寫一遍，甚至寫得更快？</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:12px 0 4px 0;">▍AI 如何介入</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><strong style="color:#a5b4fc;">背景知識（研究成果）</strong>：論文〈The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents〉（arXiv 2612.17479，12/14 出現在 cs.AR 列表，v1 標示 10/31）分三層測試。① 用 Rust 從零寫 9 個 CPU 工具，多數品質追平或超越 ABC、Ngspice、OpenSTA 等開源參考，速度快 2–13 倍，<strong style="color:#a5b4fc;">繞線最難重現</strong>。② 在既有原始碼上優化 3 個 GPU 工具（DREAMPlace、InstantGR、GEM），加速 1.3–2 倍。③ 重寫整條數位流程，在開源 PDK、少於 2K 標準元件的小模組上與 OpenROAD 相當。過去：一套工具要一個團隊做好幾年。現在：約兩個月、主要由一個人間歇參與。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:12px 0 4px 0;">▍資料與產出</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">輸入是既有開源工具的行為和測試設計；產出是新寫的工具原始碼，以及和參考工具的品質（QoR）、速度對照表。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:12px 0 4px 0;">▍如何驗證</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">核心是<strong style="color:#a5b4fc;">拿既有工具當參考答案</strong>逐項比對。同類做法還有 NVIDIA 等團隊的 Nanolize（arXiv 2612.10354，12/7）：先把原專案的測試與輸出「凍結」成行為檢查，再讓 agent 重寫，9 個 repo 的程式碼 token 平均減少 45.3%，715 項檢查全數通過。<strong style="color:#a5b4fc;">編輯分析</strong>：這正好呼應今天的主軸，能重寫得多快，取決於你手上的考卷有多完整。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:12px 0 4px 0;">▍限制與風險</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">作者明確說明：目前<strong style="color:#a5b4fc;">還做不出能處理大型先進晶片或先進製程的商用等級工具</strong>，後段工具比前段難。測試只在開源 PDK 和小設計上進行，也沒有晶圓廠簽核等級的驗證；這是研究，不代表任何公司已經用它取代商用 EDA。</p>
+
+<p style="color:#67e8f9;font-weight:700;font-size:15px;line-height:1.7;margin:14px 0 0 0;">👷 對半導體工作者的意義：CAD／方法論團隊最值得先試的，是用 agent 改寫內部的小型腳本與工具，例如報表解析、格式轉換、檢查器。前提是先把現有輸出凍結成回歸考卷；簽核工具則暫時別碰。</p>
+<p style="margin:8px 0 0 0;font-size:14px;">🔗 <a href="https://arxiv.org/abs/2612.17479" style="color:#06b6d4;">arXiv 2612.17479</a> ｜ 🔗 <a href="https://arxiv.org/abs/2612.10354" style="color:#06b6d4;">arXiv 2612.10354（Nanolize）</a></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 反思時間 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;">
+<tr><td style="padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:13px;">
+<tr><td style="padding:20px 22px;">
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin-bottom:10px;">🪞 反思時間</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;">如果你們現在用的 AI 服務下個月宣布停止某項功能，哪些工作會直接停擺？哪些成果可以帶走，哪些會一起消失？</li>
+<li style="margin-bottom:8px;">你的團隊最常讓 AI 做的那件事，「做對了」的標準寫在哪裡？它是一份可以自動跑的檢查，還是只存在資深工程師的腦袋裡？</li>
+<li style="margin-bottom:0;">當 agent 能在兩個月內重寫開源等級的 EDA 工具，三年後你認為工具廠商的護城河會在哪裡：演算法、製程資料、簽核信任，還是別的東西？</li>
+</ul>
+<p style="color:#a5b4fc;font-weight:700;font-size:15px;line-height:1.7;margin:14px 0 0 0;">🎒 今日帶走：模型和平台都會換，你寫下的「怎樣才算對」才是帶得走的資產。</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- 歷史電子報 -->
+<tr><td style="padding:0 0 16px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border-radius:12px;">
+<tr><td style="padding:18px 22px;">
+<div style="font-size:16px;font-weight:700;color:#ffffff;margin-bottom:6px;">📚 想回顧之前的內容？</div>
+<p style="font-size:14px;line-height:1.7;color:#cbd5e1;margin:0 0 8px 0;">所有歷史電子報都整理在 Notion，你可以回頭複習主題、概念與反思題。</p>
+<p style="margin:0;font-size:14px;"><a href="https://app.notion.com/p/penguin-ai-newsletter/23f4347deda7421789bbc1a268641b6a?v=bf5682be5903477c8af499c20f1e7312&source=copy_link" style="color:#06b6d4;text-decoration:underline">查看歷史電子報</a></p>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- Footer -->
+<tr><td style="padding:8px 0 0 0;text-align:center;">
+<p style="font-size:13px;color:#94a3b8;margin:0 0 6px 0;">📬 分享給朋友：<a href="https://docs.google.com/forms/d/e/1FAIpQLSdlEPKY-WVX04AwPuY-HLF3JCW3Nu3x_dbDnivVlvtxrBNKCw/viewform" style="color:#06b6d4;text-decoration:underline">訂閱這份電子報</a></p>
+<p style="font-size:12px;color:#64748b;margin:0 0 6px 0;">不想再收到？<a href="https://docs.google.com/forms/d/e/1FAIpQLSfpyCEqZ0ls8fPpJBMI96RuDxkrPI6hO-1ryiOYXN9hfRXuUQ/viewform" style="color:#64748b;text-decoration:underline">點此退訂（10 秒，下期生效）</a></p>
+<p style="font-size:12px;color:#64748b;margin:0;">© 2026 企鵝的 AI 每日電子報🐧 ・ 本信件由 AI 自動生成，所有正式資訊均來自第一手官方來源</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

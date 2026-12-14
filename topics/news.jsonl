@@ -1809,3 +1809,19 @@
 {"date": "2026-12-14", "title": "主軸：AI 讓試門變便宜，防守先做門窗清單——盤點對外 IT/OT、移除非必要曝露、限期汰換無法修補的舊系統（NSPM-19＋加州 N-16-26＋CISA KEV Vite；資產盤點/曝險縮減/舊系統汰換 facet）"}
 {"date": "2026-12-14", "title": "概念：攻擊面（Attack Surface）——所有可被接觸的入口總和，先封不用的門而非每扇裝貴鎖，過度封閉也會阻礙修補"}
 {"date": "2026-12-14", "title": "半導體專區：IC 製造｜設備預測維護（PdM）：機台感測器時序預測故障時間與剩餘壽命 RUL（Jalali arXiv 1904.07686／Sensors 2025 PHM2018 離子研磨／SEMI E187 機台電腦 OS，背景）"}
+{"date": "2026-12-15", "title": "OpenAI 12/15 停止自助微調新工作、移除 Fine-tuning 分頁，既有微調模型可用到基礎模型下架，無官方替代方案（GPT-5/o3 12/11 退役）"}
+{"date": "2026-12-15", "title": "NVIDIA Blog〈模型持續變強公司該投資什麼〉：評測/可觀測性/審查/監控四實踐，Shopify 夜間後訓練 37→74、成本 −90%（自報，12/14）"}
+{"date": "2026-12-15", "title": "Claude Code 2.1.347 /eval-builder：用過去 PR 測 /code-review 與 REVIEW.md 改動成效（beta，12/14）"}
+{"date": "2026-12-15", "title": "IBM Research Programmatic Inference：請求編譯成帶檢查與局部重試的程式，Granite 4.1 3B 指令遵循 37.4→42.1 勝直接 8B（12/14）"}
+{"date": "2026-12-15", "title": "DeepSeek V4.1 Flash 1214 上架 Vercel AI Gateway：平行工具呼叫、長任務 agent 強化（12/14）"}
+{"date": "2026-12-15", "title": "Claude Plugins API 脫離 beta：Enterprise 從自家 pipeline 發布外掛版本、content_scan.reason 改底線（12/14）"}
+{"date": "2026-12-15", "title": "Google 消費者版 Gemini agent：Agent 分頁，美加澳韓免費，行事曆/Gmail/比價/代打電話（12/14）"}
+{"date": "2026-12-15", "title": "npm 將於 2027/2/28 淘汰繞 2FA 的直接發布 GAT，改 trusted/staged publishing（12/14）"}
+{"date": "2026-12-15", "title": "GitHub 套件防火牆支援 PyPI 公開預覽（12/14）"}
+{"date": "2026-12-15", "title": "阿里雲 AI 驅動資安方案：Agentic 程式掃描/BAS/NDR/WAF/EDR/SOC，程式掃描誤報 >50%→<10%（自報，12/14）"}
+{"date": "2026-12-15", "title": "Vercel Agent 自動清理過期 feature flag 開 PR（公開 beta，12/14）"}
+{"date": "2026-12-15", "title": "The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents：Rust 重寫 9 個 EDA 工具快 2–13 倍、小設計流程比肩 OpenROAD（arXiv 2612.17479）"}
+{"date": "2026-12-15", "title": "Nanolize：agent 依凍結行為檢查重寫 repo，token −45.3%、715 項檢查全過（NVIDIA 等，arXiv 2612.10354）"}
+{"date": "2026-12-15", "title": "主軸：微調的家當要能搬家——模型換代、供應商收服務，真正屬於你的是評測集、工作軌跡與驗收關卡（OpenAI 停自助微調＋NVIDIA 評測資產論＋Claude Code /eval-builder＋IBM ProgInf；客製化所有權/可攜性/供應商退場 facet）"}
+{"date": "2026-12-15", "title": "概念：供應商鎖定與切換成本（Vendor Lock-in / Switching Cost）——真正成本在重新驗證，開放權重不等於不鎖定，重點是知道鎖在哪並保留退路"}
+{"date": "2026-12-15", "title": "半導體專區：EDA 工具｜LLM agent 從零重寫 EDA 工具鏈的可及與天花板（arXiv 2612.17479＋Nanolize 凍結行為檢查，背景/近期研究）"}
