@@ -1825,3 +1825,20 @@
 {"date": "2026-12-15", "title": "主軸：微調的家當要能搬家——模型換代、供應商收服務，真正屬於你的是評測集、工作軌跡與驗收關卡（OpenAI 停自助微調＋NVIDIA 評測資產論＋Claude Code /eval-builder＋IBM ProgInf；客製化所有權/可攜性/供應商退場 facet）"}
 {"date": "2026-12-15", "title": "概念：供應商鎖定與切換成本（Vendor Lock-in / Switching Cost）——真正成本在重新驗證，開放權重不等於不鎖定，重點是知道鎖在哪並保留退路"}
 {"date": "2026-12-15", "title": "半導體專區：EDA 工具｜LLM agent 從零重寫 EDA 工具鏈的可及與天花板（arXiv 2612.17479＋Nanolize 凍結行為檢查，背景/近期研究）"}
+{"date": "2026-12-16", "title": "OpenAI Skydive：ChatGPT Mac 即時桌面影像操作，比既有電腦操作快 17 倍（Fastest 26 倍），發送/刪除前確認，Pro（EEA/英/瑞士除外）＋Business Premium（12/14）"}
+{"date": "2026-12-16", "title": "ChatGPT 合併 Chat 與 Work：中等以上推理可用內建瀏覽器與編輯雲端檔案，ChatGPT 與 Codex 共用用量（12/14）"}
+{"date": "2026-12-16", "title": "GitHub Copilot 雲端 session 支援電腦操作：桌面 App＋預裝瀏覽器跑/測/除錯，回傳截圖與錄影（12/15）"}
+{"date": "2026-12-16", "title": "DeepSeek V4.1-Flash-1214 官方更新：電腦操作＋平行工具呼叫、開放權重、內部 Ascend 950DT kernel 評測（12/14）"}
+{"date": "2026-12-16", "title": "Google ARD／AI Catalog 開放規格：/.well-known/ai-catalog.json、ard.json，微軟/Cisco 共同撰寫，8 個 finder 上線（12/14）"}
+{"date": "2026-12-16", "title": "GitHub PR Artifacts 公開預覽＋Copilot 雲端終端機/私人連接埠轉發/Tailscale 內網存取（12/15）"}
+{"date": "2026-12-16", "title": "OpenAI Agents SDK v1.0.0-alpha.7 每次核准只限一次嘗試、MCP 輸出 schema 檢查＋Gemini CLI v0.75 預覽安全收緊（12/14–15）"}
+{"date": "2026-12-16", "title": "🔄 Gemini Decision 2（輸入 $0.10/M、輸出免費、120–170ms）＋NVIDIA Nemotron 3.5 Decision 8B 開源（RTX PRO 6000 約 18ms）（12/15）"}
+{"date": "2026-12-16", "title": "Copilot 程式碼審查 Max/Adaptive/安全掃描 GA：每次約 $0.25/$1.50/$10，12/15–31 Adaptive 七折，1/14 預設 Adaptive"}
+{"date": "2026-12-16", "title": "Anthropic 主張 2027 立法讓獨立評估員進駐前沿 AI 公司（>10^25 FLOPs，報告公司不可修改）（12/15）"}
+{"date": "2026-12-16", "title": "SiliconBench v1.0：94 個全端硬體 agent 任務，Opus 5.5 84.0%～DeepSeek-V4.1-Flash 27.7%，21.3% 失敗為 RTL 過而後段敗（arXiv 2612.20526）"}
+{"date": "2026-12-16", "title": "NVIDIA MLPerf Training v6.1 RL：Qwen3.5 397B GRPO，Vera Rubin 56 GPU 28.47 分、權重重載 21s→2.5s（12/14）"}
+{"date": "2026-12-16", "title": "Anthropic/OpenAI/Meta 瓦解俄國 Skala Technologies 欺騙性徵兵行動 GTG-23003（約 190 人入流程、至少 15 人抵俄）（12/15）"}
+{"date": "2026-12-16", "title": "Google×Micron 多 agent 證明者—驗證者製程根因分析：合成 1,000 批，Gemini 3.1 Pro 機台 95.6%/感測器 94.0%（arXiv 2612.19555）"}
+{"date": "2026-12-16", "title": "主軸：AI 學會用人的介面做事——看螢幕點按鈕接手沒有 API 的軟體，有 API 仍走 API、GUI 當最後一哩並要交證據（OpenAI Skydive＋Copilot 雲端電腦操作＋DeepSeek 1214 computer use＋Google ARD 對照；GUI 操作介面/computer use facet）"}
+{"date": "2026-12-16", "title": "概念：RPA（機器人流程自動化）vs. AI 電腦操作——劇本可重放但脆弱、看畫面有彈性但不確定，混合使用把穩定步驟固化"}
+{"date": "2026-12-16", "title": "半導體專區：IC 製造｜製程偏移根因追查的多 agent 證明者—驗證者框架：統計檢定互相質詢、附稽核紀錄（Google×Micron arXiv 2612.19555，近期研究）"}
