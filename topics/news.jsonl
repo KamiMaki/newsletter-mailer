@@ -1842,3 +1842,17 @@
 {"date": "2026-12-16", "title": "主軸：AI 學會用人的介面做事——看螢幕點按鈕接手沒有 API 的軟體，有 API 仍走 API、GUI 當最後一哩並要交證據（OpenAI Skydive＋Copilot 雲端電腦操作＋DeepSeek 1214 computer use＋Google ARD 對照；GUI 操作介面/computer use facet）"}
 {"date": "2026-12-16", "title": "概念：RPA（機器人流程自動化）vs. AI 電腦操作——劇本可重放但脆弱、看畫面有彈性但不確定，混合使用把穩定步驟固化"}
 {"date": "2026-12-16", "title": "半導體專區：IC 製造｜製程偏移根因追查的多 agent 證明者—驗證者框架：統計檢定互相質詢、附稽核紀錄（Google×Micron arXiv 2612.19555，近期研究）"}
+{"date": "2026-12-17", "title": "NVIDIA×Kumo Tabular Language Predictor（TLP）：4B 開放權重，TFM＋Nemotron 3 Nano＋欄位文字說明，2 列範例 AUROC 勝 TFM 最多 22%、LLM 12%，僅分類≤10 類（HF Blog 12/15）"}
+{"date": "2026-12-17", "title": "IBM Research RAD-TFM：對抗式搜尋表格模型盲點的合成題再訓練，值相依缺值 Kumo 對 TabPFN-3.5 勝率 12%→92%（arXiv 2611.10230，HF Blog 12/15）"}
+{"date": "2026-12-17", "title": "LeakAudit：ML-for-EDA 評測洩漏稽核，CircuitNet-N14 子集隨機切分 87.5% 測試樣本訓練集有重複、記憶模型 SSIM 0.921→0.378（arXiv 2612.23670）"}
+{"date": "2026-12-17", "title": "ConformalEDA：實體設計預測器涵蓋率保證與風險控制，多次擾動校準，熱點漏報 0.091、誤中止 0.088 低於 0.1 預算（arXiv 2612.23665）"}
+{"date": "2026-12-17", "title": "Google Gemini Live 1 與全雙工 Gemini Live Duplex 1：邊聽邊看邊說，Full-Duplex-Bench v1.5 88.4%，AI Studio/Live Interactions API（12/16）"}
+{"date": "2026-12-17", "title": "Anthropic×Arm 擴大 Model Hardware Standard（MHS）：Arm Device Connect 設備發現/協調/安全控制，Infineon/NXP/AWS Strands/Universal Robots/Oracle，準備開源（12/16）"}
+{"date": "2026-12-17", "title": "GitHub 程式碼掃描每週排程全庫 AI 掃描（公開預覽）＋REST API 指派警示給 agentic autofix＋MCP Apps 進 Copilot app（12/16）"}
+{"date": "2026-12-17", "title": "Claude API Rust SDK 公開 beta＋Sign in with Claude（beta）＋OpenTelemetry 匯出 GA；Vercel 支援 Claude 帳號登入（12/16）"}
+{"date": "2026-12-17", "title": "Hugging Face tokenizers 1.0：單執行緒編碼最快 50 倍、Llama 3 tokenizer 27.1→9.8 MiB、99.99% 與 0.23 相同（12/16）"}
+{"date": "2026-12-17", "title": "🔄 Multiverse Ash-Droid 1.51B 壓縮 π0.5 在 8GB Jetson 驅動 SO-101 真實手臂，純模擬（MuJoCo＋Cosmos）無遙控示範，成功率未公布（12/15）"}
+{"date": "2026-12-17", "title": "SPoTT：3D/3.5D IC 暫態熱分析物理引導點雲模型，MAE 1.16 K、比商用 FEM 快約 400 倍（arXiv 2612.24533）"}
+{"date": "2026-12-17", "title": "主軸：表格資料迎來自己的基礎模型——給幾列範例加欄位說明就能預測、不必每題重訓（NVIDIA TLP＋IBM RAD-TFM＋TabPFN-4 背景；表格/結構化資料預測、冷啟動 facet）"}
+{"date": "2026-12-17", "title": "概念：情境學習（In-Context Learning）——不更新權重只靠輸入範例學規則，範例只在當次有效、品質重於數量"}
+{"date": "2026-12-17", "title": "半導體專區：EDA 工具｜3D/3.5D IC 暫態熱分析的點雲代理模型：前段篩選、FEM 簽核（SPoTT arXiv 2612.24533，近期研究）"}

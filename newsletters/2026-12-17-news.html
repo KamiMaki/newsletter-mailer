@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企鵝的 AI 每日電子報🐧 2026-12-17</title>
+</head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#0f0f0f;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:650px;width:100%;">
+
+<!-- Header -->
+<tr><td style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;padding:28px 24px;text-align:center;">
+<div style="font-size:24px;font-weight:800;color:#ffffff;">企鵝的 AI 每日電子報🐧</div>
+<div style="font-size:14px;color:#e0e7ff;margin-top:6px;">每日精選 AI 動態 · 讓你掌握未來</div>
+<div style="font-size:13px;color:#ffffff;margin-top:10px;opacity:0.9;">2026-12-17（四）</div>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 30 秒重點 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">⚡ 30 秒重點</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;"><strong style="color:#a5b4fc;">今日主軸：表格資料有了自己的「基礎模型」。</strong>NVIDIA 開源 4B 參數的 TLP，給 2 列範例加一段欄位說明，就追上傳統表格模型要看 64–256 列才有的水準；IBM 則示範怎麼替表格模型找盲點、補缺值弱點。</li>
+<li style="margin-bottom:8px;">主軸背後的變化：表格預測從「每個題目重訓一顆模型」變成「讀範例、讀說明、當場作答」，<strong style="color:#a5b4fc;">欄位說明文件第一次變成直接影響準確度的輸入</strong>。</li>
+<li style="margin-bottom:8px;">同一天 arXiv 有兩篇直指 ML-for-EDA 的考卷問題：CircuitNet 子集 87.5% 的測試樣本在訓練集有一模一樣的副本；另一篇用 conformal 方法讓預測器「保證漏報率 ≤10%」。</li>
+<li style="margin-bottom:8px;">其他訊號：Google 推出能邊看邊聽邊說的 Gemini Live Duplex 1；Anthropic 與 Arm 把讓 agent 操作實體設備的 MHS 標準推向工廠，Infineon、NXP 加入；GitHub 程式碼掃描可排程每週跑全庫 AI 掃描。</li>
+<li>對半導體工作者最相關：良率、量測、機台參數幾乎全是表格。<strong style="color:#a5b4fc;">新產品、新機台「只有幾批資料」的冷啟動情境</strong>，正是這類模型想解的題目，但驗證方式要先改。</li>
+</ul>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 今天的主軸 -->
+<tr><td style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#1a1a1a;border-radius:13px;padding:24px;">
+<span style="display:inline-block;background:#312e81;color:#c7d2fe;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🎯 今天的主軸</span>
+<div style="font-size:19px;font-weight:700;color:#ffffff;margin:12px 0 4px;line-height:1.5;">表格資料迎來自己的基礎模型：給幾列範例加一段欄位說明就能預測，不必每題從頭訓練</div>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:18px 0 6px;">▍共同變化</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">先想像一個場景：新機台上線，你只有十幾批的量測資料，主管問「能不能先做個預測模型？」過去的標準答案是 XGBoost 一類的梯度提升樹，資料少時很容易過擬合。12/15 的兩則發布指向同一個方向：<strong style="color:#a5b4fc">表格基礎模型（Tabular Foundation Model，TFM）</strong>。它像一位做過幾百萬張報表的老師傅，你不用重新教它，給幾列有答案的範例，它當場推斷下一列。</p>
+
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:12px 0 0;"><strong style="color:#a5b4fc">NVIDIA × Kumo 的 TLP（Tabular Language Predictor）</strong>更進一步，把老師傅和「讀得懂交接文件的人」接在一起。TFM（Kumo Tabular）負責讀數字列，LLM（Nemotron 3 Nano）負責讀表格與欄位的文字說明，中間用一個小投影器把表格表示壓成幾個 token 交給 LLM。在 31 個資料集上，<strong style="color:#a5b4fc">只給 2 列範例時，二元分類 AUROC 比單用 TFM 高最多 22%、比單用 LLM 高 12%</strong>；單用 TFM 要 64–256 列才追得上。模型約 4B 參數，以 OpenMDW-1.1 授權開放權重（可商用），定位是研究模型。</p>
+<p style="font-size:13px;margin:8px 0 0;">🔗 <a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model" style="color:#06b6d4;">閱讀原文</a> ｜ 來源：NVIDIA（Hugging Face Blog，12/15）</p>
+
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:12px 0 0;">同一天 <strong style="color:#a5b4fc">IBM Research 的 RAD-TFM</strong> 處理另一面：老師傅也有沒見過的題型。它用「對手」去搜尋 TFM 表現最差、但又貼近真實資料分布的合成題目，專門補那一塊再訓練，不改架構。效果最明顯的是<strong style="color:#a5b4fc">「缺值跟數值本身有關」</strong>的情境（例如數值太高時感測器才會漏記）：Kumo 模型對 TabPFN-3.5 的勝率從 12% 拉到 92%，在 206 個真實資料集上沒有整體退步。</p>
+<p style="font-size:13px;margin:8px 0 0;">🔗 <a href="https://huggingface.co/blog/ibm-research/rad-tfm" style="color:#06b6d4;">閱讀原文</a> ｜ 來源：IBM Research（Hugging Face Blog，12/15）</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:18px 0 6px;">▍為什麼放在一起看</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">兩者剛好是同一套新工作方式的兩個零件：TLP 說明<strong style="color:#a5b4fc">「領域知識可以用文字餵進去，換掉大量範例」</strong>，RAD-TFM 說明<strong style="color:#a5b4fc">「通用模型可以針對你的領域與弱點再調」</strong>。背景是這條賽道本月很擠：Prior Labs 在 12/1 發表號稱可一次讀入 1,000 萬列的 TabPFN-4（API 先行，開放權重排在 2027，屬兩週前消息，僅作背景）。基礎模型這股風潮，終於吹到企業最多、也最不性感的那種資料：一格一格的表。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:18px 0 6px;">▍過去 vs. 現在</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><strong style="color:#a5b4fc">過去</strong>：每個預測題目就是一個專案。整理特徵、調超參數、交叉驗證、上線、資料漂移後再重來，資料少時乾脆不做。把整張表貼給 LLM 也行不通，TLP 團隊算過，7.1 萬列的表轉成文字超過 2,100 萬 token。<strong style="color:#a5b4fc">現在</strong>：模型已經在大量合成表格上「預習」過，作答時把範例列當成上下文，一次前向計算就出結果，不需要針對你的資料訓練。TLP 還多開了一個入口：欄位叫什麼、單位是什麼、訓練和測試之間標註方式有沒有改，都可以用文字告訴它。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:18px 0 6px;">▍背後邏輯</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">技術上，TFM 的秘訣是<strong style="color:#a5b4fc">用合成資料學「怎麼學」</strong>：用結構因果模型（SCM）隨機生成大量規則各異的表，讓模型練習「看幾列、猜規則、預測下一列」。所以老師傅的經驗其實來自模擬題，這也是 RAD-TFM 要改模擬題分布的原因：題庫沒出過的型態，例如時間序列結構，IBM 自己也承認光調權重補不回來。商業上，表格是企業資料的大宗，誰先讓「冷啟動預測」變成呼叫一次 API 的事，誰就拿到大量 ML 專案的前段。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:18px 0 6px;">▍對你的工作</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><span style="color:#67e8f9;">編輯分析：</span>晶圓廠的良率、WAT 參數、量測值、機台 FDC 摘要，幾乎都是表格，而且常常落在「新產品、新機台、新配方，只有幾批資料」的冷啟動情境。TLP 的設計提示一件很實際的事：<strong style="color:#a5b4fc">把欄位字典、單位、量測站點寫清楚，可能直接提升模型表現</strong>。過去 metadata 是給人看的文件，現在它也是模型的輸入。數據團隊可以先挑一個已有 XGBoost 基準的分類題（例如晶圓過/不過），在相同切分下拿 TFM 做對照，從少量範例的情境比起。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:18px 0 6px;">▍限制與待驗證</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">TLP <strong style="color:#a5b4fc">目前只做分類、最多 10 類</strong>，回歸（例如直接預測膜厚、CD）還不支援；它需要高品質的欄位說明，主要結果也假設每一類在範例中都至少出現一次。資料多時，TLP 對 TFM 的優勢會縮小。RAD-TFM 在「自然發生」的缺值上平均改善有限。兩者都是自家評測，TabPFN-4 截至目前也沒有獨立評測。更關鍵的是下一段衍生新聞要講的事：<strong style="color:#a5b4fc">表格評測很容易因為資料重複而灌水</strong>。</p>
+
+<div style="background:#252525;border-radius:8px;padding:12px;margin-top:14px;">
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:0 0 4px;">👤 延伸解讀（官方 Blog 觀點）</p>
+<p style="font-size:14px;line-height:1.7;color:#cbd5e1;margin:0;">TLP 部落格提到一個細節：訓練用的表格說明中，有些資訊刻意不在表格裡（例如訓練與測試資料的標註方式不同），模型必須靠文字才答得對。換句話說，作者把「讀懂情境說明」當成要訓練的能力，而不只是附加功能。</p>
+</div>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:18px 0 6px;">▍重點一句話</p>
+<p style="font-size:15px;line-height:1.7;color:#ffffff;margin:0;font-weight:700;">表格預測正從「每題重訓」走向「讀範例＋讀說明」，你的欄位字典開始決定模型準不準。</p>
+</td></tr></table>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 衍生新聞 1 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:20px 24px;">
+<span style="display:inline-block;background:#164e63;color:#a5f3fc;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px;line-height:1.5;">LeakAudit：ML-for-EDA 的考卷有八成多「考古題」</div>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">arXiv 新論文檢查實體設計預測器的評測方式：在一個 3,818 筆的 CircuitNet-N14 子集裡，只有 1,484 個相異輸入，隨機切五折時 <strong style="color:#a5b4fc">87.5% 的測試樣本在訓練集有一模一樣的副本</strong>。光靠「查最近鄰居」的背答案模型，壅塞預測 SSIM 有 0.921，把重複樣本歸到同一邊後掉到 0.378。和主軸的關係：表格模型要進工程現場，第一關是確認考卷沒有洩題，而晶圓與設計資料特別容易出現重複列。</p>
+<p style="font-size:14px;color:#94a3b8;font-style:italic;margin:10px 0 0;">💡 重點一句話：比較新模型之前，先把重複樣本分到同一組，否則你比的是誰比較會背。</p>
+<p style="font-size:13px;margin:8px 0 0;">🔗 <a href="https://arxiv.org/abs/2612.23670" style="color:#06b6d4;">閱讀原文</a> ｜ 來源：arXiv 2612.23670（12/15）</p>
+</td></tr>
+<tr><td style="height:12px;"></td></tr>
+
+<!-- 衍生新聞 2 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:20px 24px;">
+<span style="display:inline-block;background:#164e63;color:#a5f3fc;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</span>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 8px;line-height:1.5;">ConformalEDA：讓預測器保證「漏報率不超過 10%」</div>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">同一位作者的另一篇論文主張：預測器準不準是一回事，<strong style="color:#a5b4fc">靠它做決定時的錯誤率要能「編預算」</strong>。用一般方式校準時，對新擺放的涵蓋率只有 0.505，遠低於目標的 0.90，原因同樣是重複樣本；改成每個設計跑 16 次擾動的多次校準後，壅塞熱點的單設計漏報率 0.091、提早中止流程的誤判率 0.088，都壓在 0.1 的預算內。和主軸的關係：模型給答案很便宜，能給「錯的機率有上限」才是工程決策要的。</p>
+<p style="font-size:14px;color:#94a3b8;font-style:italic;margin:10px 0 0;">💡 重點一句話：要拿預測結果去砍流程，先問它的錯誤率有沒有保證，而不是平均準確度多高。</p>
+<p style="font-size:13px;margin:8px 0 0;">🔗 <a href="https://arxiv.org/abs/2612.23665" style="color:#06b6d4;">閱讀原文</a> ｜ 來源：arXiv 2612.23665（12/15）</p>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 其他快訊 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">📎 其他快訊</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:12px;"><strong style="color:#e2e8f0;">Google 發表 Gemini Live 1 與全雙工的 Gemini Live Duplex 1。</strong>Duplex 1 能邊聽、邊看鏡頭或螢幕、邊說話，不必輪流講，在 Full-Duplex-Bench v1.5 平均 88.4%，已開放 AI Studio 與 Live Interactions API。語音 agent 開始從「對講機」變成「電話」，客服與現場支援流程會先感受到。🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" style="color:#06b6d4;">Google Blog</a></li>
+<li style="margin-bottom:12px;"><strong style="color:#e2e8f0;">Anthropic 與 Arm 擴大 Model Hardware Standard（MHS）。</strong>Arm 貢獻 Device Connect，讓 agent 能在網路上發現並協調多台設備，由設備自己執行安全上限；Infineon、NXP 研究整合到晶片與軟體，AWS、Universal Robots 跟進，並準備開源。讓 agent 操作實體設備的標準開始從實驗室走向工廠，晶片廠商也站上這條供應鏈。🔗 <a href="https://www.anthropic.com/news/model-hardware-standard-arm" style="color:#06b6d4;">Anthropic</a>・<a href="https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard" style="color:#06b6d4;">Arm Newsroom</a></li>
+<li style="margin-bottom:12px;"><strong style="color:#e2e8f0;">GitHub 程式碼掃描可排程每週跑全庫 AI 掃描（公開預覽），警示也能透過 REST API 指派給 agentic autofix。</strong>安全檢查從「有人想到才跑」變成固定節奏，修補也能接進自動化流程。🔗 <a href="https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/" style="color:#06b6d4;">GitHub Changelog</a></li>
+<li style="margin-bottom:12px;"><strong style="color:#e2e8f0;">Claude API 推出 Rust SDK 公開 beta，以及「Sign in with Claude」。</strong>Rust 團隊有了官方型別化 SDK（含串流、OpenTelemetry 追蹤），Vercel 也同日支援用 Claude 帳號登入。基礎設施與嵌入式工具鏈常用 Rust，整合門檻因此降低。🔗 <a href="https://platform.claude.com/docs/en/release-notes/overview" style="color:#06b6d4;">Claude Release Notes</a></li>
+<li style="margin-bottom:12px;"><strong style="color:#e2e8f0;">Hugging Face tokenizers 1.0 正式版。</strong>單執行緒編碼比 0.23 最快 50 倍，Llama 3 tokenizer 記憶體從 27.1 MiB 降到 9.8 MiB，99.99% 的編碼結果與舊版相同；transformers 還沒切換。資料前處理和推論服務都能少一點不起眼的等待。🔗 <a href="https://huggingface.co/blog/tokenizers-v1-release" style="color:#06b6d4;">Hugging Face Blog</a></li>
+<li><strong style="color:#e2e8f0;">Multiverse 讓 1.51B 的壓縮版 π0.5 在 8GB Jetson 上驅動真實機械手臂。</strong>全程沒有遙控示範，只用 MuJoCo 數位分身加 NVIDIA Cosmos 重新渲染訓練，整板約 21W；成功率還在量測中。「純模擬學技能」的成本正在下降，但成功率還沒公布，先別下結論。🔗 <a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm" style="color:#06b6d4;">Hugging Face Blog</a></li>
+</ul>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 今日概念 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:12px;">📖 今日概念｜情境學習（In-Context Learning）</div>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:0 0 4px;">定義</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">模型不更新任何權重，只靠「放在輸入裡的範例」就學會這一題的規則並作答。</p>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:14px 0 4px;">生活化比喻</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">像資深工程師接手陌生機台：不用重新進修，翻幾頁過去的紀錄表就能抓到規律。回到技術：這些「紀錄」就是 prompt 裡的範例列，模型的「經驗」則是預訓練時練出來的推論能力。</p>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:14px 0 4px;">工作中的例子</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">給 LLM 三組「異常描述→分類」的範例，它就能依樣分類新的工單；TFM 則把幾十列有標註的量測資料當範例，直接預測新晶圓的類別。</p>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:14px 0 4px;">常見誤解</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">「模型記住了我的資料」：不會，範例只在這次推論有效，下一次要重新給。「範例越多越好」：TLP 實驗中 LLM 的上下文塞滿後反而退步。範例的代表性與品質，比數量更重要。</p>
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:14px 0 4px;">與今天主軸的關係</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">表格基礎模型就是把情境學習搬到表格上，TLP 再把「文字說明」也加進上下文，所以冷啟動時少量範例就能作答。</p>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 半導體 AI 專區 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">🏭 半導體 AI 專區｜3D/3.5D IC 暫態熱分析的點雲代理模型</div>
+<span style="display:inline-block;background:#134e4a;color:#99f6e4;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-right:6px;">EDA 工具</span><span style="display:inline-block;background:#3f3f46;color:#e4e4e7;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">近期研究（12/15 上架 arXiv）</span>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px;">▍問題與流程位置</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><span style="color:#67e8f9;">背景知識：</span>晶片疊成 3D、或在中介層上拼多顆 chiplet（3.5D）之後，熱量更難散出去，中間層的溫度在功耗瞬間拉高時尤其容易冒熱點。熱分析放在設計後段與封裝規劃階段，傳統做法是有限元素法（FEM）求解器：準確但慢，一個功耗情境就要跑很久，設計師很難在不同擺放、不同工作負載之間大量試算。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px;">▍AI 如何介入</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;"><span style="color:#67e8f9;">今日研究事實：</span>SPoTT 把晶片結構表示成<strong style="color:#a5b4fc">不規則的點雲</strong>，不必先切成整齊網格，所以能貼合 3D 堆疊的複雜幾何。溫度被當成隨時間演化的過程：每一步依功耗輸入更新，並用相鄰點之間的溫差模擬熱擴散，讓預測符合物理直覺，再一步步往後推演。過去是「每個情境丟給 FEM 慢慢算」，現在是先用代理模型快速篩過大量情境，只把可疑的交給 FEM 確認。論文報告晶片區域平均誤差 1.16 K、比商用 FEM 求解器快約 400 倍。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px;">▍資料與產出</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">輸入是幾何點雲與隨時間變化的功耗圖，訓練標註來自 FEM 模擬結果；產出是各點隨時間的溫度軌跡，可用來找熱點出現的時間與位置。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px;">▍如何驗證</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">以 FEM 結果為標準答案比較 MAE，並測試跨設計泛化。<span style="color:#67e8f9;">編輯分析：</span>結合今天的衍生新聞，導入時應按「設計」切分訓練與測試，避免同一設計的相似情境兩邊都有，並特別檢查最高溫點的誤差，而不只看平均。</p>
+
+<p style="font-size:13px;font-weight:700;color:#a5b4fc;margin:16px 0 6px;">▍限制與風險</p>
+<p style="font-size:15px;line-height:1.7;color:#cbd5e1;margin:0;">結果只來自作者自建資料集，規模與設計範圍未公開；長時間往後推演可能累積誤差；目前是研究成果，沒有商用工具已導入的證據。簽核仍須回到經過驗證的求解器。</p>
+<p style="font-size:13px;margin:10px 0 0;">🔗 <a href="https://arxiv.org/abs/2612.24533" style="color:#06b6d4;">SPoTT（arXiv 2612.24533）</a></p>
+<p style="font-size:15px;line-height:1.7;color:#67e8f9;font-weight:700;margin:14px 0 0;">👷 對半導體工作者的意義：負責 3DIC／先進封裝熱規劃的團隊，可以把代理模型定位成「前段大量篩選、後段 FEM 簽核」的分工；先用自家歷史 FEM 結果按設計切分做回測，最高溫誤差過得了門檻再談導入。</p>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 反思時間 -->
+<tr><td style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#1a1a1a;border-radius:13px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">🪞 反思時間</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;">如果欄位說明能直接影響模型準確度，你們的資料字典由誰維護、多久更新？哪些「只有老師傅知道」的背景該被寫下來？</li>
+<li style="margin-bottom:8px;">你手上哪一個預測題目，是因為「資料太少、建模不划算」而一直沒做？用幾十列範例做對照實驗，需要準備什麼？</li>
+<li style="margin-bottom:8px;">當模型都號稱勝過基準，你會用什麼切分方式與錯誤率門檻，判斷它能不能拿來砍掉一道量測或模擬？</li>
+</ul>
+<p style="font-size:15px;color:#a5b4fc;font-weight:700;margin:14px 0 0;">🎒 今日帶走：表格模型開始「讀範例＋讀說明」當場作答，你的資料字典和評測切分方式，會決定它在你手上靈不靈。</p>
+</td></tr></table>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 歷史電子報 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:20px 24px;">
+<div style="font-size:16px;font-weight:700;color:#ffffff;margin-bottom:6px;">📚 想回顧之前的內容？</div>
+<p style="font-size:14px;line-height:1.7;color:#cbd5e1;margin:0;">所有歷史電子報都整理在 Notion，你可以回頭複習主題、概念與反思題。</p>
+<p style="font-size:14px;margin:10px 0 0;"><a href="https://app.notion.com/p/penguin-ai-newsletter/23f4347deda7421789bbc1a268641b6a?v=bf5682be5903477c8af499c20f1e7312&amp;source=copy_link" style="color:#06b6d4;text-decoration:underline">查看歷史電子報</a></p>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- Footer -->
+<tr><td style="padding:12px 24px 28px;text-align:center;">
+<p style="font-size:13px;color:#94a3b8;margin:0 0 8px;">📬 分享給朋友：<a href="https://docs.google.com/forms/d/e/1FAIpQLSdlEPKY-WVX04AwPuY-HLF3JCW3Nu3x_dbDnivVlvtxrBNKCw/viewform" style="color:#06b6d4;text-decoration:underline">訂閱這份電子報</a></p>
+<p style="font-size:12px;color:#64748b;margin:0 0 8px;">不想再收到？<a href="https://docs.google.com/forms/d/e/1FAIpQLSfpyCEqZ0ls8fPpJBMI96RuDxkrPI6hO-1ryiOYXN9hfRXuUQ/viewform" style="color:#64748b;text-decoration:underline">點此退訂（10 秒，下期生效）</a></p>
+<p style="font-size:12px;color:#64748b;margin:0;">© 2026 企鵝的 AI 每日電子報🐧・本信件由 AI 自動生成，所有正式資訊均來自第一手官方來源</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>
