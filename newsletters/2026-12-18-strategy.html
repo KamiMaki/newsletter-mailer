@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>企鵝的AI交易策略學習報 2026-12-18</title></head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#d4d4d4">
+<div style="max-width:650px;margin:0 auto;padding:16px">
+
+<!-- Header -->
+<div style="background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:14px;padding:28px 24px;text-align:center">
+  <div style="font-size:13px;color:#fff7ed;letter-spacing:2px">PENGUIN AI TRADING STRATEGY</div>
+  <h1 style="margin:6px 0 4px;font-size:26px;color:#ffffff">🐧 企鵝的AI交易策略學習報</h1>
+  <div style="font-size:15px;color:#fff7ed">2026-12-18（五）｜BTC × 美股大盤 × 今日策略學習</div>
+</div>
+
+<!-- Disclaimer banner -->
+<div style="margin:14px 0;padding:10px 14px;border:1px solid #f59e0b;border-radius:10px;background:#1a1a1a;color:#f59e0b;font-size:13px">
+  ⚠️ 本報為個人交易學習筆記，所有點位皆為「情境演練」，不是投資建議，也不構成任何買賣邀約。
+</div>
+
+<!-- Overview -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px">
+  <h2 style="margin:0 0 8px;font-size:19px;color:#ffffff">⚡ 今日總覽</h2>
+  <ul style="margin:0;padding-left:20px">
+    <li>BTC 從 12/16 低點 $42,456 反彈至 <strong style="color:#fbbf24;font-weight:700">約 $45,900（24h +6%）</strong>，24 小時清算 $4.62 億中<strong style="color:#fbbf24;font-weight:700">82% 是空單</strong>——典型的軋空。</li>
+    <li>美股大爆發：S&amp;P 500 收 <strong style="color:#fbbf24;font-weight:700">7,196.60（+3.19%）</strong>、Nasdaq <strong style="color:#fbbf24;font-weight:700">+4.14%</strong>、Dow +1,057 點，Nvidia 因 Lutnick 聽證「無確鑿證據」大漲約 12%。</li>
+    <li>10 年期殖利率反而升至 <strong style="color:#fbbf24;font-weight:700">4.995%</strong>，初領失業金 18.1 萬、進口物價 +0.8%，升息壓力沒有消失。</li>
+    <li>📖 今日學習：<strong style="color:#fbbf24;font-weight:700">加密市場特性：資金費率、清算與週末效應</strong>——昨天的軋空和即將到來的週末，剛好是活教材。</li>
+  </ul>
+</div>
+
+<!-- ===== BTC ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:16px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;font-weight:700;padding:4px 14px;border-radius:20px;font-size:14px">₿ BTC 比特幣</span>
+  <h2 style="margin:12px 0 10px;font-size:19px;color:#ffffff">多時間區間趨勢</h2>
+  <table style="width:100%;border-collapse:collapse;font-size:13px;background:#252525;border-radius:8px">
+    <tr style="color:#a3a3a3;text-align:left"><th style="padding:8px">區間</th><th style="padding:8px">當前價</th><th style="padding:8px">變動%</th><th style="padding:8px">趨勢</th><th style="padding:8px">關鍵點位</th></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">日線</td><td style="padding:8px">約 $45,900</td><td style="padding:8px;color:#4ade80">約 +6%（24h）</td><td style="padding:8px">軋空反彈</td><td style="padding:8px">壓 $46K／撐 $43.1K–$44K</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">週線</td><td style="padding:8px">約 $45,900</td><td style="padding:8px;color:#f87171">約 −1.7%（vs 12/11 $46,685）</td><td style="padding:8px">區間震盪</td><td style="padding:8px">壓 $48K／撐 $42.5K</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">月線</td><td style="padding:8px">約 $45,900</td><td style="padding:8px;color:#f87171">約 −23%（vs 月初 $59,552）</td><td style="padding:8px">深度空頭</td><td style="padding:8px">撐 $40.8K（12/5 低）</td></tr>
+  </table>
+  <div style="font-size:12px;color:#737373;margin-top:6px">價格：Bitcoin.com 12/17 12:05 EST 約 $45,900；Fortune 12/17 6:30 ET $45,635（日 +3.81%、月 −29.32%）。20 日均線 $54,332 為 12/11 報導值，僅供參考。</div>
+
+  <p style="margin:14px 0 6px">BTC 12/17 隨科技股反彈，從前一天低點 $42,456 一路拉到盤中高 <strong style="color:#fbbf24;font-weight:700">$46,247</strong>，但仍<strong style="color:#fbbf24;font-weight:700">遠低於 20 日均線</strong>（近一個月的平均成本），中期結構沒變。關鍵是「誰在買」：CoinGlass 24 小時清算 $4.62 億，其中空單 <strong style="color:#fbbf24;font-weight:700">$3.79 億（82%）</strong>，BTC 單幣清算約 $2.1 億、85% 是空單。這代表上漲的燃料主要是<strong style="color:#fbbf24;font-weight:700">空方被迫回補</strong>，不是新買盤進場——軋空是一次性的燃料，燒完就要看真正的需求。</p>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">四策略視角</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">順勢：</strong>月線仍<strong style="color:#fbbf24;font-weight:700">深度空頭</strong>，一天的軋空不等於趨勢反轉，順勢派仍看 $48K 能否站穩。</li>
+    <li><strong style="color:#e2e8f0">均值回歸：</strong>從 $42.5K 反彈約 8% 已回到 $45.6K–$46K 壓力區，回歸幅度大致走完。</li>
+    <li><strong style="color:#e2e8f0">突破：</strong>若有效站上 $46K，技術面打開向 $47.9K–$48K 的空間；若失守，分析師點名回測 $43.1K–$44K。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>10 年期殖利率逼近 5%、Fed 仍偏鷹，加上 ETF 連續流出，<strong style="color:#fbbf24;font-weight:700">逆風未解</strong>。</li>
+  </ul>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">加密圈新聞</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li>美國現貨 BTC ETF 12/16 淨流出約 <strong style="color:#fbbf24;font-weight:700">$2.82 億</strong>，連續第 5 個交易日流出；總資產降至約 $500 億（11 月中近 $800 億）。🔗 <a href="https://247wallst.com/investing/2026/12/17/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next-3/" style="color:#60a5fa">24/7 Wall St.</a></li>
+    <li>BTC 軋空重返 $46K，24h 清算 $4.62 億、空單占 82%，大戶多空比 2.00。🔗 <a href="https://news.bitcoin.com/market-updates/bitcoin-price-rebounds-above-46k-analysts-warns-another-sell-off/" style="color:#60a5fa">Bitcoin.com News</a></li>
+  </ul>
+
+  <div style="margin-top:14px;background:#252525;border-left:3px solid #f59e0b;border-radius:8px;padding:12px 16px">
+    <div style="font-weight:700;color:#ffffff;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li>先問<strong style="color:#e2e8f0">誰在買</strong>：空單清算推動的漲勢，燃料燒完就停。</li>
+      <li>價格在<strong style="color:#e2e8f0">20 日均線</strong>下方的反彈，預設是空頭中的反彈。</li>
+      <li>ETF 連 5 日流出時，<strong style="color:#e2e8f0">現貨需求</strong>沒跟上，反彈可信度要打折。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== US Equities ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:16px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#fff;font-weight:700;padding:4px 14px;border-radius:20px;font-size:14px">📊 美股大盤</span>
+  <h2 style="margin:12px 0 10px;font-size:19px;color:#ffffff">多時間區間趨勢</h2>
+  <table style="width:100%;border-collapse:collapse;font-size:13px;background:#252525;border-radius:8px">
+    <tr style="color:#a3a3a3;text-align:left"><th style="padding:8px">指標／區間</th><th style="padding:8px">收盤</th><th style="padding:8px">變動%</th><th style="padding:8px">趨勢</th><th style="padding:8px">關鍵點位</th></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">S&amp;P 500 日</td><td style="padding:8px">7,196.60</td><td style="padding:8px;color:#4ade80">+3.19%</td><td style="padding:8px">強勢反彈</td><td style="padding:8px">撐 7,000</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">S&amp;P 500 週</td><td style="padding:8px">7,196.60</td><td style="padding:8px;color:#4ade80">約 +1.8%（vs 12/11）</td><td style="padding:8px">翻正</td><td style="padding:8px">壓 7,300</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">S&amp;P 500 月</td><td style="padding:8px">7,196.60</td><td style="padding:8px;color:#f87171">約 −2.0%（vs 11/30）</td><td style="padding:8px">仍在 200 日線下</td><td style="padding:8px">壓 7,345 附近</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">Nasdaq 日</td><td style="padding:8px">24,420.18</td><td style="padding:8px;color:#4ade80">+4.14%</td><td style="padding:8px">晶片領漲</td><td style="padding:8px">撐 23,300</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">Nasdaq 週／月</td><td style="padding:8px">24,420.18</td><td style="padding:8px">週 +3.5%／月 −0.2%</td><td style="padding:8px">收復月初</td><td style="padding:8px">壓 24,800</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">VIX</td><td style="padding:8px">盤中約 21.4</td><td style="padding:8px;color:#4ade80">約 −9.8%（盤中）</td><td style="padding:8px">恐慌降溫</td><td style="padding:8px">20 為分水嶺</td></tr>
+  </table>
+  <div style="font-size:12px;color:#737373;margin-top:6px">指數收盤：CNBC 12/17。VIX 正式收盤資料不足，取盤中報導值。SPY／QQQ ETF 收盤價資料不足，今日以指數代替。200 日線約 7,345 為 11 月下旬報導值。</div>
+
+  <p style="margin:14px 0 6px"><strong style="color:#e2e8f0">S&amp;P 500：</strong>單日 <strong style="color:#fbbf24;font-weight:700">+3.19%</strong> 是今年第二大單日漲幅，重新<strong style="color:#fbbf24;font-weight:700">站上 7,000 與 7,100</strong>，但距紀錄高點仍約 8%、也還在 200 日均線（約一年的平均成本線）下方。記得 11/23 那次 +4.73% 之後，指數又回落測底——<strong style="color:#fbbf24;font-weight:700">下跌市場裡的大陽線更常見</strong>。</p>
+  <p style="margin:6px 0"><strong style="color:#e2e8f0">Nasdaq：</strong>商務部長 Lutnick 在參院聽證表示 Nvidia 晶片「不太可能」直接流入中國，Nvidia 收約 <strong style="color:#fbbf24;font-weight:700">$137.77（+11.8%）</strong>、AMD +11.6%，Nasdaq <strong style="color:#fbbf24;font-weight:700">+4.14%</strong>。Micron 財報優於預期（營收 $636.1 億），但盤後一度<strong style="color:#fbbf24;font-weight:700">跌逾 4%</strong>——好消息出盡的經典劇本。</p>
+  <p style="margin:6px 0 6px"><strong style="color:#e2e8f0">VIX 與利率：</strong>VIX（市場對未來 30 天波動的報價，俗稱恐慌指數）盤中降至約 <strong style="color:#fbbf24;font-weight:700">21.4</strong>；但 10 年期殖利率升 10bp 至 <strong style="color:#fbbf24;font-weight:700">4.995%</strong>，初領失業金 18.1 萬低於預期、11 月進口物價 +0.8%，股債同時在說「經濟熱、利率高」。</p>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">四策略視角</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">順勢：</strong>日週翻多、月線仍在 200 日線下，<strong style="color:#fbbf24;font-weight:700">框架打架</strong>，順勢派等 7,345 上方確認。</li>
+    <li><strong style="color:#e2e8f0">均值回歸：</strong>兩天漲逾 4%，短線已偏離 5 日均值，若回測 7,000 屬正常回歸。</li>
+    <li><strong style="color:#e2e8f0">突破：</strong>若站穩 7,300，技術面打開向 200 日線帶 7,345–7,440 的空間。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>殖利率近 5%、進口物價升溫，今晚（12/18）又逢<strong style="color:#fbbf24;font-weight:700">四巫日</strong>，波動可能放大。</li>
+  </ul>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">美股新聞</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li>Lutnick 聽證「沒有確鑿證據」，Nvidia 大漲約 12%，科技股單日市值增加約 1.5 兆美元。🔗 <a href="https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198" style="color:#60a5fa">NBC News</a></li>
+    <li>Micron 財報 EPS $39.93、營收 $636.1 億雙雙優於預期，下季營收指引約 $680 億，盤後仍跌逾 5%。🔗 <a href="https://cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" style="color:#60a5fa">CNBC</a></li>
+  </ul>
+
+  <div style="margin-top:14px;background:#252525;border-left:3px solid #6366f1;border-radius:8px;padding:12px 16px">
+    <div style="font-weight:700;color:#ffffff;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li><strong style="color:#e2e8f0">大陽線</strong>在空頭中更常見，一天的漲幅不是趨勢反轉的證據。</li>
+      <li>股漲債跌同時發生時，留意<strong style="color:#e2e8f0">利率</strong>是否會壓住估值。</li>
+      <li>財報好卻跌是<strong style="color:#e2e8f0">預期管理</strong>課：價格交易的是落差，不是好壞。</li>
+      <li>四巫日前的部位要預留<strong style="color:#e2e8f0">波動放大</strong>的緩衝。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== Strategy Lesson ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:16px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;font-weight:700;padding:4px 14px;border-radius:20px;font-size:14px">📖 今日策略學習</span>
+  <h2 style="margin:12px 0 6px;font-size:19px;color:#ffffff">加密市場特性：資金費率、清算與週末效應</h2>
+  <p style="margin:0 0 10px"><strong style="color:#e2e8f0">為什麼今天學這個：</strong>昨天 BTC 的 6% 反彈有八成燃料來自空單被強制平倉；今天又是週五，美股休市的兩天裡 BTC 照樣 24 小時交易，而 ETF 申購贖回暫停。搞懂這三個機制，就知道「漲」與「跌」背後的推手是誰。</p>
+
+  <h3 style="margin:10px 0 6px;font-size:16px;color:#ffffff">核心概念</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">資金費率</strong>：永續合約多空互付的「租金」，正值代表多方付錢、市場偏多擁擠。</li>
+    <li><strong style="color:#e2e8f0">清算</strong>：保證金不夠就被強制平倉，平倉單會推動價格、引發下一批清算。</li>
+    <li><strong style="color:#e2e8f0">軋空／殺多</strong>：清算以單一方向為主時，行情會「超漲／超跌」，燃料燒完就回落。</li>
+    <li><strong style="color:#e2e8f0">週末效應</strong>：週末現貨深度變薄、ETF 管道關閉，同樣的賣壓能打出更大的價差。</li>
+  </ul>
+
+  <div style="margin-top:14px;background:#252525;border-left:3px solid #8b5cf6;border-radius:8px;padding:12px 16px">
+    <div style="font-weight:700;color:#ffffff;margin-bottom:4px">🎯 情境演練（以 12/17 真實點位）</div>
+    <p style="margin:0 0 6px">假設在 BTC 約 <strong style="color:#fbbf24;font-weight:700">$45,900</strong> 開一筆逐倉多單：</p>
+    <ul style="margin:0;padding-left:20px">
+      <li><strong style="color:#e2e8f0">5 倍槓桿</strong>：價格跌約 20% 保證金歸零，理論清算價約 <strong style="color:#fbbf24;font-weight:700">$36,720</strong>（實際因維持保證金會更高）。</li>
+      <li><strong style="color:#e2e8f0">10 倍槓桿</strong>：跌約 10% 就歸零，理論清算價約 <strong style="color:#fbbf24;font-weight:700">$41,310</strong>——只要回測 12/5 低點 $40.8K 就會被掃掉。</li>
+      <li>對照歷史：12/5 是<strong style="color:#e2e8f0">週六</strong>，Reuters 報 BTC 單日 −13.8%、全市場清算 $43.4 億（85% 多單）。一個週末的波幅就超過 10 倍槓桿的容忍度。</li>
+      <li>再看資金費率：昨天軋空後，有報導稱費率回到 0 附近、另有報導稱 Deribit 轉正；若轉正且持續升高，代表<strong style="color:#e2e8f0">新多單在擁擠</strong>，下一個被燒的燃料可能換成多單。</li>
+    </ul>
+    <p style="margin:8px 0 0;font-size:13px;color:#a3a3a3">結論：若週末前的清算價距離現價不到「近期最大單日波幅」，這筆部位的命運就交給週末流動性決定。</p>
+  </div>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">💡 今日研究速讀</h3>
+  <p style="margin:0">Unexpected Correlations 用 28 檔美股永續合約（Hyperliquid）2026 年 1–11 月的 5 分鐘資料發現：<strong style="color:#fbbf24;font-weight:700">現貨休市時（夜間、週末、假日）</strong>，訂單簿失衡、溢價等微結構訊號的預測力明顯變強（樣本外 rank IC 5.2%，開盤時段僅 −0.3%）。但優勢每月衰退（IC 從 8.5% 降至 2.4%），延遲 5 分鐘或手續費提高就大幅縮水，可容納資金僅約 $1,000。白話：<strong style="color:#e2e8f0">休市時價格由槓桿市場自行「發現」，結構更脆弱</strong>——這是週末效應的另一面。🔗 <a href="https://blog.aperiodic.io/p/closed-market-stock-perps" style="color:#60a5fa">原文</a></p>
+</div>
+
+<!-- ===== Discipline ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:16px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#10b981,#06b6d4);color:#fff;font-weight:700;padding:4px 14px;border-radius:20px;font-size:14px">🧭 今日交易紀律提醒</span>
+  <h2 style="margin:12px 0 6px;font-size:19px;color:#ffffff">週五｜週末風險管理</h2>
+  <div style="background:#252525;border-radius:8px;padding:14px 16px;font-size:16px;color:#ffffff;font-weight:700">「週末不是休市，是只剩槓桿玩家在交易。清算價離現價比一個週末還近，就是把部位交給別人決定。」</div>
+  <p style="margin:10px 0 0"><strong style="color:#e2e8f0">應用情境：</strong>週五收工前，替每一筆加密部位寫下兩個數字——清算價（或停損價）距現價幾 %，以及近一個月最大單日波幅（12/5 是 −13.8%）。前者小於後者的部位，先降槓桿或縮部位再去過週末；美股部位則要多算一個四巫日的波動緩衝。</p>
+</div>
+
+<!-- ===== Reflection ===== -->
+<div style="background:linear-gradient(135deg,#10b981,#06b6d4);padding:1px;border-radius:12px;margin-bottom:16px">
+  <div style="background:#1a1a1a;border-radius:11px;padding:18px">
+    <h2 style="margin:0 0 8px;font-size:19px;color:#ffffff">💭 今日反思</h2>
+    <ul style="margin:0;padding-left:20px">
+      <li>昨天 BTC 漲 6% 時，我有沒有分辨這是空單回補還是新需求？我的判斷依據是什麼？</li>
+      <li>我手上每筆槓桿部位的清算價，能不能撐過一個像 12/5 那樣的週六？</li>
+      <li>美股單日 +3% 之後，我是更想追、還是更想按計畫等 200 日線確認？</li>
+    </ul>
+    <p style="margin:10px 0 0;font-size:13px;color:#a3a3a3">挑一題寫進交易日誌，這就是今天的功課。</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<div style="text-align:center;font-size:12px;color:#737373;padding:16px 8px;line-height:1.6">
+  資料截止：BTC 價格取自 Bitcoin.com（2026-12-17 12:05 EST）、Fortune（12/17 6:30 ET）；清算 CoinGlass（經 Bitcoin.com）；ETF 流向 24/7 Wall St.（12/16）；美股收盤 CNBC（12/17）；VIX 盤中報導；10 年期殖利率 CNBC（12/17）。<br><br>
+  免責聲明：本報內容僅供個人學習與交易紀律訓練使用，不構成任何投資建議、買賣邀約或績效保證。加密貨幣與股票交易具高度風險，可能損失全部本金，任何決策請自行判斷並承擔責任。<br><br>
+  本報為 Darren 的個人學習報｜本信件由 AI 自動生成
+</div>
+
+</div>
+</body>
+</html>
