@@ -1856,3 +1856,19 @@
 {"date": "2026-12-17", "title": "主軸：表格資料迎來自己的基礎模型——給幾列範例加欄位說明就能預測、不必每題重訓（NVIDIA TLP＋IBM RAD-TFM＋TabPFN-4 背景；表格/結構化資料預測、冷啟動 facet）"}
 {"date": "2026-12-17", "title": "概念：情境學習（In-Context Learning）——不更新權重只靠輸入範例學規則，範例只在當次有效、品質重於數量"}
 {"date": "2026-12-17", "title": "半導體專區：EDA 工具｜3D/3.5D IC 暫態熱分析的點雲代理模型：前段篩選、FEM 簽核（SPoTT arXiv 2612.24533，近期研究）"}
+{"date": "2026-12-18", "title": "Anthropic Claude Conjectures：數千 agent 兩個月挖公開基因體/蛋白質資料，數萬候選→數百條目錄→4 條初步實驗證據（FRIDGE RNA 引導切 DNA 酶），最高 1 億美元補助、6 個月內公開含失敗結果，mgdb 連接器＋VIA-align 開源（12/17）"}
+{"date": "2026-12-18", "title": "Google.org 研究啟動基金：AI 假說快、新瓶頸是實驗室資源，Co-Scientist/Antigravity＋資金，首批 9 機構（MIT/Imperial/UPenn/CIP 等），金額未公布（12/17）"}
+{"date": "2026-12-18", "title": "Google Gemini Titanium 資安防禦前沿模型：Fairwind Beacon 限審核夥伴，$6/$30 每百萬 token，SEC-bench Pro 92.2%、Chromium 140 未知漏洞、5 研究員 48 小時 100+ zero-day、ExploitBench PLUS 63.5%（12/16）"}
+{"date": "2026-12-18", "title": "SEED：agent 演化 CPU 硬體預取器，每輪 4 候選 gem5 模擬擇優，IPC 幾何平均 +4.15%–16.75%、每設計 49–103M token（HKUST，arXiv 2612.26037）"}
+{"date": "2026-12-18", "title": "LangChain raven-1 軌跡評估模型：內部基準 77.3、約 Opus 5.5 準確度 90%、便宜約 450 倍（$1.14/千條軌跡）、最長 6.6M token，LangSmith 免費至 12/31（12/16）"}
+{"date": "2026-12-18", "title": "Hugging Face 評測生態盤點：72 家第三方評測機構、31 家有上市前/內嵌權限、81% 美英、學術 0/5、兒安/社會/公平 1/16（12/17）"}
+{"date": "2026-12-18", "title": "Mistral 5 Nano（95B/7B 啟動，單 Hopper）與 Flash（422B/24B）開放權重預覽，Flash 內部 PR 77% vs Large 4 60%、$0.21/$0.60，與 NVIDIA 合作（12/17）"}
+{"date": "2026-12-18", "title": "Cohere North Code 企業 coding agent 平台：PR 合併前選配資安審查（cubic）、多模型、專屬雲/自有雲，地端 2027（12/17）"}
+{"date": "2026-12-18", "title": "Vercel Agent Plugins 1.1 可攜式 hooks＋工具描述，首發 ChatGPT/Codex、Copilot、Antigravity、Grok Build、Kiro，DeepMind 加入指導委員會、相容客戶端 14 個（12/16）"}
+{"date": "2026-12-18", "title": "Claude Code 2.1.352：MCP 參數級權限、/code-review --stack、pluginRedirects 管理設定（12/17）；2.1.349 MCP 事件訂閱 beta（12/16）"}
+{"date": "2026-12-18", "title": "GitHub Copilot 雲端 session 同步 dotfiles .copilot 個人技能/agent/指令（12/17）＋Xcode 內建 Copilot agent 功能 GA（12/16）"}
+{"date": "2026-12-18", "title": "Google EmbeddingGemma for Biomedicine：影像/臨床文字/單細胞基因表現共用 768 維，270M/440M，33 項評測勝 32 項（12/17）"}
+{"date": "2026-12-18", "title": "SRAM 位元格—周邊電路陣列良率協同最佳化：等效電路化簡 O(row×col)→O(row+col)、延遲誤差 ≤0.28%、90% 良率下讀延遲 −47.8%、面積 −26.8%（FreePDK45，arXiv 2612.23925）"}
+{"date": "2026-12-18", "title": "主軸：AI 量產「候選發現」，瓶頸移到驗證台——科學假說與資安漏洞都卡在誰來證實、誰來處理（Claude Conjectures＋Google.org 研究啟動基金＋Gemini Titanium；驗證產能/候選篩選漏斗 facet）"}
+{"date": "2026-12-18", "title": "概念：偽發現率（False Discovery Rate, FDR）——宣稱的發現中假警報的比例，多重比較下隨候選數上升，p<0.05 不等於 95% 為真"}
+{"date": "2026-12-18", "title": "半導體專區：IC 設計｜SRAM 位元格與周邊電路的陣列良率協同最佳化：等效電路化簡＋離線良率代理模型＋多最佳化器搜尋（arXiv 2612.23925，近期研究）"}
