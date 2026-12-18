@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>企鵝的AI交易策略學習報 2026-12-19</title></head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#d4d4d4">
+<div style="max-width:650px;margin:0 auto;padding:16px">
+
+<!-- Header -->
+<div style="background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:14px;padding:28px 24px;text-align:center">
+  <div style="font-size:13px;color:#fff7ed;letter-spacing:2px">PENGUIN AI TRADING STRATEGY</div>
+  <h1 style="margin:6px 0 4px;font-size:26px;color:#ffffff">🐧 企鵝的AI交易策略學習報</h1>
+  <div style="font-size:15px;color:#fff7ed">2026-12-19（六）｜BTC × 美股大盤 × 今日策略學習</div>
+</div>
+
+<!-- Disclaimer banner -->
+<div style="margin:14px 0;padding:10px 14px;border:1px solid #f59e0b;border-radius:10px;background:#1a1a1a;color:#f59e0b;font-size:13px">
+  ⚠️ 本報為個人交易學習筆記，所有點位皆為「情境演練」，不是投資建議，也不構成任何買賣邀約。
+</div>
+
+<!-- Overview -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-bottom:16px">
+  <h2 style="margin:0 0 8px;font-size:19px;color:#ffffff">⚡ 今日總覽</h2>
+  <ul style="margin:0;padding-left:20px">
+    <li>美股三巫日連三漲：S&amp;P 500 收 <strong style="color:#fbbf24;font-weight:700">7,301.33（+1.46%）</strong>，三天累計 <strong style="color:#fbbf24;font-weight:700">+5.92%</strong>，週漲 3.33%；Nasdaq 週漲 <strong style="color:#fbbf24;font-weight:700">5.51%</strong>。</li>
+    <li>VIX 從週二 25.40 一路降到 <strong style="color:#fbbf24;font-weight:700">17.39</strong>，但 10 年期殖利率仍在 <strong style="color:#fbbf24;font-weight:700">4.98%</strong>，S&amp;P 只差約 0.3% 就碰到 200 日線帶。</li>
+    <li>BTC 沒跟上：約 <strong style="color:#fbbf24;font-weight:700">$45,611（24h −1.0%）</strong>，盤中一度跌破 $44K；JPMorgan 稱量子疑慮把持倉指標推到「極度看空」。</li>
+    <li>📖 今日學習：<strong style="color:#fbbf24;font-weight:700">順勢 vs 均值回歸：怎麼判斷現在是哪種市場</strong>——同一週，美股在「回歸」、BTC 還在「趨勢」，正好對照。</li>
+  </ul>
+</div>
+
+<!-- ===== BTC ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:16px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;font-weight:700;padding:4px 14px;border-radius:20px;font-size:14px">₿ BTC 比特幣</span>
+  <h2 style="margin:12px 0 10px;font-size:19px;color:#ffffff">多時間區間趨勢</h2>
+  <table style="width:100%;border-collapse:collapse;font-size:13px;background:#252525;border-radius:8px">
+    <tr style="color:#a3a3a3;text-align:left"><th style="padding:8px">區間</th><th style="padding:8px">當前價</th><th style="padding:8px">變動%</th><th style="padding:8px">趨勢</th><th style="padding:8px">關鍵點位</th></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">日線</td><td style="padding:8px">約 $45,611</td><td style="padding:8px;color:#f87171">−1.0%（24h）</td><td style="padding:8px">反彈遇壓</td><td style="padding:8px">壓 $46K–$46.4K／撐 $43.6K–$44K</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">週線</td><td style="padding:8px">約 $45,611</td><td style="padding:8px;color:#f87171">約 −2.3%（vs 12/11 $46,685）</td><td style="padding:8px">空頭中的區間</td><td style="padding:8px">壓 $48K／撐 $42.5K</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">月線</td><td style="padding:8px">約 $45,611</td><td style="padding:8px;color:#f87171">約 −23.4%（vs 月初 $59,552）</td><td style="padding:8px">深度空頭</td><td style="padding:8px">撐 $40.8K（12/5 低）／壓 $50K</td></tr>
+  </table>
+  <div style="font-size:12px;color:#737373;margin-top:6px">價格：CoinGecko（經 Crypto Briefing）12/18 15:21 EST $45,611、24h −1.0%；Fortune 12/18 06:30 ET $44,442（1 個月 −31.33%）。20 日均線 $54,332 為 12/16 報導值、200 日均線 $71,373 為 12/2 報導值，僅供參考。</div>
+
+  <p style="margin:14px 0 6px">週四的軋空反彈只維持一天。12/18 BTC 盤中<strong style="color:#fbbf24;font-weight:700">跌破 $44,000</strong>、低點約 $43,600–$43,700，24 小時約 $2.15 億多單被清算，收盤前拉回 $45.6K 附近，仍<strong style="color:#fbbf24;font-weight:700">卡在 $46K 下方</strong>。和 20 日均線（近一個月的平均成本）相比，BTC 還低了約 <strong style="color:#fbbf24;font-weight:700">16%</strong>；離 200 日均線更遠。日、週、月三條線方向一致朝下，這是典型的「<strong style="color:#fbbf24;font-weight:700">趨勢市</strong>」樣貌——反彈比較像是空頭換氣，而不是轉折。</p>
+  <p style="margin:6px 0">最刺眼的對比是：美股三天漲了約 6%，BTC 同期幾乎原地踏步。過去一個月 BTC 跟 Nasdaq 高度連動，現在<strong style="color:#fbbf24;font-weight:700">連動轉弱</strong>，代表加密圈有自己的壓力源（量子疑慮、ETF 流出），不能只看美股臉色。</p>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">四策略視角</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">順勢：</strong>三個時間框架都朝下、週 ADX 約 30（趨勢強度指標，&gt;25 代表趨勢明確），順勢派的劇本仍是<strong style="color:#fbbf24;font-weight:700">空頭結構</strong>。</li>
+    <li><strong style="color:#e2e8f0">均值回歸：</strong>離 20 日線 −16%、恐懼貪婪 10，拉回空間存在；但趨勢市中回歸常只到 $46K–$48K 就被賣。</li>
+    <li><strong style="color:#e2e8f0">突破：</strong>若站穩 $46.4K，技術面打開向 $48K 壓力帶的空間；若跌破 $43.6K，下一個參考是 $42.5K 與 $40.8K。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>美股回溫沒帶動 BTC，美元指數 106 以上、10 年期近 5%，加上量子議題，<strong style="color:#fbbf24;font-weight:700">逆風未解</strong>。</li>
+  </ul>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">加密圈新聞</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li>JPMorgan 指 12 月修正把投資人持倉與資金流指標推到歷史性的「<strong style="color:#fbbf24;font-weight:700">極度看空</strong>」，CME 期貨部位自月初出現紀錄級下滑，CTA 動能指標跌破 −2 創新低；IBIT 放空量與賣權/買權未平倉比創高。🔗 <a href="https://theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033" style="color:#60a5fa">The Block</a></li>
+    <li>以太坊基金會研究員 Justin Drake 稱七人團隊發現對橢圓曲線密碼「更具破壞性的攻擊」，正在評估後才發表，呼籲持有大量資產的機構盡快搬移已曝露公鑰的資金、但不要恐慌。🔗 <a href="https://theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033" style="color:#60a5fa">The Block</a></li>
+  </ul>
+
+  <div style="margin-top:14px;background:#252525;border-left:3px solid #f59e0b;border-radius:6px;padding:12px 16px">
+    <div style="font-weight:700;color:#ffffff;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li>三框架同向朝下時，反彈先當<strong style="color:#e2e8f0">趨勢中的換氣</strong>看待。</li>
+      <li><strong style="color:#e2e8f0">連動性會變</strong>，昨天的避險或跟漲邏輯今天可能失效。</li>
+      <li>情緒極端（看空創高）是<strong style="color:#e2e8f0">條件</strong>，不是進場訊號本身。</li>
+      <li>新聞風險無法量化時，先用<strong style="color:#e2e8f0">縮小部位</strong>代替猜方向。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== US Stocks ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:16px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#fff;font-weight:700;padding:4px 14px;border-radius:20px;font-size:14px">📊 美股大盤</span>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">S&amp;P 500（SPY 收盤價資料不足，以指數代替）</h3>
+  <table style="width:100%;border-collapse:collapse;font-size:13px;background:#252525;border-radius:8px">
+    <tr style="color:#a3a3a3;text-align:left"><th style="padding:8px">區間</th><th style="padding:8px">當前價</th><th style="padding:8px">變動%</th><th style="padding:8px">趨勢</th><th style="padding:8px">關鍵點位</th></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">日線</td><td style="padding:8px">7,301.33</td><td style="padding:8px;color:#4ade80">+1.46%</td><td style="padding:8px">連三漲</td><td style="padding:8px">壓 7,324–7,440／撐 7,000</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">週線</td><td style="padding:8px">7,301.33</td><td style="padding:8px;color:#4ade80">+3.33%</td><td style="padding:8px">V 型反彈</td><td style="padding:8px">撐 6,893（12/15 低收）</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">月線</td><td style="padding:8px">7,301.33</td><td style="padding:8px;color:#f87171">約 −0.6%（vs 11/30 7,344.73）</td><td style="padding:8px">修正中</td><td style="padding:8px">10/6 高 7,819（約 −6.6%）</td></tr>
+  </table>
+  <p style="margin:10px 0 6px">週二收 6,893.46 後連續三天上攻，累計 <strong style="color:#fbbf24;font-weight:700">+5.92%</strong>，週五收在 <strong style="color:#fbbf24;font-weight:700">7,301.33</strong>，剛好頂到 11 月底以來的 200 日均線帶（7,324–7,440，長期多空分水嶺）下緣。三巫日（季度選擇權與期貨同日到期）收盤前的波動常被放大，所以週五收盤位置的「訊號價值」要打折。</p>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">Nasdaq（QQQ 收盤價資料不足，以指數代替）</h3>
+  <table style="width:100%;border-collapse:collapse;font-size:13px;background:#252525;border-radius:8px">
+    <tr style="color:#a3a3a3;text-align:left"><th style="padding:8px">區間</th><th style="padding:8px">當前價</th><th style="padding:8px">變動%</th><th style="padding:8px">趨勢</th><th style="padding:8px">關鍵點位</th></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">日線</td><td style="padding:8px">24,888.18</td><td style="padding:8px;color:#4ade80">+1.92%</td><td style="padding:8px">連三漲</td><td style="padding:8px">壓 25,000／撐 24,000</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">週線</td><td style="padding:8px">24,888.18</td><td style="padding:8px;color:#4ade80">+5.51%</td><td style="padding:8px">強勢反彈</td><td style="padding:8px">撐 23,106（12/15 收）</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">月線</td><td style="padding:8px">24,888.18</td><td style="padding:8px;color:#4ade80">約 +1.7%（vs 11/30 24,479）</td><td style="padding:8px">翻正</td><td style="padding:8px">—</td></tr>
+  </table>
+  <p style="margin:10px 0 6px">Nasdaq 單週 <strong style="color:#fbbf24;font-weight:700">+5.51%</strong>，月線已<strong style="color:#fbbf24;font-weight:700">翻正</strong>。不過內部不齊：Micron 雖繳出單季 $636.1 億的紀錄營收，週五仍 <strong style="color:#fbbf24;font-weight:700">−6.2%</strong>，Nvidia +2.5% 收 $141.22，費半只 +0.14%；當天領漲的是資安股（CrowdStrike、Fortinet +5.8%）。</p>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">VIX 恐慌指數</h3>
+  <table style="width:100%;border-collapse:collapse;font-size:13px;background:#252525;border-radius:8px">
+    <tr style="color:#a3a3a3;text-align:left"><th style="padding:8px">區間</th><th style="padding:8px">當前值</th><th style="padding:8px">變動%</th><th style="padding:8px">狀態</th><th style="padding:8px">參考點</th></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">日線</td><td style="padding:8px">17.39</td><td style="padding:8px;color:#4ade80">約 −14.8%（vs 12/17 20.4）</td><td style="padding:8px">快速降溫</td><td style="padding:8px">20 為警戒線</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">週線</td><td style="padding:8px">17.39</td><td style="padding:8px;color:#4ade80">約 −25%（vs 12/11 23.25）</td><td style="padding:8px">脫離緊張區</td><td style="padding:8px">週二 25.40</td></tr>
+    <tr style="border-top:1px solid #333"><td style="padding:8px">月線</td><td style="padding:8px">17.39</td><td style="padding:8px;color:#4ade80">約 −21%（vs 11/30 約 22.04）</td><td style="padding:8px">回到 11 月下旬以來低檔</td><td style="padding:8px">11/21 高 35.89</td></tr>
+  </table>
+  <p style="margin:10px 0 6px">VIX 可以想成「市場願意花多少錢買保險」。保費從 25 降到 <strong style="color:#fbbf24;font-weight:700">17.39</strong>，代表恐慌明顯退潮；但 10 年期殖利率 <strong style="color:#fbbf24;font-weight:700">4.98%</strong>、2 年期 4.81%、Fed 12/9 剛升息且預告再升，<strong style="color:#fbbf24;font-weight:700">利率壓力沒有跟著降溫</strong>。密大消費者信心終值上修至 56.4（預期 55.8）。</p>
+  <div style="font-size:12px;color:#737373;margin-top:4px">資料：The Company Chronicle（引 Yahoo Finance／美國財政部）12/18 收盤；VIX 12/17 收盤 20.4 與密大信心 56.4 為 12/18 盤中報導；Tradeweb 15:00 ET 10 年期 4.978%。SPY／QQQ 12/18 收盤價今日未取得，略過。</div>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">四策略視角</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">順勢：</strong>仍在 200 日線帶下方，長線趨勢<strong style="color:#fbbf24;font-weight:700">尚未翻多</strong>；站上 7,440 前，順勢派會把這段當反彈。</li>
+    <li><strong style="color:#e2e8f0">均值回歸：</strong>從 6,893 的超賣區三天回到均線帶，<strong style="color:#fbbf24;font-weight:700">回歸幅度大致走完</strong>，這類交易的出場區就在這裡。</li>
+    <li><strong style="color:#e2e8f0">突破：</strong>若連續收在 7,440 之上，技術面打開向 7,600 區間的空間；被壓回則 7,000 是第一道防線。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>VIX 降溫利多、殖利率近 5% 利空，兩股力量拉扯，下週 12/23 GDP 終值是下個變數。</li>
+  </ul>
+
+  <h3 style="margin:14px 0 6px;font-size:16px;color:#ffffff">美股新聞</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li>三巫日 S&amp;P 500 連三漲、三天累計 +5.92%，Micron 財報後 −6.2% 拖累晶片股，資安類股 CIBR +4.3%。🔗 <a href="https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026" style="color:#60a5fa">The Company Chronicle</a></li>
+    <li>密大 12 月消費者信心終值上修至 56.4，為 2 月以來最高，高於預期 55.8。🔗 <a href="https://finimize.com/content/stocks-rose-as-consumer-sentiment-turned-less-gloomy" style="color:#60a5fa">Finimize</a></li>
+  </ul>
+
+  <div style="margin-top:14px;background:#252525;border-left:3px solid #6366f1;border-radius:6px;padding:12px 16px">
+    <div style="font-weight:700;color:#ffffff;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li>超賣反彈回到<strong style="color:#e2e8f0">長期均線</strong>時，是回歸單的出場區，不是追價區。</li>
+      <li><strong style="color:#e2e8f0">三巫日</strong>收盤易被放大，週五的位置要等下週確認。</li>
+      <li>VIX 降不代表利率風險降，<strong style="color:#e2e8f0">兩個溫度計</strong>要分開看。</li>
+      <li>指數齊漲時看<strong style="color:#e2e8f0">內部領漲股</strong>，輪動比點位更透露體質。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== Strategy Learning ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:16px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;font-weight:700;padding:4px 14px;border-radius:20px;font-size:14px">📖 今日策略學習</span>
+  <h2 style="margin:12px 0 6px;font-size:19px;color:#ffffff">順勢 vs 均值回歸：怎麼判斷現在是哪種市場</h2>
+  <p style="margin:0 0 10px"><strong style="color:#e2e8f0">為什麼今天學這個：</strong>這一週給了完美對照組——S&amp;P 500 從超賣區三天<strong style="color:#fbbf24;font-weight:700">彈回 200 日線帶</strong>，像教科書的均值回歸；BTC 同期在 20 日線下 16% 原地打轉，三框架同向朝下，是<strong style="color:#fbbf24;font-weight:700">趨勢市</strong>。同一套進場規則放在兩個市場，結果會完全相反。</p>
+
+  <h3 style="margin:10px 0 6px;font-size:16px;color:#ffffff">核心概念</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">趨勢市</strong>：漲完傾向再漲；<strong style="color:#e2e8f0">回歸市</strong>：漲多傾向拉回。</li>
+    <li><strong style="color:#e2e8f0">ADX</strong> 量趨勢強度，&gt;25 偏趨勢、&lt;20 偏盤整，但不分多空。</li>
+    <li><strong style="color:#e2e8f0">Hurst 指數</strong> &gt;0.5 偏趨勢、&lt;0.5 偏回歸；回看長度一變就跳動。</li>
+    <li>研究顯示多數市場大部分時間接近<strong style="color:#e2e8f0">隨機漫步</strong>，標籤只是機率傾向。</li>
+  </ul>
+  <p style="margin:8px 0 0;font-size:13px;color:#a3a3a3">白話比喻：趨勢市像順流划船，順著水流省力；回歸市像拉橡皮筋，拉越遠彈回力越大。判斷錯水流，就會在橡皮筋上追價、在激流裡逆划。另一個常用工具是<strong style="color:#e2e8f0">變異數比</strong>（長週期波動 ÷ 短週期波動放大值）：&gt;1 偏趨勢、&lt;1 偏回歸。一篇 arXiv 研究檢驗 240 條序列，約 <strong style="color:#fbbf24;font-weight:700">79.6%</strong> 被判為隨機漫步、僅 1.7% 顯著趨勢——提醒我們別把指標讀數當真理。</p>
+
+  <div style="margin-top:14px;background:#252525;border-left:3px solid #8b5cf6;border-radius:6px;padding:12px 16px">
+    <div style="font-weight:700;color:#ffffff;margin-bottom:6px">🎯 情境演練：同一週、兩種市場</div>
+    <p style="margin:0 0 6px"><strong style="color:#e2e8f0">BTC（趨勢市劇本）</strong>：現價約 <strong style="color:#fbbf24;font-weight:700">$45,611</strong>，低於 20 日線 $54,332 約 16%，週 ADX 約 30。用「回歸」思維會想「跌這麼深該彈了」；但趨勢市裡偏離可以持續擴大。演練規則：若 BTC 反彈至 $48K 壓力帶但日 ADX 仍 &gt;25、價格仍在 20 日線下，屬於<strong style="color:#fbbf24;font-weight:700">順勢派觀察反彈失敗</strong>的情境；均值回歸派若要參與，部位要比平常小一半，停損放在 $43.6K 下方。</p>
+    <p style="margin:0 0 6px"><strong style="color:#e2e8f0">S&amp;P 500（回歸市劇本）</strong>：週二 6,893 離 200 日線帶約 6%、VIX 25.4，三天後回到 <strong style="color:#fbbf24;font-weight:700">7,301</strong>、VIX 17.39。若當初是均值回歸進場，「回到均線」就是預設出場區；若要轉成順勢單，條件應改為「連續收在 7,440 之上且 VIX 維持 20 以下」——<strong style="color:#fbbf24;font-weight:700">換劇本要換規則</strong>，不能讓回歸單默默變成趨勢單。</p>
+    <p style="margin:0;font-size:13px;color:#a3a3a3">關鍵：先判斷市場狀態，再選工具；狀態判斷錯了，再好的進場點也只是運氣。</p>
+  </div>
+
+  <h3 style="margin:16px 0 6px;font-size:16px;color:#ffffff">💡 今日研究速讀</h3>
+  <p style="margin:0 0 6px"><strong style="color:#e2e8f0">XLP mean reversion: where to put your straddle strike</strong>（Nikolai Alexander，12/17）：作者用必需消費 ETF XLP 與 100 日 EMA 的距離做 266 次週度測試。2021/11 以來，XLP 在均線下方時，四週後平均上漲 <strong style="color:#fbbf24;font-weight:700">1.5%</strong>、70% 機率收高；每偏離 1%，四週約回補 0.38%。但同樣規則在 2000–2021 年強度只有約三分之一。白話結論：<strong style="color:#fbbf24;font-weight:700">均值回歸是「某段時期」的市場性格，不是永久定律</strong>——判斷市場狀態必須持續更新。</p>
+  <div>🔗 <a href="https://nikolai-alexander.com/research/xlp-mean-reversion-straddle-strike.html" style="color:#60a5fa">閱讀原文</a>　｜　🔗 <a href="https://arxiv.org/pdf/2610.11028" style="color:#60a5fa">延伸：隨機性檢定研究（arXiv 2610.11028）</a></div>
+</div>
+
+<!-- ===== Discipline ===== -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px;margin-bottom:16px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#10b981,#06b6d4);color:#fff;font-weight:700;padding:4px 14px;border-radius:20px;font-size:14px">🧭 今日交易紀律提醒｜週六・復盤方法</span>
+  <blockquote style="margin:14px 0 10px;padding:12px 16px;background:#252525;border-radius:8px;color:#ffffff;font-size:16px;font-weight:600">「復盤先替這一週貼上市場狀態標籤，再替每筆單打分數；拿趨勢的尺去量震盪的一週，每筆單都會看起來像錯。」</blockquote>
+  <p style="margin:0"><strong style="color:#e2e8f0">應用情境：</strong>這週如果你在 BTC 做了兩次「跌深搶反彈」都停損，而在美股做的同一種單賺錢，別急著下結論說「搶反彈不行」或「我 BTC 手感差」。先在日誌上寫：本週 BTC＝<strong style="color:#fbbf24;font-weight:700">趨勢市</strong>（三框架朝下、ADX 約 30）、美股＝<strong style="color:#fbbf24;font-weight:700">回歸市</strong>（超賣後彈回均線）。再問：我進場前有沒有做這個判斷？如果沒有，該改的是「進場前多一格狀態檢查」，而不是整套策略。</p>
+</div>
+
+<!-- ===== Reflection ===== -->
+<div style="background:linear-gradient(135deg,#10b981,#06b6d4);padding:1px;border-radius:12px;margin-bottom:16px">
+  <div style="background:#1a1a1a;border-radius:11px;padding:18px">
+    <h2 style="margin:0 0 8px;font-size:19px;color:#ffffff">💭 今日反思</h2>
+    <ul style="margin:0;padding-left:20px">
+      <li>本週我每一筆單進場前，有沒有寫下「我認為現在是趨勢市還是回歸市」？判斷依據是什麼？</li>
+      <li>S&amp;P 三天 +5.9% 時，我是把它當回歸單的出場點，還是開始想追？我的規則怎麼寫？</li>
+      <li>BTC 在 20 日線下 16%，我想抄底的衝動來自數據，還是來自「跌夠多了」的感覺？</li>
+    </ul>
+    <div style="margin-top:10px;font-size:12px;color:#a3a3a3">挑一題寫進交易日誌，這就是今天的功課。</div>
+  </div>
+</div>
+
+<!-- Footer -->
+<div style="text-align:center;font-size:12px;color:#737373;padding:16px 8px;border-top:1px solid #262626">
+  <p style="margin:0 0 6px">免責聲明：本電子報內容僅供個人交易學習與研究紀錄之用，所有價格、點位與策略情境皆為教學演練，不構成任何投資建議、買賣邀約或獲利保證。加密貨幣與股票投資具高度風險，可能損失全部本金，請自行判斷並承擔風險。</p>
+  <p style="margin:0 0 6px">資料來源：CoinGecko、Fortune、The Block、Crypto Briefing、The Company Chronicle、Finimize、Tradeweb、Nikolai Alexander Research、arXiv。資料截止：2026-12-18 美東收盤（台北 12/19 上午）。</p>
+  <p style="margin:0 0 6px">本報為 Darren 的個人學習報｜本信件由 AI 自動生成</p>
+  <p style="margin:0">🐧 企鵝的AI交易策略學習報</p>
+</div>
+
+</div>
+</body>
+</html>
