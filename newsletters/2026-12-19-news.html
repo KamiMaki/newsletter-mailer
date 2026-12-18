@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企鵝的 AI 每日電子報🐧 2026-12-19</title>
+</head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#0f0f0f;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:650px;width:100%;">
+
+<!-- Header -->
+<tr><td style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;padding:28px 24px;text-align:center;">
+<div style="font-size:24px;font-weight:800;color:#ffffff;">企鵝的 AI 每日電子報🐧</div>
+<div style="font-size:14px;color:#e0e7ff;margin-top:6px;">每日精選 AI 動態 · 讓你掌握未來</div>
+<div style="font-size:13px;color:#ffffff;margin-top:10px;opacity:0.9;">2026-12-19（六）</div>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 30 秒重點 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">⚡ 30 秒重點</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;"><strong style="color:#a5b4fc;">今日主軸：AI 的成績單多了一欄「每解出一題要燒多少 token」。</strong>Google、Hugging Face 和 RTL 生成研究同一週都在比「同樣答對，誰寫得少」。</li>
+<li style="margin-bottom:8px;">Google 推出 <strong style="color:#e2e8f0;">Gemini Helium</strong>，官方稱預設思考檔位就能追平前代最高分，輸出 token 少四成以上；GitHub Copilot 與 Vercel 當天就上架。</li>
+<li style="margin-bottom:8px;">壓縮不是越多越好：HF 的 Qwen4 外殼適配器刻意放棄「省 28% 但掉 12.8 分」的版本，改選「省 19%、只掉 0.4 分」的那個。</li>
+<li style="margin-bottom:8px;">其他訊號：GitHub App 改用 OIDC 免存私鑰、AI Scan 開始標出要汰換的加密演算法、Claude API 能接收 MCP 工具回傳的圖片、Codex CLI 收緊沙盒重試的核准規則。</li>
+<li style="margin-bottom:8px;">對半導體工作者最相關的：新的 Triptych 基準把 RTL 除錯拆成「定位、寫斷言、產生激勵」三科分開打分，agent 跨越超過 16 個模組追訊號時表現明顯變差。</li>
+</ul>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 今天的主軸 -->
+<tr><td style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#1a1a1a;border-radius:13px;padding:24px;">
+<div style="display:inline-block;background:#252525;color:#a5b4fc;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🎯 今天的主軸</div>
+<div style="font-size:19px;font-weight:700;color:#ffffff;margin:12px 0 6px;line-height:1.5;">同樣答對、少寫一半：AI 開始比「每解出一題燒多少 token」</div>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:16px;">▍共同變化</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">晶圓廠的人都知道，只報良率的廠長不算完整交差，還要報 <strong style="color:#a5b4fc">cycle time</strong> 和每片晶圓的耗材。AI 圈這週也開始這樣算：大家不只問模型答對了沒，還問<strong style="color:#a5b4fc">為了答對，它寫了多少字</strong>。這裡的「字」就是輸出 token（模型生成的文字單位），也包含它在背後「想」的思考 token。這些 token 按輸出計費，也會拉長等待時間。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:16px;">▍為什麼放在一起看</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">48 小時內有四則消息，來自不同組織、各在不同層次，報的卻是同一個指標：</p>
+<ul style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;padding-left:20px;">
+<li style="margin-bottom:6px;"><strong style="color:#a5b4fc">模型層：</strong>Google 12/18 發布 Gemini Helium（GA）。官方文件寫，它在預設思考檔位（HIGH）就追平前代 Hydrogen 的最高智慧分數，<strong style="color:#a5b4fc">輸出 token 少 40% 以上</strong>，主打大量 coding 與平行子 agent 工作。🔗 <a href="https://docs.cloud.google.com/gemini/platform/models/gemini/helium" style="color:#06b6d4;">Google Cloud 文件</a></li>
+<li style="margin-bottom:6px;"><strong style="color:#a5b4fc">微調層：</strong>Hugging Face 12/18 釋出 Qwen4 外殼適配器（harness adapter）：一個 LoRA 同時練 low/high/xhigh 三種思考檔位。最終版本比基礎模型平均只掉 0.4 分，<strong style="color:#a5b4fc">每次成功解題少用 19% 輸出 token</strong>。🔗 <a href="https://huggingface.co/blog/qwen4-harness-adapters" style="color:#06b6d4;">Hugging Face Blog</a></li>
+<li style="margin-bottom:6px;"><strong style="color:#a5b4fc">多 agent 層：</strong>HF 的 SmolSwarm 讓 Qwen3.5-9B 從自己成功的團隊協作紀錄學習。4 個 agent 用約 7.6 萬 token 答對 76.0%，16 個未訓練 agent 要約 36 萬 token 才達 74.6%，<strong style="color:#a5b4fc">相差約 4.8 倍</strong>。🔗 <a href="https://huggingface.co/blog/smolswarm" style="color:#06b6d4;">Hugging Face Blog</a></li>
+<li style="margin-bottom:6px;"><strong style="color:#a5b4fc">晶片設計層：</strong>12/17 的 RTLStrategist 論文讓小模型先規劃 RTL 生成流程，再交給大模型執行。三個 RTL 基準平均 Pass@1 84.11%，在 VerilogEval-v2-ext 上比最強多 agent 基線<strong style="color:#a5b4fc">少用 60.4% token</strong>。🔗 <a href="https://arxiv.org/abs/2612.28436" style="color:#06b6d4;">arXiv 2612.28436</a></li>
+</ul>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:16px;">▍過去 vs. 現在</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;"><strong style="color:#a5b4fc">過去</strong>的發表會只秀準確率，想更準就「讓它多想一點」，token 越燒越多。<strong style="color:#a5b4fc">現在</strong>的發表要同時交兩個數字：分數，以及拿到這個分數的成本。Helium 的寫法是「同分、少四成」，RTLStrategist 是「更高分、少六成」，HF 則直接把指標定義成「每次成功解題的輸出 token」。三種寫法都把成本放在分數旁邊，不再藏在附錄。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:16px;">▍背後邏輯</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">原因很實際：agent 一次任務動輒幾十輪工具呼叫，再加上平行子 agent，<strong style="color:#a5b4fc">token 用量是乘出來的</strong>。單輪多寫 40%，整個流程可能貴好幾倍、慢好幾倍。省 token 的路有三條，今天剛好各有代表：<strong style="color:#a5b4fc">模型本身更精簡</strong>（Helium）、<strong style="color:#a5b4fc">針對外殼與檔位微調</strong>（Qwen4 適配器加長度懲罰），以及<strong style="color:#a5b4fc">讓流程少走冤枉路</strong>（RTLStrategist 先規劃再執行，SmolSwarm 讓 agent 學會分工、不重複算）。</p>
+<div style="background:#252525;border-radius:8px;padding:12px;margin:10px 0;">
+<div style="color:#a5b4fc;font-size:13px;font-weight:700;">👤 延伸解讀（研究團隊觀點）</div>
+<p style="color:#cbd5e1;font-size:14px;line-height:1.7;margin:6px 0 0;">SmolSwarm 作者群認為，「訓練 agent 協作可以提高推論時擴展的報酬」。他們也做了反例：只拿單人解題紀錄微調，單人準確率從 50.5% 升到 54.2%，四人團隊卻從 69.8% 掉到 60.6%。<strong style="color:#a5b4fc">練個人和練團隊是兩回事</strong>，省 token 要練對地方。🔗 <a href="https://huggingface.co/blog/smolswarm" style="color:#06b6d4;">原文</a></p>
+</div>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:16px;">▍對你的工作</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">如果你的團隊在用 AI 寫腳本、整理 log、生 testbench，評估模型時請多記一欄<strong style="color:#a5b4fc">「每完成一件任務的 token 與時間」</strong>，不要只看成功率。Helium 這類模型提供 MINIMAL 到 XHIGH 五個思考檔位，等於多了一顆「省電模式」旋鈕。例行的格式轉換可以開低檔，跨模組除錯再開高檔。<strong style="color:#a5b4fc">編輯分析：</strong>對要跑大量平行任務的 EDA 自動化流程來說，省下的 token 往往比換更強的模型更有感。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:16px;">▍限制與待驗證</div>
+<ul style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;padding-left:20px;">
+<li style="margin-bottom:6px;"><strong style="color:#a5b4fc">都是自報數字：</strong>Helium 的「少四成」沒有寫明是哪個評測，HF 的 SWE-bench Pro Hard 只有 51 題。</li>
+<li style="margin-bottom:6px;"><strong style="color:#a5b4fc">壓過頭會掉分：</strong>HF 的第 120 步版本省了 28% token，但掉了 12.8 分，最後被捨棄。而且在某個檔位練出的進步，不一定能帶到其他檔位。</li>
+<li style="margin-bottom:6px;"><strong style="color:#a5b4fc">「每次成功」會藏住失敗的成本：</strong>失敗的嘗試也要花錢。token 少也不等於延遲低、帳單小，還要看單價與快取。</li>
+<li style="margin-bottom:6px;"><strong style="color:#a5b4fc">換模型要重新校準：</strong>Helium 的遷移指南提醒，它的 MEDIUM 檔「校準得稍高」，要重新跑基準。舊的 thinking_budget 參數也會直接回傳 HTTP 400。🔗 <a href="https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium" style="color:#06b6d4;">遷移指南</a></li>
+</ul>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:16px;">▍重點一句話</div>
+<p style="color:#ffffff;font-size:15px;line-height:1.7;margin:6px 0;font-weight:700;">好的 AI 和好的製程一樣，不只看良率，也看每一片花了多少。下次評估模型，請把「每完成一件任務的 token」和成功率放在同一張表上。</p>
+</td></tr></table>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 衍生新聞 1 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</div>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 6px;">IBM Granite Switch 4.1.2：大模型把雜事外包給小外掛</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">IBM 12/17 把查詢澄清、可答性檢查、幻覺偵測、引用生成等小技能做成 <strong style="color:#a5b4fc">LoRA 外掛</strong>，再包成 MCP 伺服器，任何會呼叫工具的前沿模型都能「打電話問朋友」。在 AskIBM 案例中，組合三個外掛的一整輪中位數只要 3.65 秒，光是 Claude 的路由呼叫就要 8.5 秒。這和主軸同一個方向：<strong style="color:#a5b4fc">不是每一步都需要最貴的大腦</strong>。</p>
+<p style="color:#94a3b8;font-style:italic;font-size:14px;margin:8px 0;">💡 重點一句話：省 token 的另一招是分工，讓小模型接手固定、窄範圍的判斷。</p>
+<a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2" style="color:#06b6d4;font-size:14px;">🔗 閱讀原文｜Hugging Face × IBM</a>
+</td></tr>
+<tr><td style="height:14px;"></td></tr>
+
+<!-- 衍生新聞 2 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</div>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 6px;">Copilot 同日一上兩下：Helium 進場，Kimi K3、MAI-Code-1.1-Flash 退場</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">GitHub 12/18 讓 Gemini Helium 在 Copilot 正式可用（限用量計費方案），同一天下架 Kimi K3（改用 K3.1 Pro）與 MAI-Code-1.1-Flash（改用 MAI Code 2 Flash）。在預設設定下，新模型會自動啟用。和主軸的關係是：<strong style="color:#a5b4fc">模型換得越快，「每任務成本」越需要自己量</strong>，因為上一版測出的數字很快就過期。</p>
+<p style="color:#94a3b8;font-style:italic;font-size:14px;margin:8px 0;">💡 重點一句話：把效率評測做成能一鍵重跑的腳本，模型換代時才跟得上。</p>
+<a href="https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/" style="color:#06b6d4;font-size:14px;">🔗 Helium 上架｜GitHub</a>　<a href="https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/" style="color:#06b6d4;font-size:14px;">🔗 下架公告｜GitHub</a>
+</td></tr>
+<tr><td style="height:14px;"></td></tr>
+
+<!-- 衍生新聞 3 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">🔗 衍生新聞</div>
+<div style="font-size:17px;font-weight:700;color:#ffffff;margin:10px 0 6px;">阿里雲 AgentCore 自我演化：總分變高，也可能不能上線</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">AgentCore 12/18 介紹自動調校 Skill（agent 的指令與規則）的流程：用執行紀錄產生候選版本、重跑同批任務比分。他們舉了一個售後客服案例：候選 1 驗證通過率 96%，但安全類客訴只對 80%，沒達到 100% 的門檻，<strong style="color:#a5b4fc">直接不准上線</strong>。通過率較低（92%）、但關鍵題全對的候選 2，才進入發布審查。</p>
+<p style="color:#94a3b8;font-style:italic;font-size:14px;margin:8px 0;">💡 重點一句話：追求效率之前，先劃出關鍵任務的紅線，總分再高也不能補紅線。</p>
+<a href="https://www.alibabacloud.com/blog/agentcore-self-evolution-automated-skill-tuning-and-version-selection_603915" style="color:#06b6d4;font-size:14px;">🔗 閱讀原文｜Alibaba Cloud Blog</a>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 其他快訊 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">📎 其他快訊</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">GitHub App 信任 Actions 工作流程當憑證：</strong>工作流程可以用 OIDC token 換取短效的安裝權杖，不必再把 App 私鑰存成 secret（公開預覽，每個 App 最多 10 條政策）。CI 裡少一把需要輪替的長效金鑰，外洩風險跟著下降。🔗 <a href="https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/" style="color:#06b6d4;">GitHub</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">GitHub AI Scan 標出弱加密與傳統加密：</strong>程式碼掃描會指出需要替換的弱演算法，以及後量子遷移時要檢視的傳統演算法（公開預覽）。官方也提醒這不是完整的加密盤點或合規評估，用來列遷移清單的初稿比較合適。🔗 <a href="https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/" style="color:#06b6d4;">GitHub</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">Claude API 收得到 MCP 工具回傳的圖片（beta）：</strong>同日也宣布 TLS 憑證改用 P-384 金鑰，未來將要求 TLS 1.3。自管 proxy 或有做憑證釘選（pinning）的企業網路，要提早檢查設定。🔗 <a href="https://platform.claude.com/docs/en/release-notes/overview" style="color:#06b6d4;">Claude 文件</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">Codex CLI 0.179.0：</strong>被沙盒擋下的指令，若要改用無限制模式重試，必須另外取得核准；透過符號連結存取目錄時，也會保留唯讀限制。agent 「繞路」執行的縫隙又少了一個。🔗 <a href="https://learn.chatgpt.com/docs/changelog" style="color:#06b6d4;">OpenAI Codex Changelog</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">QoderWake Groups：</strong>阿里雲讓多個「數位員工」在同一個群組協作，由 Leader agent 拆工作，並在每輪結束後對照目標檢查進度，卡住就暫停。人保留需求取捨、權限與合併程式碼的決定權，回歸測試與跨系統除錯是主要案例。🔗 <a href="https://www.alibabacloud.com/blog/stop-being-the-go-between-for-ai-human-agent-teamwork-with-qoderwake-groups_603914" style="color:#06b6d4;">Alibaba Cloud Blog</a></li>
+<li style="margin-bottom:10px;"><strong style="color:#e2e8f0;">Vercel Token Pass 降到每月 5 美元：</strong>新增 5 美元與 20 美元兩級方案，透過 AI Gateway 使用精選模型。token 開始像手機流量一樣按月打包販售，個人開發者的試用門檻再降一階。🔗 <a href="https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens" style="color:#06b6d4;">Vercel</a></li>
+</ul>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 今日概念 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">📖 今日概念｜帕雷托前沿（Pareto Frontier）</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;"><strong style="color:#a5b4fc">定義：</strong>在多個目標互相牽制時，所有「不可能在某一項變好、又不讓另一項變差」的方案連成的那條邊界。</p>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;"><strong style="color:#a5b4fc">生活化比喻：</strong>買車時馬力和油耗很難兼得。如果 A 車比 B 車馬力大、又更省油，B 就被淘汰了。剩下那些「各有所長、沒有誰全面輾壓誰」的車，就排成一條前沿。換回 AI 的語言：橫軸是每任務 token，縱軸是成功率，前沿上的模型和設定才值得考慮。</p>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;"><strong style="color:#a5b4fc">工作中的例子：</strong>做 PPA 最佳化時，工程師挑的就是效能、功耗、面積的前沿點。評估 AI 時也一樣，把「Helium 開 LOW / HIGH」「舊模型開 XHIGH」都畫在同一張圖上，被別人全面勝過的設定可以直接刪掉。</p>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;"><strong style="color:#a5b4fc">常見誤解：</strong>「前沿上一定有一個最好的點。」其實沒有，前沿只告訴你哪些選項值得考慮，選哪個要看你的預算與容錯。另外，前沿是在某個評測集上量出來的，換了題目就可能整條移動。</p>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;"><strong style="color:#a5b4fc">與今天主軸的關係：</strong>Helium 的「同分、少四成」和 RTLStrategist 的「更高分、少六成」，都是在宣稱自己把前沿往左上推了一步。HF 捨棄第 120 步版本，則是在前沿上挑點：省很多 token 但掉太多分的點，不符合他們的取捨。</p>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 半導體 AI 專區 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:8px;">🏭 半導體 AI 專區｜RTL 除錯 agent 的分科成績單：定位、斷言、激勵三科分開考</div>
+<div style="margin-bottom:10px;"><span style="display:inline-block;background:#252525;color:#67e8f9;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">EDA 工具（驗證／除錯）</span> <span style="display:inline-block;background:#252525;color:#fbbf24;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;">近期研究（arXiv 12/16 投稿）＋背景知識</span></div>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:12px;">▍問題與流程位置</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;"><strong style="color:#a5b4fc">背景知識：</strong>RTL 驗證抓到錯之後，工程師要做三件事：找出錯在哪一行（定位根因）、寫一條 SystemVerilog 斷言（assertion）讓這類錯誤以後自動被抓、再寫一組激勵（stimulus）確實觸發它。過去評估 AI 除錯時，多半只看「修補後測試有沒有過」這一個分數，看不出它到底卡在哪一步。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:12px;">▍AI 如何介入</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;"><strong style="color:#a5b4fc">研究事實：</strong>Triptych 基準收錄 6 個開源處理器與 SoC 設計（OpenRISC 三核、CVA6、PULPissimo、OpenPiton），共 130 個錯誤，其中 35 個是真實錯誤、95 個為 Hack@DAC 植入的漏洞。7 個 LLM agent 帶著 repo 瀏覽工具作答：模組級定位平均 F1 83.0%，降到語句級只剩 54.0%；斷言 61.4%，激勵 46.5%。三科在同一個 bug 上的相關性很弱（Spearman 0.11–0.21），所以<strong style="color:#a5b4fc">不能用一個總分代表「會不會除錯」</strong>。和過去「人工一路追波形」相比，AI 在局部理解已經很強（FSM 擷取 F1 95.1%），可以先幫工程師縮小範圍；但跨越超過 16 個模組追訊號時，召回率只剩 5–34%。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:12px;">▍資料與產出</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">輸入是 RTL 程式庫與錯誤描述，產出是三樣東西：根因位置、可嵌入的斷言、可執行的測試激勵。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:12px;">▍如何驗證</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">每個錯誤都附有專家寫的正、負激勵，並和指令集模擬器做協同模擬。斷言必須在正激勵觸發、在負激勵保持安靜，才算數。這組標準答案又用來給 agent 的產出打分：無法編譯或格式錯誤一律算零分。</p>
+
+<div style="color:#a5b4fc;font-weight:700;font-size:13px;margin-top:12px;">▍限制與風險</div>
+<p style="color:#cbd5e1;font-size:15px;line-height:1.7;margin:6px 0;">設計與錯誤報告都是公開的，可能出現在模型的訓練資料裡。測試設定也沒有讓 agent 使用編譯器和模擬器的回饋，而且每題只跑一次。<strong style="color:#a5b4fc">編輯分析：</strong>斷言最常見的失敗是「該響不響」（漏報 16.9–36.2%），激勵有 35.5% 根本跑不起來。這兩點正是導入時最需要人工把關的地方。</p>
+<p style="color:#cbd5e1;font-size:14px;line-height:1.7;margin:6px 0;">🔗 <a href="https://arxiv.org/abs/2612.26821" style="color:#06b6d4;">Triptych｜arXiv 2612.26821</a></p>
+<p style="color:#67e8f9;font-weight:700;font-size:15px;line-height:1.7;margin:10px 0 0;">👷 對半導體工作者的意義：驗證主管評估 AI 除錯工具時，請要求廠商把定位、斷言、激勵三科分開報分，並特別測跨模組的案例。讓 AI 先做局部定位、由人負責跨模組追蹤，是目前最務實的分工。</p>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 反思時間 -->
+<tr><td style="background:linear-gradient(135deg,#6366f1,#06b6d4);border-radius:14px;padding:1px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#1a1a1a;border-radius:13px;padding:22px 24px;">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:10px;">🪞 反思時間</div>
+<ul style="margin:0;padding-left:20px;color:#cbd5e1;font-size:15px;line-height:1.7;">
+<li style="margin-bottom:8px;">如果模型廠商都開始報「每任務 token」，你會怎麼設計自己的評測，確保失敗的嘗試和重試成本也被算進去？</li>
+<li style="margin-bottom:8px;">在你的工作流程裡，哪些步驟可以放心交給低思考檔位或小模型？哪些步驟（例如簽核前的檢查）無論多貴都該用最強的設定？</li>
+<li style="margin-bottom:8px;">當 AI 在局部任務已經接近人類、跨模組推理卻仍然很弱時，你的團隊該如何重新分配驗證工程師的時間？</li>
+</ul>
+<p style="color:#a5b4fc;font-weight:700;font-size:15px;line-height:1.7;margin:14px 0 0;">🎒 今日帶走：分數只是一半的答案，另一半是「為了這個分數花了多少」。先劃好關鍵任務的紅線，再追求省。</p>
+</td></tr></table>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- 歷史電子報入口 -->
+<tr><td style="background:#1a1a1a;border-radius:12px;padding:20px 24px;">
+<div style="font-size:16px;font-weight:700;color:#ffffff;margin-bottom:6px;">📚 想回顧之前的內容？</div>
+<p style="color:#cbd5e1;font-size:14px;line-height:1.7;margin:4px 0 8px;">所有歷史電子報都整理在 Notion，你可以回頭複習主題、概念與反思題。</p>
+<a href="https://app.notion.com/p/penguin-ai-newsletter/23f4347deda7421789bbc1a268641b6a?v=bf5682be5903477c8af499c20f1e7312&source=copy_link" style="color:#06b6d4;text-decoration:underline;font-size:14px;font-weight:700;">查看歷史電子報</a>
+</td></tr>
+<tr><td style="height:18px;"></td></tr>
+
+<!-- Footer -->
+<tr><td style="padding:12px 24px 24px;text-align:center;">
+<p style="color:#94a3b8;font-size:13px;line-height:1.7;margin:4px 0;">📬 分享給朋友：<a href="https://docs.google.com/forms/d/e/1FAIpQLSdlEPKY-WVX04AwPuY-HLF3JCW3Nu3x_dbDnivVlvtxrBNKCw/viewform" style="color:#06b6d4;text-decoration:underline">訂閱這份電子報</a></p>
+<p style="color:#64748b;font-size:13px;line-height:1.7;margin:4px 0;">不想再收到？<a href="https://docs.google.com/forms/d/e/1FAIpQLSfpyCEqZ0ls8fPpJBMI96RuDxkrPI6hO-1ryiOYXN9hfRXuUQ/viewform" style="color:#64748b;text-decoration:underline">點此退訂（10 秒，下期生效）</a></p>
+<p style="color:#475569;font-size:12px;line-height:1.7;margin:8px 0 0;">© 2026 企鵝的 AI 每日電子報🐧｜本信件由 AI 自動生成，所有正式資訊均來自第一手官方來源</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>
