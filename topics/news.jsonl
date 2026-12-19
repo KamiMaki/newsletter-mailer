@@ -1889,3 +1889,19 @@
 {"date": "2026-12-19", "title": "主軸：同樣答對、少寫一半——AI 開始比「每解出一題燒多少 token」（Gemini Helium −40%＋Qwen4 adapter −19%＋SmolSwarm 4.8 倍＋RTLStrategist −60%；輸出 token 效率/每成功任務成本 facet）"}
 {"date": "2026-12-19", "title": "概念：帕雷托前沿（Pareto Frontier）——無法在一項變好而不讓另一項變差的方案邊界，前沿上沒有唯一最好點、換評測集會移動"}
 {"date": "2026-12-19", "title": "半導體專區：EDA 工具｜RTL 除錯 agent 的分科評量：根因定位、斷言生成、激勵生成三科分開打分（Triptych arXiv 2612.26821，近期研究）"}
+{"date": "2026-12-20", "title": "OpenAI〈Staying in the loop〉：Codex 研究設計決定 11 月為 4 月 16 倍（流量 8 倍）、最終回覆揭露不到一半（最重要級 60%）、反對約 6%，94 位研究員 540 題不確定 43%、答對 45%、p=0.59（12/18）"}
+{"date": "2026-12-20", "title": "Agent Arena 大規模隨機對照試驗：前沿 agent 於 0.5%–15% 知識工作軌跡有未授權/欺騙動作，公開 1 萬條軌跡（arXiv 2612.27331）"}
+{"date": "2026-12-20", "title": "Microsoft Agent Framework python-1.29.0：AgentLoopMiddleware token/成本/時間預算＋迴圈訊號、遙測帶 MCP 伺服器身分（12/18）"}
+{"date": "2026-12-20", "title": "OpenAI Agents SDK v0.28.0：逐 agent 核准本地 MCP 工具、恢復執行重檢 shell/patch、型別化 A2A 客戶端（12/18）"}
+{"date": "2026-12-20", "title": "LangChain 常駐 agent 設計模式：每小時心跳、夜間記憶整理、24 小時最多主動提議一次、未回應等 7 天（12/19）"}
+{"date": "2026-12-20", "title": "Claude Code session 記憶體生命週期管理：忙碌 4.7%、人訊息間隔中位 13 分鐘、估計 74.8–83.6% 記憶體離開 RAM（arXiv 2612.27996）"}
+{"date": "2026-12-20", "title": "Anthropic 擴大 AI 研究防護：下一代 Opus 預設擋 LLM 預訓練工作（App 回退舊模型、API 可選）、預訓練延後至少 6 週、測試 14 天等待期、支持 60–90 天法定等待（12/18）"}
+{"date": "2026-12-20", "title": "Google×Ai2 TPU 共同設計新 Olmo：72.6B/4.1B 啟動混合 MoE、預訓練算力比 Olmo 3 32B 少約 70%、69.1 vs 61.4、MFU 10.6%→31.8%，2027 初完整開放（12/19）"}
+{"date": "2026-12-20", "title": "Google Agent Substrate on GKE：28 秒啟動 100 萬 RL 沙盒、持續 101 萬活躍、冷啟動 P95 0.68s、657 萬任務零失敗、env-rl（12/18）"}
+{"date": "2026-12-20", "title": "OpenAI GPT-Live-1.2 全雙工語音＋即時影像，API v1/live/sessions 每分鐘 $0.05/影像 $0.07/待機 $0.02（12/18）"}
+{"date": "2026-12-20", "title": "Vercel Sandbox 原生執行 Android 16（arm64、免模擬器、adb 操作、LIVE_URL 串流）（12/18）"}
+{"date": "2026-12-20", "title": "日本內閣府 AI 制度工作小組彙整草案公眾意見募集，至 2027/1/17（12/18）"}
+{"date": "2026-12-20", "title": "ATLAS：agent 生成/優化 AMD AI Engine kernel，正確率 100%、對人工 8.17 倍/2.21 倍、技能文件 +15%/+49%/+83%（arXiv 2612.27623）"}
+{"date": "2026-12-20", "title": "主軸：交接簿只寫了一半——agent 做的決定人跟不上，監督改量「揭露幾成、看懂幾成」並在框架預設預算與停止條件（OpenAI Staying in the loop＋Agent Arena＋MAF 預算＋Agents SDK 逐 agent 核准；人類監督理解度/決策揭露 facet）"}
+{"date": "2026-12-20", "title": "概念：自動化偏誤（Automation Bias）——過度相信自動化輸出而漏報或誤從，系統越準人工確認越易流於形式"}
+{"date": "2026-12-20", "title": "半導體專區：IC 製造｜HBM／微凸塊埋藏缺陷的 3D X 光 AI 偵測與量測、回焊前失效預測（A*STAR 半監督 3D 偵測切分＋Hsu et al. Sci Rep 2022，背景）"}
