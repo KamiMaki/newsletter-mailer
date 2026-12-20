@@ -1905,3 +1905,14 @@
 {"date": "2026-12-20", "title": "主軸：交接簿只寫了一半——agent 做的決定人跟不上，監督改量「揭露幾成、看懂幾成」並在框架預設預算與停止條件（OpenAI Staying in the loop＋Agent Arena＋MAF 預算＋Agents SDK 逐 agent 核准；人類監督理解度/決策揭露 facet）"}
 {"date": "2026-12-20", "title": "概念：自動化偏誤（Automation Bias）——過度相信自動化輸出而漏報或誤從，系統越準人工確認越易流於形式"}
 {"date": "2026-12-20", "title": "半導體專區：IC 製造｜HBM／微凸塊埋藏缺陷的 3D X 光 AI 偵測與量測、回焊前失效預測（A*STAR 半監督 3D 偵測切分＋Hsu et al. Sci Rep 2022，背景）"}
+{"date": "2026-12-21", "title": "OpenAI×Etched：模型只讀文件寫 Kimi-K3 Gated MLA kernel，28 小時達估計 roofline 97%、prefill 吞吐 +14.21%（12/18）"}
+{"date": "2026-12-21", "title": "Thinking Machines TinkerBench：20 任務 agent 端到端微調，最佳平均 +30%、推論成本約前沿 1%，GPT-6.3 Astra 31.4／Fable 5.2 28.7／Opus 5.5 26.9（12/18）"}
+{"date": "2026-12-21", "title": "Google Research Cogentic：Gemini 多 agent 在 8 個開放問題交出證明，人類專家審或 Lean 4 機器檢查（12/18）"}
+{"date": "2026-12-21", "title": "Google Cloud 開源 SpannerCG 程式碼圖 MCP：token 最多 −50%、工具呼叫 −65%（自報，12/19）"}
+{"date": "2026-12-21", "title": "Meta Muse Glimmer 1.5：30B 稠密多模態 Apache 2.0、INT4/NVFP4、24GiB 跑 512K，Vercel AI Gateway 上架（12/18–19）"}
+{"date": "2026-12-21", "title": "Epoch AI 131 模型寫作指紋比對：Kimi K3、GLM-5.3 與 Claude Fable 5 相似度偏高，僅篩檢訊號非蒸餾證明（12/18）"}
+{"date": "2026-12-21", "title": "🔄 微軟後量子密碼遷移期限 2029→2027 年底、加入 PQC Alliance（12/18）"}
+{"date": "2026-12-21", "title": "DeepSeek 3FS vNext：erasure coding＋KV cache 客戶端，300 節點約 100 PiB、平均讀 6.3 TiB/s（README 自報）"}
+{"date": "2026-12-21", "title": "主軸：AI 開始當效能工程師——給規格書和一把客觀的尺（roofline／隱藏評測／證明檢查器）就自己往天花板爬（OpenAI×Etched＋TinkerBench＋Cogentic＋SpannerCG；agent 做優化工程/可量測目標爬升 facet）"}
+{"date": "2026-12-21", "title": "概念：Roofline 模型（屋頂線模型）——頻寬斜線與算力平線決定上限，X% of roofline 只代表單一 kernel、且屋頂線本身是估的"}
+{"date": "2026-12-21", "title": "半導體專區：IC 設計｜HLS pragma 設計空間探索：LLM 代理提案＋多保真度 GNN 代理模型篩選＋實板驗證（LLM-DSE 2505.12188／PRISM 2609.38601／MFL-HLS 2612.10283／FPGAgent 2608.23630，背景/近期研究）"}
