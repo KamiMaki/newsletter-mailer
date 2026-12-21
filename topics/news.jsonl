@@ -1916,3 +1916,19 @@
 {"date": "2026-12-21", "title": "主軸：AI 開始當效能工程師——給規格書和一把客觀的尺（roofline／隱藏評測／證明檢查器）就自己往天花板爬（OpenAI×Etched＋TinkerBench＋Cogentic＋SpannerCG；agent 做優化工程/可量測目標爬升 facet）"}
 {"date": "2026-12-21", "title": "概念：Roofline 模型（屋頂線模型）——頻寬斜線與算力平線決定上限，X% of roofline 只代表單一 kernel、且屋頂線本身是估的"}
 {"date": "2026-12-21", "title": "半導體專區：IC 設計｜HLS pragma 設計空間探索：LLM 代理提案＋多保真度 GNN 代理模型篩選＋實板驗證（LLM-DSE 2505.12188／PRISM 2609.38601／MFL-HLS 2612.10283／FPGAgent 2608.23630，背景/近期研究）"}
+{"date": "2026-12-22", "title": "Anthropic Claude Opus 5.6／Sonnet 5.6：價格不變（$4/$20、$2/$10），FrontierCode 2.0 57.6% vs 47.3%，8 項破壞性變更（30 天保留、改先前回合報錯、schema_enforcement_failed、nullable 等非標準關鍵字報錯、MCP 名稱）（12/21）"}
+{"date": "2026-12-22", "title": "Sonnet 5.6 思考永遠開啟、預設 effort high→medium；同 effort 等級新舊模型思考量不同；thinking titles beta（12/21）"}
+{"date": "2026-12-22", "title": "Vercel AI Gateway 上架 Opus/Sonnet 5.6＋fallback；阿里雲 Qoder 經 AI Gateway 接自訂模型、改 Model ID 即切換（12/21）"}
+{"date": "2026-12-22", "title": "據 Fortune：OpenAI 2026 年發布 51 個模型；GPT-6.2 Cyber 申請制（12/21）"}
+{"date": "2026-12-22", "title": "OpenAI Voyager＋GPT-Ada：受邀夥伴（AMD/Shopify/Epic/Diode），RISC-V 64 位元核心最高檔 90% 通過、吞吐 5.0 倍（Astra 2.1 倍），GDPx 37.1；GitHub Copilot／Microsoft Foundry 申請制私人預覽（12/21）"}
+{"date": "2026-12-22", "title": "Anthropic Claude 憲章 v2（多 agent 協作章節、模範專業人士測試、CC0）＋兩份對齊訓練/評測技術報告（12/21）"}
+{"date": "2026-12-22", "title": "Opus 5.6 CB-2 生物門檻加強分類器、拒答類別＋伺服器端 fallback 到 Opus 5.5；外洩答案偷用率 3.3% vs 17.3%（12/21）"}
+{"date": "2026-12-22", "title": "Liquid AI LFM3 DFlash2 樹狀推測解碼：S26 Ultra 40→178 tok/s（4.5 倍）、M5 Max 3.4 倍（HF 12/21）"}
+{"date": "2026-12-22", "title": "NVIDIA×Pollen Microduck：Jetson Orin Nano 本地 Nemotron 3.5 Bolt＋Cosmos 3 Edge agent 控制，Isaac Sim 6.2 僅模擬（HF 12/21）"}
+{"date": "2026-12-22", "title": "阿里雲 AgentTeams v1.3.0 開源：單一 agent 追加指令/停止、工具呼叫與 context 可視、局部重跑、三原生 App（12/21）"}
+{"date": "2026-12-22", "title": "GitHub 程式碼掃描 SARIF 處理完成 webhook＋issue 草稿狀態（12/21）"}
+{"date": "2026-12-22", "title": "Vercel CI 任務以 OIDC 存取 AWS/GCP/Azure（12/21）"}
+{"date": "2026-12-22", "title": "PFV 加法器 Lean 4 機器檢查證明：LLM agent 撰寫，Kogge-Stone/Ladner-Fischer O(n⁴)→O(n³)、CSA 常數小 8.5 倍，CUDD 1024 位元一致（arXiv 2612.30879）"}
+{"date": "2026-12-22", "title": "主軸：換模型就是一次製程變更——模型發布等於 PCN，破壞性變更、預設值/effort 刻度、拒答分流都要用自己的黃金測試集重驗，閘道讓換變便宜但驗收仍在使用端（Claude Opus/Sonnet 5.6 遷移指南＋Vercel/Qoder 閘道 fallback＋OpenAI 51 模型/年；模型升級遷移/版本相容性/行為漂移 facet）"}
+{"date": "2026-12-22", "title": "概念：破壞性變更與語意化版本（Breaking Change / SemVer）——只有主版號允許破壞相容，AI 模型版本號不遵循 SemVer，最危險的是不報錯的行為變更"}
+{"date": "2026-12-22", "title": "半導體專區：EDA 工具｜算術電路形式驗證的可預測時間：多項式形式驗證（PFV）＋LLM agent 寫 Lean 4 證明收緊加法器 BDD 上界（Müller/Drechsler arXiv 2612.30879，近期研究）"}
