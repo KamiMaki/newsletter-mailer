@@ -1932,3 +1932,20 @@
 {"date": "2026-12-22", "title": "主軸：換模型就是一次製程變更——模型發布等於 PCN，破壞性變更、預設值/effort 刻度、拒答分流都要用自己的黃金測試集重驗，閘道讓換變便宜但驗收仍在使用端（Claude Opus/Sonnet 5.6 遷移指南＋Vercel/Qoder 閘道 fallback＋OpenAI 51 模型/年；模型升級遷移/版本相容性/行為漂移 facet）"}
 {"date": "2026-12-22", "title": "概念：破壞性變更與語意化版本（Breaking Change / SemVer）——只有主版號允許破壞相容，AI 模型版本號不遵循 SemVer，最危險的是不報錯的行為變更"}
 {"date": "2026-12-22", "title": "半導體專區：EDA 工具｜算術電路形式驗證的可預測時間：多項式形式驗證（PFV）＋LLM agent 寫 Lean 4 證明收緊加法器 BDD 上界（Müller/Drechsler arXiv 2612.30879，近期研究）"}
+{"date": "2026-12-23", "title": "阿里雲〈Should This Workflow Be an Agent?〉Fork/Read/Undo 三題測試＋四階架構，退款爭議全旗艦 agent 每件 252 倍成本但轉人工 30%→12%、月成本 $24,014→$13,056、路由 $10,394（12/22）"}
+{"date": "2026-12-23", "title": "阿里雲〈AI Gross Margin〉$20 座位輕/中/重毛利 88.6%/56.7%/−160.5%、損益兩平 1,487 次/月、前 5% 座位占 40.9% 成本、80/20 路由（12/22）"}
+{"date": "2026-12-23", "title": "阿里雲〈Long Context vs. Retrieval〉讀取比與重讀稅，90 萬 token 整份塞入比檢索貴約 133 倍、級距懸崖 24 萬→27 萬 token 月費 3.4 倍（12/22）"}
+{"date": "2026-12-23", "title": "Vercel AI Gateway 批次處理 beta：AI SDK/Anthropic Message Batches/OpenAI Batch、24 小時內完成、不適用 ZDR（12/22）"}
+{"date": "2026-12-23", "title": "Vercel Observability Plus 新團隊取消每期 10 次免費 Agent Investigations，High 以上告警預設自動調查（12/22）"}
+{"date": "2026-12-23", "title": "LangChain 公司共用 coding agent 指南：中介層每次執行 50 次模型呼叫/5 次推送上限、PR 前人工核准、一半執行由排程觸發（12/22）"}
+{"date": "2026-12-23", "title": "Google×RadixArk GLM-5.3-Flash Ironwood TPU 預填/解碼分離服務：1P2D 每晶片 45,481 tok/s、比合併跑 +15%–62%（12/22）"}
+{"date": "2026-12-23", "title": "🔄 Anthropic 新模型 14 天限速試行成果：Model 8 能力研究算力占比約 0.3% vs 前代 12%（12/21）"}
+{"date": "2026-12-23", "title": "Mistral Discovery 科學發現團隊：約十多位科學家，夥伴 CNRS/INRIA/CERN/ASML/Samsung，ASML 流場預測 transformer（12/22）"}
+{"date": "2026-12-23", "title": "Google A2UI 決策模型負責排版：a2ui-agent-experimental，16 畫面通過率 93.8%、輸入 token 少 12 倍（12/21）"}
+{"date": "2026-12-23", "title": "MetaEDA-Bench：agent 替特定電路寫 EDA 工具，15 電路/90 單項/15 端到端，GPT-6.3 Astra 15 個、DeepSeek-V4.1-Flash-1214 7 個可接受佈局（arXiv 2612.35130）"}
+{"date": "2026-12-23", "title": "GitHub 公開監控新增通用型秘密告警（私鑰、DB 連線字串）＋Confluent 憑證偵測（12/22）"}
+{"date": "2026-12-23", "title": "OpenAI Agents SDK v0.29.0：可選 A2A 執行器、非串流任務協作式取消（12/21）"}
+{"date": "2026-12-23", "title": "AgenticDTCO：LLM 控制 DTCO 探索，部分特性化功耗誤差 1.60%→<0.2%、30 次評估≈預設規則 90 次、時間 −71.4%、超體積 +28.2%（arXiv 2612.34201）"}
+{"date": "2026-12-23", "title": "主軸：AI 功能的帳要在上線前算——吃到飽方案被重度使用者吃垮，架構依「讀幾次、急不急、錯了能不能復原」選最低一階（阿里雲 agent 三題測試＋座位毛利＋長 context vs 檢索＋Vercel 批次；AI 功能損益/單位經濟/架構選型與定價 facet）"}
+{"date": "2026-12-23", "title": "概念：單位經濟學與損益兩平點（Unit Economics / Break-even）——每單位收入減變動成本，平均毛利會蓋掉重度用戶，成本不只 token"}
+{"date": "2026-12-23", "title": "半導體專區：IC 製造｜DTCO 設計—製程協同最佳化：LLM 控制器分配評估預算＋部分元件庫特性化＋迴圈內 Vt 指派（AgenticDTCO arXiv 2612.34201，近期研究）"}
