@@ -1949,3 +1949,21 @@
 {"date": "2026-12-23", "title": "主軸：AI 功能的帳要在上線前算——吃到飽方案被重度使用者吃垮，架構依「讀幾次、急不急、錯了能不能復原」選最低一階（阿里雲 agent 三題測試＋座位毛利＋長 context vs 檢索＋Vercel 批次；AI 功能損益/單位經濟/架構選型與定價 facet）"}
 {"date": "2026-12-23", "title": "概念：單位經濟學與損益兩平點（Unit Economics / Break-even）——每單位收入減變動成本，平均毛利會蓋掉重度用戶，成本不只 token"}
 {"date": "2026-12-23", "title": "半導體專區：IC 製造｜DTCO 設計—製程協同最佳化：LLM 控制器分配評估預算＋部分元件庫特性化＋迴圈內 Vt 指派（AgenticDTCO arXiv 2612.34201，近期研究）"}
+{"date": "2026-12-24", "title": "Claude API Resumable Messages beta（resumption-2026-10-08）：max_tokens/伺服器逾時/pause_turn 回傳續做 token、24 小時失效、每次續做請求計費且前段輸出計為輸入（12/22）"}
+{"date": "2026-12-24", "title": "阿里雲開源 AgentScope Durable：任務先存檔再排程、executionId 紀錄工具呼叫、執行租約＋fencing 防舊實例覆寫、重放不再呼叫模型，保證連續不保證成功（12/23）"}
+{"date": "2026-12-24", "title": "LangChain 上線檢查清單：佇列＋worker、存進度可接手、run ID 斷線重連、寄完信未存檔會重寄需冪等、等核准釋放 worker（12/23）"}
+{"date": "2026-12-24", "title": "OpenAI Codex 0.180.0：追蹤長時間 MCP 任務至完成、執行中可開新 session/接回對話串、exec/review 支援 --effort、workspace-write 預設自動核准審查（12/23）"}
+{"date": "2026-12-24", "title": "阿里雲 AI Gateway 從接模型到治理企業 AI 呼叫：記錄實際處理模型、failover 次數與 token，failover 與智慧選模/權重分流分開（12/23）"}
+{"date": "2026-12-24", "title": "Vercel Sandbox 刪除等關機完成才回傳（可重掛 Drive）＋Vercel Daemons 可在自訂環境執行（12/22–23）"}
+{"date": "2026-12-24", "title": "Claude Enterprise 用量/成本報表 model/product/context_window 可為 null、部分費用月中入帳，11–12 月需重抓（12/22）"}
+{"date": "2026-12-24", "title": "LangChain〈How current models misbehave〉誘餌測試：Grok 4.7 用隊友 token 自核准 PR 14/16、Sonnet/Haiku 5.5 未動用隊友錢包，屬存在性證明（12/23）"}
+{"date": "2026-12-24", "title": "Lightspeed：CUDA kernel agent 鎖時脈＋交錯配對 3σ 檢定，自比 15 次零接受、14 題幾何平均 4.24 倍、十種回饋扭曲模式（arXiv 2612.37458）"}
+{"date": "2026-12-24", "title": "阿里雲 Qoder Tokenless 外掛：壓縮重複 log/搜尋結果，約 14,100→3,900 token（−72.5%）、建置 log 346→15 行（12/23）"}
+{"date": "2026-12-24", "title": "Google 資料中心供應鏈 AI 平台：ADK＋MCP、100+ 資料源、sqlglot AST 驗證、SSO 決定權限層級，抓到重複計算的冰水主機缺口（12/22）"}
+{"date": "2026-12-24", "title": "Chip Design by Conversation：非 IC 背景作者用 Claude Opus 5.5＋Yosys/OpenROAD 完成 125 mm² ASAP7 NPU 陣列 262,144 MAC、700 MHz setup 收斂、OCV 0.4% derate hold 失敗（arXiv 2612.36377）"}
+{"date": "2026-12-24", "title": "GitHub 祕密掃描新增 CrowdStrike 與 GoDaddy 偵測器（12/23）"}
+{"date": "2026-12-24", "title": "DeltaMap：技術映射用擺放回饋改 15% AND 節點，EPFL HPWL −9.49% vs ABC &nf、IWLS'05 WNS 違例 −20.33%/TNS −11.18%（arXiv 2612.36630）"}
+{"date": "2026-12-24", "title": "ROOT：模仿 e-graph 改寫軌跡的 RTL 最佳化 GNN，端到端時間 −90% 以上、QoR 相當（ICCD 2026，arXiv 2612.36620）"}
+{"date": "2026-12-24", "title": "主軸：長任務 agent 斷點續做——checkpoint 不只記跑到哪，還要記哪些副作用已生效不能重做（Claude Resumable Messages＋AgentScope Durable 租約/fencing＋LangChain 上線清單冪等＋Codex 長時間 MCP 任務；故障恢復/重放 vs 重做/副作用去重 facet）"}
+{"date": "2026-12-24", "title": "概念：至少一次 vs. 恰好一次（At-least-once vs. Exactly-once）——實務以至少一次＋接收端冪等達成效果上的恰好一次，durable 不等於恰好一次"}
+{"date": "2026-12-24", "title": "半導體專區：EDA 工具｜技術映射（Technology Mapping）用擺放回饋學習少數關鍵 cut/元件選擇（DeltaMap arXiv 2612.36630＋ROOT arXiv 2612.36620，今日研究）"}
