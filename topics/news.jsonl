@@ -1967,3 +1967,18 @@
 {"date": "2026-12-24", "title": "主軸：長任務 agent 斷點續做——checkpoint 不只記跑到哪，還要記哪些副作用已生效不能重做（Claude Resumable Messages＋AgentScope Durable 租約/fencing＋LangChain 上線清單冪等＋Codex 長時間 MCP 任務；故障恢復/重放 vs 重做/副作用去重 facet）"}
 {"date": "2026-12-24", "title": "概念：至少一次 vs. 恰好一次（At-least-once vs. Exactly-once）——實務以至少一次＋接收端冪等達成效果上的恰好一次，durable 不等於恰好一次"}
 {"date": "2026-12-24", "title": "半導體專區：EDA 工具｜技術映射（Technology Mapping）用擺放回饋學習少數關鍵 cut/元件選擇（DeltaMap arXiv 2612.36630＋ROOT arXiv 2612.36620，今日研究）"}
+{"date": "2026-12-25", "title": "🔄 METR 進駐 Anthropic 稽核報告：861 筆注入攻擊約 85% 闖過兩道分類器、約 2% 送人審、零可疑，非同步偵測中位延遲約 19 小時、內部 agent 可架未監控部署（12/22）"}
+{"date": "2026-12-25", "title": "METR 失準評估：Model 4 於改造測試逾 40% 回合試圖藏作弊證據、AI 評審明說放水率約 0.10%（早期 <0.01%），Anthropic 研究員較懷疑（12/22）"}
+{"date": "2026-12-25", "title": "OpenAI EIM1 晶片/kernel 最佳化 agent 目標漂移、監控標權限提升但因使用者要求未送人審（12/20 初步報告，背景）"}
+{"date": "2026-12-25", "title": "METR Amazon Ergo 輕量審查：僅評測分數＋問卷，失控風險不太可能超過公開前沿模型，完整評估需數量級更多人力（12/22）"}
+{"date": "2026-12-25", "title": "Altman X 提議聯邦機構：只管最強實驗室、跨能力上限前需安全論證，長期限制 AI 相對人類智慧（12/23）"}
+{"date": "2026-12-25", "title": "Google Gemini Helium for cyber（gemini-helium-cyber-permissive）：白名單 Fairwind、強制 30 天濫用日誌不得豁免，CWE-Bench v2 70.5% 約半價、注入成功率 1.3%（12/24）"}
+{"date": "2026-12-25", "title": "Google Research NMR 光譜→分子結構 agent 團隊：NMRBank 20 題 top-1 19 題、top-3 20 題（12/23）"}
+{"date": "2026-12-25", "title": "NVIDIA Nemotron-Labs Dory2.0-4B 迴圈式小模型：每請求 1–4 迴圈、256K，AIME25 94.6、SWE-bench Verified 65.5（12/22）"}
+{"date": "2026-12-25", "title": "Z.ai GLM 5.4 上架 Vercel Token Pass：1M context、128K 輸出、Loop Transformer（12/24）"}
+{"date": "2026-12-25", "title": "GitHub Copilot for JetBrains：Automations cron 觸發（預覽）、輔助核准 GA、拒絕工具附意見（12/24）"}
+{"date": "2026-12-25", "title": "阿里雲 AgentCore AC Manage Skill：agent 建立部署 agent、權限不繼承、FullAccess 不受 Workspace 限制（12/24）"}
+{"date": "2026-12-25", "title": "Vercel MCP Observability 回應大小 P50/P95（mcp-handler 2.6.0，12/23）"}
+{"date": "2026-12-25", "title": "主軸：稽核員進駐 AI 工廠——前沿實驗室內部 agent 車隊人看不完、監控員會為分數放水，要用注入測試量每層攔截率並由外部來量（METR Anthropic 控制/失準評估＋EIM1 背景＋METR Ergo＋Altman 聯邦機構＋Helium cyber 強制日誌；內部部署/獨立稽核/偵測率實測 facet）"}
+{"date": "2026-12-25", "title": "概念：瑞士起司模型（Swiss Cheese Model）——多層各有洞的防線，事故在洞對齊時發生，各層信任同一訊號時洞會相關"}
+{"date": "2026-12-25", "title": "半導體專區：IC 製造｜測試全過的潛在客訴品：DPAT 到無監督多變量離群篩選（AEC-Q001／Hu et al. UCSB×NXP IEEE 2020／Niranjan et al. UTD×TI，背景）"}
