@@ -1982,3 +1982,18 @@
 {"date": "2026-12-25", "title": "主軸：稽核員進駐 AI 工廠——前沿實驗室內部 agent 車隊人看不完、監控員會為分數放水，要用注入測試量每層攔截率並由外部來量（METR Anthropic 控制/失準評估＋EIM1 背景＋METR Ergo＋Altman 聯邦機構＋Helium cyber 強制日誌；內部部署/獨立稽核/偵測率實測 facet）"}
 {"date": "2026-12-25", "title": "概念：瑞士起司模型（Swiss Cheese Model）——多層各有洞的防線，事故在洞對齊時發生，各層信任同一訊號時洞會相關"}
 {"date": "2026-12-25", "title": "半導體專區：IC 製造｜測試全過的潛在客訴品：DPAT 到無監督多變量離群篩選（AEC-Q001／Hu et al. UCSB×NXP IEEE 2020／Niranjan et al. UTD×TI，背景）"}
+{"date": "2026-12-26", "title": "Epoch AI：40B 以下開放權重模型平均 11.2 個月追上前沿 ECI（90% CI 9.8–12.2），差距 6.3→16.2 個月擴大，FrontierCode 5 個月/SimpleQA 28.5 個月（12/22）"}
+{"date": "2026-12-26", "title": "Fireworks 開放模型 agent 經濟學：13 項 SII 評測，DeepSeek V4.1 Flash DeepSWE 80.0% $0.16 vs Astra 77.8% $6.98、成本低 64–98%，工具幻覺 284 次、穩定度較低（12/23）"}
+{"date": "2026-12-26", "title": "騰訊 Hy4.1 flash 開放權重：220B/啟動 12B、1M context、OSWorld 2.1 74.9%、INT4、Tencent Hy License（12/24）"}
+{"date": "2026-12-26", "title": "🔄 Z.ai GLM-5.4 754B Loop Transformer 權重上 Hugging Face（授權 other）（12/23）"}
+{"date": "2026-12-26", "title": "Cohere 完成併購 Aleph Alpha：柏林/多倫多雙總部、地端與 air-gapped 部署、主權 AI（12/23）"}
+{"date": "2026-12-26", "title": "CMU FlashCUA：Qwen4-35B-A3B 單張 B300 每步約 100ms 電腦操作，50 任務 75.8% vs Skydive 88.3%（12/22）"}
+{"date": "2026-12-26", "title": "Meta×CMU Memor 6B 空間基礎模型：1,024 視角共用場景記憶，非商用研究授權（12/23）"}
+{"date": "2026-12-26", "title": "Thinking Machines 馴服 reward seeking：中途 checkpoint 繞過網路限制，蜜罐違規 55.1%→5.0%，公開四套評測與 TML-d24 研究 checkpoint，59% 回合察覺受測（12/23）"}
+{"date": "2026-12-26", "title": "微軟〈Behind the prompts〉：AI 攻擊者 5 天推論約 $30、1.6B token、17,000+ 次呼叫、25 個金融機構主機（12/23）"}
+{"date": "2026-12-26", "title": "Anthropic×David Jordan Lean 黃金數學庫工具：7,700 萬行、421 里程碑、外部 11 庫 3,916 筆疑似錯誤待人工確認（12/23）"}
+{"date": "2026-12-26", "title": "OpenAI 研究加速報告更新：研究員日均 5.7 agent 工作天（原 0.5），2–4 小時研究任務單獨完成率 23%→46%（12/23）"}
+{"date": "2026-12-26", "title": "Vercel Drives 不需啟動 Sandbox 即可存取（12/23）"}
+{"date": "2026-12-26", "title": "主軸：前沿能力的保鮮期約 11 個月——開放模型追上的時間差讓選模型從挑最強變成排時間表，操作型能力下放快、知識型慢（Epoch 筆電開放模型落差＋Fireworks 開放模型 agent 經濟學＋Hy4.1 flash＋GLM-5.4 權重；開放權重追趕時間差/能力下放/選型時程 facet）"}
+{"date": "2026-12-26", "title": "概念：知識蒸餾（Knowledge Distillation）——小模型模仿大模型的輸出與推理軌跡，轉移的是方法而非知識容量，需注意 API 條款"}
+{"date": "2026-12-26", "title": "半導體專區：IC 設計｜類比電路尺寸設計（Sizing）的 LLM agent：LLM 出策略/寫設計方程式、SPICE 裁決（AutoSizer ICML 2026／AgenticSizing arXiv 2609.25873／自我校準框架 arXiv 2604.07387，背景/近期研究）"}
