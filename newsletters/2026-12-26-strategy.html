@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【策略學習報】2026-12-26 — BTC × 美股大盤</title>
+</head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#d4d4d8">
+<div style="max-width:650px;margin:0 auto;padding:20px 12px">
+
+<!-- 1. Header -->
+<div style="background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:14px;padding:28px 24px;text-align:center">
+  <div style="font-size:13px;color:#fff7ed;letter-spacing:2px">PENGUIN'S AI TRADING STRATEGY LAB</div>
+  <h1 style="margin:6px 0 4px;font-size:26px;color:#ffffff">🐧 企鵝的AI交易策略學習報</h1>
+  <div style="font-size:15px;color:#fff7ed">2026-12-26（六）・週末復盤版</div>
+</div>
+
+<!-- 2. Disclaimer banner -->
+<div style="margin:14px 0;padding:12px 16px;background:#1a1a1a;border:1px solid #f59e0b;border-radius:10px;color:#f59e0b;font-size:13px;text-align:center">
+  ⚠️ 本報為純學習用途，所有情境演練皆為教學示範，<strong>非投資建議</strong>，不構成任何買賣邀約。
+</div>
+
+<!-- 3. Overview -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px 22px;margin-bottom:18px">
+  <h2 style="margin:0 0 10px;font-size:19px;color:#ffffff">⚡ 今日總覽</h2>
+  <ul style="margin:0;padding-left:20px">
+    <li style="margin-bottom:8px">聖誕節 Deribit 選擇權到期結算價 <strong style="color:#fbbf24;font-weight:700">$49,697.15</strong>，差一點點碰不到 $50K；BTC 當天在 Coinbase 最高 <strong style="color:#fbbf24;font-weight:700">$50,681</strong>，美東晚間回落到約 <strong style="color:#fbbf24;font-weight:700">$49,365</strong>。</li>
+    <li style="margin-bottom:8px">現貨 BTC ETF 聖誕夜（12/24）淨流入 <strong style="color:#fbbf24;font-weight:700">$2.817 億</strong>，讓整週由負翻正，週淨流入約 <strong style="color:#fbbf24;font-weight:700">$760 萬</strong>（Farside）。</li>
+    <li style="margin-bottom:8px">美股 12/24 收盤：SPY <strong style="color:#fbbf24;font-weight:700">$740.23</strong>、QQQ <strong style="color:#fbbf24;font-weight:700">$680.84</strong>，SPY 週漲 <strong style="color:#fbbf24;font-weight:700">+1.77%</strong>、<strong style="color:#fbbf24;font-weight:700">站上 200 日線</strong>；VIX <strong style="color:#fbbf24;font-weight:700">14.83</strong>。下週只有 4 個交易日，12/30 公布 FOMC 會議紀要。</li>
+    <li>📖 今日學習：<strong style="color:#e2e8f0">投資組合思維 vs 單筆交易思維</strong>——買 $50K 買權的人輸了，可是「輸了一筆」不代表「做錯了」。</li>
+  </ul>
+</div>
+
+<!-- 4. BTC Section -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px 22px;margin-bottom:18px">
+  <div style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px">₿ BTC 比特幣</div>
+
+  <table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px;background:#252525;border-radius:8px;overflow:hidden">
+    <tr style="background:#2f2f2f;color:#f5f5f5">
+      <th style="padding:8px;text-align:left">區間</th><th style="padding:8px;text-align:left">當前價</th><th style="padding:8px;text-align:left">變動%</th><th style="padding:8px;text-align:left">趨勢方向</th><th style="padding:8px;text-align:left">關鍵點位</th>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">日線</td><td style="padding:8px">約 $49,365</td><td style="padding:8px"><strong style="color:#fbbf24;font-weight:700">約 +3%</strong>（24h）</td><td style="padding:8px">衝高後回落</td><td style="padding:8px">壓力 $50K–$50.7K／支撐 $47.8K</td>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">週線</td><td style="padding:8px">12/21 約 $44,947 起</td><td style="padding:8px"><strong style="color:#fbbf24;font-weight:700">約 +9.8%</strong></td><td style="padding:8px">箱內反彈到箱頂</td><td style="padding:8px">$46.5K／$52.75K</td>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">月線</td><td style="padding:8px">月初 $59,552 起</td><td style="padding:8px"><strong style="color:#fbbf24;font-weight:700">約 -17%</strong></td><td style="padding:8px">空頭格局未改</td><td style="padding:8px">200 日線約 $71K（12/2 資料）</td>
+    </tr>
+  </table>
+
+  <p style="margin:0 0 10px">日線看：BTC 聖誕節 07:00–08:00 UTC 間在 Coinbase 突破 $50K，10:00–11:00 UTC 摸到 <strong style="color:#fbbf24;font-weight:700">$50,681</strong>，但 14:00 UTC 前就<strong style="color:#fbbf24;font-weight:700">跌回 $50K 以下</strong>，21:00 UTC 前約 <strong style="color:#fbbf24;font-weight:700">$49,365</strong>（MarketSpeaker）。FXLeaders 的 4 小時圖 <strong style="color:#e2e8f0">RSI</strong> 約 <strong style="color:#fbbf24;font-weight:700">68.9</strong>——RSI 像是「最近漲跌的力道計」，70 以上代表短線漲得很急、接近過熱。</p>
+  <p style="margin:0 0 10px">週線與月線：這週從 12/21 約 $44,947 一路反彈近 <strong style="color:#fbbf24;font-weight:700">10%</strong>，回到 $44K–$51K 大箱子的上緣；12/9 高點約 $51,040 是下一道關。月線仍比月初低約 17%，比 2026 年初 $87,647 低約 <strong style="color:#fbbf24;font-weight:700">42%</strong>，距歷史高點 $126,080 仍有約六成距離——長線格局還是<strong style="color:#fbbf24;font-weight:700">空頭中的反彈</strong>。</p>
+
+  <div style="background:#252525;border-radius:10px;padding:14px 16px;margin:12px 0">
+    <div style="font-weight:700;color:#f5f5f5;margin-bottom:6px">🧭 四策略視角</div>
+    <ul style="margin:0;padding-left:20px">
+      <li style="margin-bottom:6px"><strong style="color:#e2e8f0">順勢</strong>：價格仍遠在 200 日線下，順勢派會等站穩 $51K 箱頂、週線收高後才改口。</li>
+      <li style="margin-bottom:6px"><strong style="color:#e2e8f0">均值回歸</strong>：一週反彈近 10%、4 小時 RSI 近 70，若再度在 $50K–$51K 被拒，回落 $47.8K 是箱內回歸的情境。</li>
+      <li style="margin-bottom:6px"><strong style="color:#e2e8f0">突破</strong>：連兩次（12/9、12/25）碰 $50K–$51K 都沒站穩；若放量收在 $51K 上，技術面打開向 $52.75K 區間的空間。</li>
+      <li><strong style="color:#e2e8f0">宏觀</strong>：美 10 年期殖利率仍在 5% 上方、1 月升息機率約八成，資金成本沒有替風險資產鬆綁。</li>
+    </ul>
+  </div>
+
+  <div style="font-weight:700;color:#f5f5f5;margin:14px 0 6px">📰 加密圈新聞</div>
+  <ul style="margin:0 0 12px;padding-left:20px">
+    <li style="margin-bottom:6px">Deribit 聖誕到期以 30 分鐘時間加權平均結算在 <strong style="color:#fbbf24;font-weight:700">$49,697.15</strong>：$50K 買權<strong style="color:#fbbf24;font-weight:700">歸零</strong>、$50K 賣權每顆約值 $303；若用當天高點結算，買權本可值約 $681。🔗 <a href="https://marketspeaker.com/bitcoin-christmas-rally-50000-deribit-options-expiry/" style="color:#60a5fa">MarketSpeaker</a></li>
+    <li>現貨 BTC ETF 12/24 淨流入 <strong style="color:#fbbf24;font-weight:700">$2.817 億</strong>，FBTC $1.408 億、IBIT $1.357 億合占 98%；週一、二流出 $2.939 億後全週轉為小幅淨流入。🔗 <a href="https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/" style="color:#60a5fa">FXLeaders</a></li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #f59e0b;border-radius:8px;padding:12px 16px">
+    <div style="font-weight:700;color:#fbbf24;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li>同一個價格，<strong style="color:#e2e8f0">結算規則</strong>不同結果就不同；交易前先讀懂遊戲規則。</li>
+      <li>摸到 $50,681 不等於站上 $50K，<strong style="color:#e2e8f0">收盤確認</strong>比盤中高點可靠。</li>
+      <li>假期一天 ETF 流入就翻轉整週，<strong style="color:#e2e8f0">薄量數據</strong>別當趨勢證據。</li>
+      <li>箱頂附近 RSI 偏熱，<strong style="color:#e2e8f0">新部位的停損</strong>要放在箱內結構失效處。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 5. US Equities Section -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px 22px;margin-bottom:18px">
+  <div style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px">🇺🇸 美股大盤</div>
+
+  <table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px;background:#252525;border-radius:8px;overflow:hidden">
+    <tr style="background:#2f2f2f;color:#f5f5f5">
+      <th style="padding:8px;text-align:left">區間</th><th style="padding:8px;text-align:left">當前價</th><th style="padding:8px;text-align:left">變動%</th><th style="padding:8px;text-align:left">趨勢方向</th><th style="padding:8px;text-align:left">關鍵點位</th>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">日線</td><td style="padding:8px">SPY $740.23<br>QQQ $680.84</td><td style="padding:8px"><strong style="color:#fbbf24;font-weight:700">+0.79%</strong><br><strong style="color:#fbbf24;font-weight:700">+0.53%</strong></td><td style="padding:8px">連兩日上漲</td><td style="padding:8px">SPY 200 日線 $736.72</td>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">週線</td><td style="padding:8px">vs 12/18 收盤</td><td style="padding:8px">SPY <strong style="color:#fbbf24;font-weight:700">+1.77%</strong><br>QQQ <strong style="color:#fbbf24;font-weight:700">+0.43%</strong></td><td style="padding:8px">大盤強於科技</td><td style="padding:8px">SPY $728／$750</td>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">月線</td><td style="padding:8px">S&amp;P 500 7,430.92</td><td style="padding:8px">12 月 <strong style="color:#fbbf24;font-weight:700">+1.17%</strong></td><td style="padding:8px">止跌回升</td><td style="padding:8px">10/6 高點 7,819（-5.0%）</td>
+    </tr>
+  </table>
+
+  <p style="margin:0 0 10px"><strong style="color:#e2e8f0">SPY</strong>：12/24 半日盤收 <strong style="color:#fbbf24;font-weight:700">$740.23</strong>，<strong style="color:#fbbf24;font-weight:700">站上 200 日線（約 $736.72）</strong>，是 11 月跌破以來首次收在上面。<strong style="color:#e2e8f0">200 日線</strong>可以想成「過去一年市場的平均成本線」，站回去代表長線買方重新佔上風，但只站了一天，還需要時間確認。</p>
+  <p style="margin:0 0 10px"><strong style="color:#e2e8f0">QQQ</strong>：收 <strong style="color:#fbbf24;font-weight:700">$680.84</strong>，週漲只有 <strong style="color:#fbbf24;font-weight:700">+0.43%</strong>，明顯落後 SPY；費半 12/24 還<strong style="color:#fbbf24;font-weight:700">下跌 0.90%</strong>，晶片出口管制法案與中國可能的稀土反制，讓科技權值股成為大盤的拖油瓶。</p>
+  <p style="margin:0 0 10px"><strong style="color:#e2e8f0">VIX</strong>：12/24 收 <strong style="color:#fbbf24;font-weight:700">14.83</strong>，9 月下旬以來最低。VIX 是市場的「恐慌溫度計」，溫度低代表大家不怕，但也代表避險保費便宜——低 VIX 常是<strong style="color:#fbbf24;font-weight:700">買保險最划算</strong>的時候，而不是最安全的時候。</p>
+
+  <div style="background:#252525;border-radius:10px;padding:14px 16px;margin:12px 0">
+    <div style="font-weight:700;color:#f5f5f5;margin-bottom:6px">🧭 四策略視角</div>
+    <ul style="margin:0;padding-left:20px">
+      <li style="margin-bottom:6px"><strong style="color:#e2e8f0">順勢</strong>：SPY 站回 200 日線是轉多第一步，順勢派會看下週能否連續收在 $736 上方。</li>
+      <li style="margin-bottom:6px"><strong style="color:#e2e8f0">均值回歸</strong>：VIX 跌到 14 字頭、類股全面上漲，短線情緒偏樂觀，若跌回 $728 下代表反彈失速。</li>
+      <li style="margin-bottom:6px"><strong style="color:#e2e8f0">突破</strong>：若 SPY 放量突破 $750，技術面打開向 10 月高點區的空間；假期薄量的突破可信度打折。</li>
+      <li><strong style="color:#e2e8f0">宏觀</strong>：10 年期約 <strong style="color:#fbbf24;font-weight:700">5.03%</strong>、1 月升息機率約 85%，12/30 FOMC 紀要是年底最後一個宏觀變數。</li>
+    </ul>
+  </div>
+
+  <div style="font-weight:700;color:#f5f5f5;margin:14px 0 6px">📰 美股新聞</div>
+  <ul style="margin:0 0 12px;padding-left:20px">
+    <li style="margin-bottom:6px">川普表示將「很快」簽署 AI 晶片出口管制法案，中國揚言反制、可能包括限制稀土出口；盤後 USA Rare Earth +5.66%、MP Materials +3.44%。🔗 <a href="https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026" style="color:#60a5fa">StockTitan</a></li>
+    <li>XPLR Infrastructure 獲 Ares 旗下基金以每單位 $11 現金收購，12/24 大漲 <strong style="color:#fbbf24;font-weight:700">95.64%</strong>；美股 12/28 恢復交易，下週僅 4 個交易日。🔗 <a href="https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026" style="color:#60a5fa">StockTitan</a></li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #6366f1;border-radius:8px;padding:12px 16px">
+    <div style="font-weight:700;color:#a5b4fc;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li>站回 <strong style="color:#e2e8f0">200 日線</strong>只是第一天，確認要靠連續收盤不靠一根 K 線。</li>
+      <li>大盤漲、科技落後，代表<strong style="color:#e2e8f0">指數與持股</strong>的表現可能差很多。</li>
+      <li><strong style="color:#e2e8f0">低 VIX</strong> 是避險便宜的時候，不是可以放大部位的理由。</li>
+      <li>政策消息（晶片、稀土）會跨資產傳導，<strong style="color:#e2e8f0">單一事件</strong>可能同時打到多個部位。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 6. Strategy Learning -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px 22px;margin-bottom:18px">
+  <div style="display:inline-block;background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px">📖 今日策略學習</div>
+  <h2 style="margin:12px 0 6px;font-size:20px;color:#ffffff">投資組合思維 vs 單筆交易思維</h2>
+  <p style="margin:0 0 10px"><strong style="color:#c4b5fd">為什麼今天學這個？</strong>聖誕節 BTC 盤中摸到 <strong style="color:#fbbf24;font-weight:700">$50,681</strong>，但結算價 <strong style="color:#fbbf24;font-weight:700">$49,697.15</strong>，$50K 買權全數歸零。單筆看是「差 300 美元就賺」的扼腕故事；組合看，那只是一百次下注裡的一次。週末正是把眼光從單筆拉回整個帳戶的時候。</p>
+
+  <div style="font-weight:700;color:#f5f5f5;margin:10px 0 6px">核心概念</div>
+  <ul style="margin:0 0 12px;padding-left:20px">
+    <li style="margin-bottom:6px"><strong style="color:#e2e8f0">單筆結果是雜訊</strong>：一筆賺賠受運氣主導，一百筆的分布才看得出優勢。</li>
+    <li style="margin-bottom:6px"><strong style="color:#e2e8f0">風險預算</strong>：先決定整個帳戶最多同時承擔幾 % 風險，再分給每一筆。</li>
+    <li style="margin-bottom:6px"><strong style="color:#e2e8f0">總熱度（Portfolio Heat）</strong>：所有持倉停損被打到時的總虧損，要有上限。</li>
+    <li><strong style="color:#e2e8f0">評估標準換人</strong>：問「這筆讓帳戶風險報酬變好嗎」，而非「這筆會不會賺」。</li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #8b5cf6;border-radius:8px;padding:14px 16px;margin-bottom:12px">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:6px">🎯 情境演練（教學示範，非建議）</div>
+    <p style="margin:0 0 8px">假設帳戶 <strong style="color:#fbbf24;font-weight:700">$100,000</strong>，規則是「單筆風險 1%、帳戶總熱度上限 3%」。</p>
+    <p style="margin:0 0 8px"><strong style="color:#e2e8f0">單筆思維</strong>：若 BTC 在 <strong style="color:#fbbf24;font-weight:700">$49,365</strong> 進場、停損放在支撐 $46,510 下方（距離約 $2,855），1% 風險 = $1,000 → 約 <strong style="color:#fbbf24;font-weight:700">0.35 顆</strong>（約 $17,290）。若 SPY 在 <strong style="color:#fbbf24;font-weight:700">$740.23</strong> 進場、停損放 $728（距離 $12.23）→ 約 <strong style="color:#fbbf24;font-weight:700">81 股</strong>（約 $59,960）。兩筆各自「合格」。</p>
+    <p style="margin:0 0 8px"><strong style="color:#e2e8f0">組合思維</strong>：兩筆都是「假期風險偏好回升」的同一個賭注，若帳戶裡已經有 1% 的科技股風險，總熱度變成 <strong style="color:#fbbf24;font-weight:700">3%</strong>、碰到上限。組合派的做法是把同主題的兩筆各降到 0.75%（BTC 約 0.26 顆、SPY 約 61 股），保留 0.5% 給下週可能出現的不同類型機會。</p>
+    <p style="margin:0">關鍵差別：單筆思維問「進場點好不好」，組合思維問「<strong style="color:#fbbf24;font-weight:700">這筆用掉的風險預算值不值得</strong>」。</p>
+  </div>
+
+  <div style="background:#252525;border-radius:8px;padding:14px 16px">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:6px">💡 今日研究速讀</div>
+    <p style="margin:0 0 6px"><strong style="color:#e2e8f0">Risk-Budgeted Mean-Variance Portfolios</strong>（arXiv 2612.29469，q-fin.PM，12/21 列出）</p>
+    <p style="margin:0 0 6px">傳統「均值－變異數」配置只看報酬預期，結果常把風險集中在少數部位；「風險預算」把風險平均分攤，卻忽略報酬。作者提出 RBMV：在風險預算之上加「最低預期報酬」與「最高波動」兩個限制，並畫出「每多要一點報酬，要犧牲多少風險分散」的成本曲線。樣本外測試中，RBMV 平均報酬高於風險平價，周轉率與集中度又遠低於均值－變異數法。</p>
+    <p style="margin:0 0 6px">對交易者的啟示：<strong style="color:#fbbf24;font-weight:700">先分配風險，再追求報酬</strong>，而且要清楚知道每一次「破例集中」付出了什麼代價。</p>
+    <a href="https://arxiv.org/abs/2612.29469" style="color:#60a5fa">🔗 arXiv 原文</a>
+  </div>
+</div>
+
+<!-- 7. Discipline -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px 22px;margin-bottom:18px">
+  <div style="display:inline-block;background:linear-gradient(135deg,#10b981,#06b6d4);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px">🧘 今日交易紀律提醒｜週六・復盤方法</div>
+  <blockquote style="margin:14px 0;padding:12px 16px;background:#252525;border-left:3px solid #10b981;border-radius:8px;color:#e2e8f0;font-size:16px">
+    「復盤先看整個帳戶這週花了多少風險預算，再看哪一筆花得最不值；單筆賺賠只是帳單上的一行。」
+  </blockquote>
+  <p style="margin:0"><strong style="color:#e2e8f0">應用情境</strong>：這週 BTC 從 $44.9K 反彈到 $49K 上方、SPY 站回 200 日線，帳面可能好看。週末復盤時別先翻賺最多那筆，而是寫三個數字：①本週最高總熱度幾 %、②有沒有超過上限、③資金曲線斜率和上週比。三個都合格，個別單筆賠錢也算是好的一週；若總熱度曾經破表，就算全賺也要記一筆「違規」。</p>
+</div>
+
+<!-- 8. Reflection -->
+<div style="background:linear-gradient(135deg,#10b981,#06b6d4);padding:1px;border-radius:12px;margin-bottom:18px">
+  <div style="background:#1a1a1a;border-radius:11px;padding:18px">
+    <div style="font-weight:700;color:#ffffff;font-size:17px;margin-bottom:8px">💭 今日反思</div>
+    <ul style="margin:0 0 10px;padding-left:20px">
+      <li style="margin-bottom:6px">如果你這週同時有 BTC 和美股部位，把它們的停損虧損加起來，總熱度是多少 %？你事前有設上限嗎？</li>
+      <li style="margin-bottom:6px">你最近最在意的那筆賠錢單，放進過去 30 筆的分布裡，它真的是「錯誤」，還是正常的變異？</li>
+      <li>如果帳戶只能再承擔 0.5% 的風險，下週你會把它留給哪一種機會？為什麼？</li>
+    </ul>
+    <div style="font-size:12.5px;color:#9ca3af">挑一題寫進交易日誌，這就是今天的功課。</div>
+  </div>
+</div>
+
+<!-- Data cutoff -->
+<div style="background:#1a1a1a;border-radius:10px;padding:12px 16px;margin-bottom:18px;font-size:12.5px;color:#9ca3af">
+  📅 資料截止：BTC 價格與結算價取自 MarketSpeaker（2026-12-25 21:43 UTC，Coinbase／Deribit 數據）與 FXLeaders（2026-12-25 12:24 發布，4 小時圖指標）；ETF 資金流引 Farside Investors（經上述媒體轉述，至 12/24）；SPY／QQQ 收盤取自 Stockanalysis／Yahoo Finance（2026-12-24 13:00 ET 收盤）；S&amp;P 500、VIX、10 年期殖利率為 12/24 收盤（前期報導彙整）；美股新聞引 StockTitan（12/24 17:15 ET 更新）。BTC 200 日線為 12/2 資料，僅供參考。美股 12/25 休市，下一個交易日為 12/28。
+</div>
+
+<!-- 9. Footer -->
+<div style="text-align:center;font-size:12px;color:#6b7280;padding:10px 12px 24px">
+  <p style="margin:0 0 6px">免責聲明：本報內容僅供個人學習與研究，所有數據來自公開來源，可能存在延遲或誤差；文中情境演練皆為教學示範，不構成任何投資建議或買賣邀約。交易有風險，盈虧自負。</p>
+  <p style="margin:0 0 6px">本報為 Darren 的個人學習報</p>
+  <p style="margin:0">本信件由 AI 自動生成</p>
+</div>
+
+</div>
+</body>
+</html>
