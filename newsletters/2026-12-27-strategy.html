@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【策略學習報】2026-12-27 — BTC × 美股大盤</title>
+</head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#d4d4d4">
+<div style="max-width:650px;margin:0 auto;padding:20px 12px">
+
+<!-- Header -->
+<div style="background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:14px;padding:28px 24px;text-align:center">
+<div style="font-size:13px;letter-spacing:2px;color:#fff7ed;opacity:0.9">企鵝的 AI 交易策略學習報</div>
+<div style="font-size:26px;font-weight:800;color:#ffffff;margin-top:6px">📈 策略學習報</div>
+<div style="font-size:15px;color:#fff7ed;margin-top:6px">2026-12-27（週日）｜BTC × 美股大盤</div>
+</div>
+
+<!-- Disclaimer banner -->
+<div style="background:#1a1a1a;border:1px solid #f59e0b;border-radius:10px;padding:10px 16px;margin-top:14px;color:#f59e0b;font-size:13px;text-align:center">
+⚠️ 本報為純學習用途，所有點位皆為「情境演練」，非投資建議。
+</div>
+
+<!-- Overview -->
+<div style="background:#1a1a1a;border-radius:12px;padding:20px 22px;margin-top:16px">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:8px">⚡ 今日總覽</div>
+<ul style="margin:0;padding-left:20px">
+<li>BTC 聖誕節衝上 <strong style="color:#fbbf24;font-weight:700">$50,681</strong> 後回落，週六約 <strong style="color:#fbbf24;font-weight:700">$49,267（24h -1.0%）</strong>；週線 <strong style="color:#fbbf24;font-weight:700">+3.9%</strong>，但 12 月仍 <strong style="color:#fbbf24;font-weight:700">約 -17%</strong>，恐懼貪婪指數 15。</li>
+<li>美股 12/25 休市、週六無交易，沿用 12/24 收盤：SPY <strong style="color:#fbbf24;font-weight:700">$740.23</strong> 僅<strong style="color:#fbbf24;font-weight:700">高出 200 日線約 0.5%</strong>，VIX <strong style="color:#fbbf24;font-weight:700">14.83</strong>。</li>
+<li>下週只有 4 個交易日，<strong style="color:#fbbf24;font-weight:700">12/30 公布 FOMC 會議紀要</strong>；ETF 要到 12/28 才恢復交易。</li>
+<li>📖 今日學習：<strong style="color:#fbbf24;font-weight:700">移動平均的本質與常見誤用</strong>，也就是「站上均線」與「站穩均線」的差別。</li>
+</ul>
+</div>
+
+<!-- BTC Section -->
+<div style="background:#1a1a1a;border-radius:12px;padding:22px;margin-top:22px">
+<div style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;font-size:14px">₿ BTC 比特幣</div>
+
+<table style="width:100%;border-collapse:collapse;margin-top:16px;font-size:13px">
+<tr style="background:#252525;color:#a3a3a3">
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">區間</th>
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">當前價</th>
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">變動%</th>
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">趨勢方向</th>
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">關鍵點位</th>
+</tr>
+<tr>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">日線</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">$49,267</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a;color:#f87171">-1.0%</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">衝高回落，略高於 EMA20</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">$48,700／$50,700</td>
+</tr>
+<tr>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">週線</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">vs 上週六 $47,047</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a;color:#4ade80">+3.9%</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">反彈，仍在箱體內</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">$46,100／$51,000</td>
+</tr>
+<tr>
+<td style="padding:8px">月線</td>
+<td style="padding:8px">vs 11 月收 $59,540</td>
+<td style="padding:8px;color:#f87171">約 -17%</td>
+<td style="padding:8px">空頭，遠低於 200 日線</td>
+<td style="padding:8px">$43,018（年內收盤低）</td>
+</tr>
+</table>
+
+<p style="margin:16px 0 0">日線：BTC 聖誕節在 Coinbase 衝到 <strong style="color:#fbbf24;font-weight:700">$50,681</strong>，週五 UTC 收在 <strong style="color:#fbbf24;font-weight:700">$49,873</strong>，週六回到 <strong style="color:#fbbf24;font-weight:700">$48,620–$50,240</strong> 區間內震盪。價格<strong style="color:#fbbf24;font-weight:700">略高於</strong> 12/23 報的日線 EMA20 <strong style="color:#fbbf24;font-weight:700">$48,613</strong>（EMA20 是近 20 天的加權平均價，越近的日子權重越高），可是只高出約 1%，還說不上「站穩」。</p>
+<p style="margin:10px 0 0">週線與月線：拿本報近 7 期引用的價格粗算，7 日平均約 <strong style="color:#fbbf24;font-weight:700">$47.7K</strong>，現價在它之上，短線結構<strong style="color:#fbbf24;font-weight:700">偏強</strong>。拉長來看，12 月仍跌約 <strong style="color:#fbbf24;font-weight:700">17%</strong>、今年以來約 <strong style="color:#fbbf24;font-weight:700">-44%</strong>，比 200 日線（12/2 報約 <strong style="color:#fbbf24;font-weight:700">$71,373</strong>，僅供參考）低三成以上，50 日線自 11 月中起<strong style="color:#fbbf24;font-weight:700">壓在 200 日線之下</strong>（死亡交叉），長線依舊是空頭格局。</p>
+
+<div style="background:#252525;border-radius:10px;padding:14px 16px;margin-top:14px">
+<div style="font-weight:700;color:#ffffff;margin-bottom:6px">🧭 四策略視角</div>
+<ul style="margin:0;padding-left:20px">
+<li><strong style="color:#e2e8f0">順勢</strong>：月線與 200 日線都向下，順勢派把反彈看作空頭裡的修正；要連續站上 <strong style="color:#fbbf24;font-weight:700">$51,000</strong>，結構才算改變。</li>
+<li><strong style="color:#e2e8f0">均值回歸</strong>：現價距 7 日均價約 +3%，若回測 <strong style="color:#fbbf24;font-weight:700">$48,700</strong> 一帶守住，是回歸派觀察的區間下緣。</li>
+<li><strong style="color:#e2e8f0">突破</strong>：若帶量突破 <strong style="color:#fbbf24;font-weight:700">$51,000</strong>（12/9 高點 $51,023），技術面打開向上空間；聖誕節單一交易所的插針不算數。</li>
+<li><strong style="color:#e2e8f0">宏觀</strong>：Fed 升息循環加上 12/30 FOMC 紀要，美元資金成本仍高，風險資產的天花板受壓。</li>
+</ul>
+</div>
+
+<div style="margin-top:16px">
+<div style="font-weight:700;color:#ffffff">📰 加密圈新聞</div>
+<p style="margin:6px 0 0">① <strong style="color:#e2e8f0">Coinbase 聖誕節爆存款處理漏洞</strong>：攻擊者利用存款處理錯誤，拿走一筆數額不大的公司資金。Coinbase 表示客戶帳戶與資金未受影響，但未公布金額；鏈上分析師標記約 $8,000 萬的提領，Coinbase 未證實兩者有關。🔗 <a href="https://thecompanychronicle.com/story/crypto-prices-today-december-26-2026" style="color:#60a5fa">The Company Chronicle</a></p>
+<p style="margin:8px 0 0">② <strong style="color:#e2e8f0">Glassnode 警告近期低點支撐未必守得住</strong>：12/22 的研究指出，要等 BTC 站穩 $51,000 上方才確認轉強；聖誕節高點 $50,681 仍未過關。🔗 <a href="https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/" style="color:#60a5fa">FinanceFeeds</a></p>
+</div>
+
+<div style="background:#252525;border-left:3px solid #f59e0b;border-radius:8px;padding:14px 16px;margin-top:16px">
+<div style="font-weight:700;color:#f59e0b;margin-bottom:6px">📌 學習重點</div>
+<ul style="margin:0;padding-left:20px">
+<li>價格高出 <strong style="color:#e2e8f0">EMA20</strong> 1% 只是「碰到」，不等於「站穩」，要看能否連續收盤在上方。</li>
+<li>短均線轉強、長均線向下時，是<strong style="color:#e2e8f0">時間框架打架</strong>，部位應該縮小。</li>
+<li>週末<strong style="color:#e2e8f0">單一交易所插針</strong>不算突破，判讀時要用多數交易所的收盤價。</li>
+<li>交易所資安事件是<strong style="color:#e2e8f0">對手方風險</strong>，資金不要全放在同一處。</li>
+</ul>
+</div>
+</div>
+
+<!-- US Market Section -->
+<div style="background:#1a1a1a;border-radius:12px;padding:22px;margin-top:22px">
+<div style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;font-size:14px">🇺🇸 美股大盤</div>
+<p style="margin:12px 0 0;font-size:13px;color:#a3a3a3">美股 12/25 聖誕節休市，12/26 為週六，以下沿用 <strong style="color:#e2e8f0">12/24 半日盤收盤</strong>資料；下一個交易日為 12/28（週一）。</p>
+
+<table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:13px">
+<tr style="background:#252525;color:#a3a3a3">
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">區間</th>
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">當前價</th>
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">變動%</th>
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">趨勢方向</th>
+<th style="padding:8px;text-align:left;border-bottom:1px solid #333">關鍵點位</th>
+</tr>
+<tr>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">日線</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">SPY $740.23<br>QQQ $680.84</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a;color:#4ade80">+0.79%<br>+0.53%</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">連兩日上漲</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">SPY 200 日線 $736.72</td>
+</tr>
+<tr>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">週線</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">vs 12/18 收盤</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a;color:#4ade80">SPY +1.77%<br>QQQ +0.43%</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">大盤強於科技</td>
+<td style="padding:8px;border-bottom:1px solid #2a2a2a">SPY $728／$750</td>
+</tr>
+<tr>
+<td style="padding:8px">月線</td>
+<td style="padding:8px">S&amp;P 500 7,430.93</td>
+<td style="padding:8px;color:#4ade80">12 月 +1.17%</td>
+<td style="padding:8px">止跌回升，距高點仍逾 5%</td>
+<td style="padding:8px">50 日線約 7,411／200 日線約 7,390</td>
+</tr>
+</table>
+
+<p style="margin:16px 0 0"><strong style="color:#e2e8f0">SPY</strong>：12/24 收 <strong style="color:#fbbf24;font-weight:700">$740.23</strong>，週漲 <strong style="color:#fbbf24;font-weight:700">+1.77%</strong>，<strong style="color:#fbbf24;font-weight:700">站上</strong> 200 日線 $736.72，但只高出約 <strong style="color:#fbbf24;font-weight:700">0.5%</strong>（200 日線是過去約 10 個月的平均價，常被當作牛熊分界）。S&amp;P 500 收 7,430.93，同樣在 50 日線（12/23 報約 7,411）與 200 日線（約 7,390）之上，可是三者擠在 <strong style="color:#fbbf24;font-weight:700">0.6% 以內</strong>，這是均線最容易反覆假訊號的位置。12 月目前 <strong style="color:#fbbf24;font-weight:700">+1.17%</strong>，今年以來約 <strong style="color:#fbbf24;font-weight:700">+8.6%</strong>，但距 10/6 歷史高點仍有 <strong style="color:#fbbf24;font-weight:700">5% 以上</strong>。</p>
+<p style="margin:10px 0 0"><strong style="color:#e2e8f0">QQQ</strong>：收 <strong style="color:#fbbf24;font-weight:700">$680.84</strong>，週漲只有 <strong style="color:#fbbf24;font-weight:700">+0.43%</strong>，明顯落後 SPY。晶片出口管制的不確定性讓科技股<strong style="color:#fbbf24;font-weight:700">相對轉弱</strong>。QQQ 的均線資料不足，今日略過。</p>
+<p style="margin:10px 0 0"><strong style="color:#e2e8f0">VIX 與利率</strong>：VIX 收 <strong style="color:#fbbf24;font-weight:700">14.83</strong>，創 10 月以來低位（VIX 像市場的「體溫計」，低代表大家不緊張，但低檔也常是自滿的時候）。10 年期殖利率約 <strong style="color:#fbbf24;font-weight:700">5.03%</strong>，仍在 5% 以上的高檔。</p>
+
+<div style="background:#252525;border-radius:10px;padding:14px 16px;margin-top:14px">
+<div style="font-weight:700;color:#ffffff;margin-bottom:6px">🧭 四策略視角</div>
+<ul style="margin:0;padding-left:20px">
+<li><strong style="color:#e2e8f0">順勢</strong>：SPY 剛回到 200 日線上方，順勢派會要求連續 3 天收在 <strong style="color:#fbbf24;font-weight:700">$736</strong> 之上，或拉開 2% 以上，才算確認。</li>
+<li><strong style="color:#e2e8f0">均值回歸</strong>：VIX 跌到 14 字頭、一週快速反彈後，若跌回 <strong style="color:#fbbf24;font-weight:700">$728</strong> 下方，代表反彈失速。</li>
+<li><strong style="color:#e2e8f0">突破</strong>：若 SPY 帶量突破 <strong style="color:#fbbf24;font-weight:700">$750</strong>，技術面打開向 10 月高點區的空間；年底薄量的突破要打折看。</li>
+<li><strong style="color:#e2e8f0">宏觀</strong>：Fed 今年已升息兩次，紀要若強化 2027 再升息的訊號，殖利率可能維持在 5% 以上。</li>
+</ul>
+</div>
+
+<div style="margin-top:16px">
+<div style="font-weight:700;color:#ffffff">📰 美股新聞</div>
+<p style="margin:6px 0 0">① <strong style="color:#e2e8f0">Reuters 下週展望：FOMC 紀要是年底焦點</strong>：12/30（週三）公布 12/8-9 會議紀要。該次會議升息並暗示 2027 年還會再升；下次會議在 1 月底，Q4 財報季 1 月中開跑。🔗 <a href="https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year" style="color:#60a5fa">Devdiscourse（Reuters）</a></p>
+<p style="margin:8px 0 0">② <strong style="color:#e2e8f0">策略師：反彈能否延續是最大問題</strong>：Horizon 的 Chuck Carlson 說市場最關注「這波反彈的持續性」；B. Riley 的 Art Hogan 提醒科技股的回撤「非常陡峭」；Manulife John Hancock 則說「AI 交易是 24 小時不停的」。🔗 <a href="https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year" style="color:#60a5fa">Devdiscourse（Reuters）</a></p>
+</div>
+
+<div style="background:#252525;border-left:3px solid #6366f1;border-radius:8px;padding:14px 16px;margin-top:16px">
+<div style="font-weight:700;color:#818cf8;margin-bottom:6px">📌 學習重點</div>
+<ul style="margin:0;padding-left:20px">
+<li>價格與 <strong style="color:#e2e8f0">50/200 日線</strong>擠在一起時，任何交叉都容易是雜訊。</li>
+<li>大盤漲、科技落後是<strong style="color:#e2e8f0">輪動</strong>訊號，別只看指數就判斷全市場轉強。</li>
+<li><strong style="color:#e2e8f0">VIX 低檔</strong>代表保險便宜，不代表風險消失。</li>
+<li>休市後的第一天常有<strong style="color:#e2e8f0">跳空</strong>，停損要假設成交價可能更差。</li>
+</ul>
+</div>
+</div>
+
+<!-- Strategy Learning -->
+<div style="background:#1a1a1a;border-radius:12px;padding:22px;margin-top:22px">
+<div style="display:inline-block;background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;font-size:14px">📖 今日策略學習</div>
+<div style="font-size:20px;font-weight:800;color:#ffffff;margin-top:14px">移動平均的本質與常見誤用</div>
+<p style="margin:8px 0 0"><strong style="color:#e2e8f0">為什麼今天學這個</strong>：SPY 剛好<strong style="color:#fbbf24;font-weight:700">高出 200 日線 0.5%</strong>，BTC 也只<strong style="color:#fbbf24;font-weight:700">高出 EMA20 約 1%</strong>。兩個市場都卡在均線邊上，「站上均線」的標題滿天飛，正好拆解均線到底告訴我們什麼、又常被怎麼誤用。</p>
+
+<div style="font-weight:700;color:#c4b5fd;margin-top:14px">核心概念</div>
+<ul style="margin:6px 0 0;padding-left:20px">
+<li>均線是<strong style="color:#e2e8f0">過去價格的平均</strong>，天生落後，只描述狀態、不預測未來。</li>
+<li>週期越短越敏感、<strong style="color:#e2e8f0">假訊號（whipsaw，來回被甩）</strong>越多；越長越慢，世上沒有最佳週期。</li>
+<li>常見誤用：把均線當<strong style="color:#e2e8f0">精準支撐價</strong>、在盤整市用交叉、回測挑最好看的週期。</li>
+<li>較穩健的用法：當<strong style="color:#e2e8f0">狀態濾網</strong>決定部位大小，並加上 ±2% 或連續 3 日的緩衝帶。</li>
+</ul>
+
+<div style="background:#252525;border-left:3px solid #8b5cf6;border-radius:8px;padding:14px 16px;margin-top:16px">
+<div style="font-weight:700;color:#c4b5fd;margin-bottom:6px">🎯 情境演練：用緩衝帶重新判讀今天的「站上均線」</div>
+<p style="margin:0"><strong style="color:#e2e8f0">SPY</strong>：200 日線 <strong style="color:#fbbf24;font-weight:700">$736.72</strong>，加 ±2% 緩衝帶後，上緣約 <strong style="color:#fbbf24;font-weight:700">$751.45</strong>、下緣約 <strong style="color:#fbbf24;font-weight:700">$721.99</strong>。現價 $740.23 落在帶內，依這套規則屬於「<strong style="color:#fbbf24;font-weight:700">中性區</strong>」：部位維持半碼，不因單日收在線上就加到滿碼。若 SPY 收盤突破 $751 並守住 3 天，才轉為「多頭狀態」；若跌破 $722，則轉為「防守狀態」。</p>
+<p style="margin:10px 0 0"><strong style="color:#e2e8f0">BTC</strong>：現價 $49,267 比 EMA20 $48,613 高約 1.3%，但比 200 日線（12/2 報約 $71,373）低約 31%。EMA20 的計算期間裡還包含 12 月中 $43K 一帶的低點，所以它本身就被往下拉。「站上 EMA20」只代表最近 20 天的跌勢放緩，不代表空頭結束。若 BTC 回落到 $48,700 下方並收在 EMA20 之下，這次「站上」就是一次 whipsaw，事先寫好的規則會處理它，不需要臨場重新判斷。</p>
+</div>
+
+<div style="background:#252525;border-radius:10px;padding:14px 16px;margin-top:16px">
+<div style="font-weight:700;color:#ffffff;margin-bottom:6px">🔬 今日研究速讀</div>
+<p style="margin:0"><strong style="color:#e2e8f0">Quantpedia：IBS 效應的日曆與趨勢穩健性檢驗（2026-12-22）</strong>。研究用 SPY 的 <strong style="color:#fbbf24;font-weight:700">200 日均線</strong>當開關：在線上才做 IBS（收盤位於當日高低區間的位置）的均值回歸多單。樣本外（2013–2026）的結果是，加了濾網後年化報酬從 <strong style="color:#fbbf24;font-weight:700">5.00% 降到 3.86%</strong>，夏普值卻從 <strong style="color:#fbbf24;font-weight:700">1.09 升到 1.17</strong>。作者的結論是：均線濾網是「<strong style="color:#fbbf24;font-weight:700">部位大小工具，不是起死回生工具</strong>」，能讓績效更平穩，卻救不了一個沒有優勢的策略。</p>
+<p style="margin:8px 0 0">🔗 <a href="https://quantpedia.com/the-internal-bar-strength-effect-revisited-ii-calendar-and-trend-robustness-of-the-ibs-after-2013/" style="color:#60a5fa">閱讀原文（Quantpedia）</a></p>
+</div>
+</div>
+
+<!-- Discipline -->
+<div style="background:#1a1a1a;border-radius:12px;padding:22px;margin-top:22px">
+<div style="display:inline-block;background:linear-gradient(135deg,#10b981,#06b6d4);color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;font-size:14px">🧘 今日交易紀律提醒｜週日・下週展望</div>
+<p style="margin:14px 0 0;font-size:17px;font-weight:700;color:#ffffff;line-height:1.6">「年底最後一週的展望，寫成一張『我錯了』清單：每個部位旁邊只寫一個證明自己錯的價格。假期薄量裡的均線穿越不算證據。」</p>
+<p style="margin:10px 0 0"><strong style="color:#e2e8f0">應用情境</strong>：下週只有 4 個交易日，還有 12/30 FOMC 紀要。今晚替每個持倉寫一行就好，例如「SPY：收盤跌破 $722（200 日線下緣緩衝）＝我錯了」、「BTC：收盤跌破 $46,100＝反彈失敗」。週一開盤後，看到的任何價格只拿來和這張清單比對，不另外想新理由。</p>
+</div>
+
+<!-- Reflection -->
+<div style="margin-top:22px;background:linear-gradient(135deg,#10b981,#06b6d4);padding:1px;border-radius:12px">
+<div style="background:#1a1a1a;border-radius:11px;padding:18px">
+<div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:8px">💭 今日反思</div>
+<ul style="margin:0;padding-left:20px">
+<li>我的交易規則裡，「站上均線」的定義是什麼？是碰到、收盤，還是連續幾天？</li>
+<li>我用的均線週期是怎麼選出來的？是否因為它在某段行情裡「看起來最準」？</li>
+<li>當 BTC 的短均線轉強、長均線向下時，我的部位大小有沒有跟著調整？</li>
+</ul>
+<p style="margin:12px 0 0;font-size:12px;color:#a3a3a3">挑一題寫進交易日誌，這就是今天的功課。</p>
+</div>
+</div>
+
+<!-- Footer -->
+<div style="margin-top:24px;padding:18px;border-top:1px solid #2a2a2a;font-size:12px;color:#8a8a8a;line-height:1.6">
+<p style="margin:0">資料截止：BTC 價格取自 The Company Chronicle（Coinbase，2026-12-26 13:08 GMT）與 FinanceFeeds（Coinbase，2026-12-26 06:55 UTC；含週五收盤、聖誕高點、支撐壓力）；恐懼貪婪指數取自 FinanceFeeds（12/26）；BTC EMA20 為 12/23 前期報導、200 日線為 12/2 資料，僅供參考；7 日均價以本報近 7 期引用價格概算。SPY／QQQ 為 2026-12-24 收盤（Stockanalysis／Yahoo Finance，前期報導）；S&amp;P 500 收盤、10 年期殖利率取自 Kalkine（12/24）；S&amp;P 50 日線取自 12/23 報導；VIX 為 12/24 收盤（前期報導）；下週展望引 Reuters（經 Devdiscourse 轉載，12/24）；研究速讀取自 Quantpedia（12/22）。美股 12/25 休市，下一個交易日為 12/28。</p>
+<p style="margin:10px 0 0">免責聲明：本報內容僅供個人學習與研究，所有數據來自公開來源，可能存在延遲或誤差；文中情境演練皆為教學示範，不構成任何投資建議或買賣邀約。交易有風險，盈虧自負。</p>
+<p style="margin:10px 0 0">本報為 Darren 的個人學習報</p>
+<p style="margin:4px 0 0">本信件由 AI 自動生成</p>
+</div>
+
+</div>
+</body>
+</html>
