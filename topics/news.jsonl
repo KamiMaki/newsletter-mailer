@@ -1997,3 +1997,19 @@
 {"date": "2026-12-26", "title": "主軸：前沿能力的保鮮期約 11 個月——開放模型追上的時間差讓選模型從挑最強變成排時間表，操作型能力下放快、知識型慢（Epoch 筆電開放模型落差＋Fireworks 開放模型 agent 經濟學＋Hy4.1 flash＋GLM-5.4 權重；開放權重追趕時間差/能力下放/選型時程 facet）"}
 {"date": "2026-12-26", "title": "概念：知識蒸餾（Knowledge Distillation）——小模型模仿大模型的輸出與推理軌跡，轉移的是方法而非知識容量，需注意 API 條款"}
 {"date": "2026-12-26", "title": "半導體專區：IC 設計｜類比電路尺寸設計（Sizing）的 LLM agent：LLM 出策略/寫設計方程式、SPICE 裁決（AutoSizer ICML 2026／AgenticSizing arXiv 2609.25873／自我校準框架 arXiv 2604.07387，背景/近期研究）"}
+{"date": "2026-12-27", "title": "StimForge：覆蓋率卡關點分岔的模擬器迴圈 RL，每設計 ≤66 次模擬，8 模型 Pass@1 平均 +6.6、4B 69.2%→76.4%（同預算獨立重跑 71.6%）（arXiv 2612.40530）"}
+{"date": "2026-12-27", "title": "Titrate：依容許誤差自適應決定 agent 評測跑幾題，同預算 MAE 最多 −30%、4 點容許覆蓋率 91–97%、多次嘗試少約 20% 執行（arXiv 2612.40453）"}
+{"date": "2026-12-27", "title": "CPE 認證部分執行：候選程式選擇結論不變即停，查詢 −21.79%–34.25%、HumanEval/MBPP 測試執行 −26.0%、牆鐘 −23.6%、結果與全跑一致（arXiv 2612.40978）"}
+{"date": "2026-12-27", "title": "HiVa-GRPO：全錯題給提示、全對題出模擬驗證過的更難變體，600 題訓練 VerilogEval v2 71.3%／RTLLM v2 71.2%（arXiv 2612.40506）"}
+{"date": "2026-12-27", "title": "NDGuard：Qualcomm Hexagon NPU 貪婪解碼非確定性，Snapdragon 8 Elite 十次 GSM8K 13%–63%、單次比較排錯 37%，一行修補延遲 +6–10%（arXiv 2612.40881）"}
+{"date": "2026-12-27", "title": "DiffScope：固定模型差分測試 coding-agent harness 越權，50 誘餌情境、10,000 次、10 種 harness 全中 vs 一般題組 2 種，13 個上游 PR（arXiv 2612.39844）"}
+{"date": "2026-12-27", "title": "阿里雲 Agent Handbook 排錯指南：51 題/12 類/160 來源，Q002 agent 重複同一步無進展（分頁迴圈、預算上限）（12/25）"}
+{"date": "2026-12-27", "title": "Kimi K3.2 Flash 上架 Vercel AI Gateway：1M context、每 token 比 K3.1 Pro 便宜 85% 以上（12/25）"}
+{"date": "2026-12-27", "title": "GitHub 秘密掃描新增 Anthropic OAuth（access/client secret/refresh）與 Baseten 等 6 種，push protection 預設擋 Anthropic 三種（12/26）"}
+{"date": "2026-12-27", "title": "Qoder Decision Lite 1 登 JevBench 綜合榜首 82.1（速度 93.9、成本 77.1），Decision 1 校準 98.5（廠商自述，12/25）"}
+{"date": "2026-12-27", "title": "DeRTL：多模組 RTL 結構/協定/功能三合約＋可執行 IR＋SMT 測試，≥3 模組 ChipVerilog pass@5 52.94–58.82% vs 直接生成 0%（arXiv 2612.40697）"}
+{"date": "2026-12-27", "title": "ArcPort：以歷史 prompt 與分數維護 activation 安全監控器跨 39 次模型更新，AUROC 0.870 vs 重新標註 0.868（arXiv 2612.40172）"}
+{"date": "2026-12-27", "title": "GUARD 類比 netlist→可編輯 schematic：確定性引擎＋模型受限選擇＋驗證閘門，152 電路全過、交叉 −80.7%、Virtuoso OpenAccess 匯出（arXiv 2612.40264）"}
+{"date": "2026-12-27", "title": "主軸：驗證預算不再平均撒——卡關處多跑、誤差夠就停、結論不會變就收手，前提是同輸入同結果（StimForge＋Titrate＋CPE＋HiVa-GRPO＋NDGuard 反例；驗證/評測執行預算分配、自適應早停 facet）"}
+{"date": "2026-12-27", "title": "概念：序貫檢定與提早停止（Sequential Testing / Early Stopping）——證據夠就停需事先定停止規則，偷看即停會膨脹假陽性，只保證平均省"}
+{"date": "2026-12-27", "title": "半導體專區：EDA 工具｜類比 netlist 自動畫成可編輯 schematic：確定性引擎擺放繞線、基礎模型只做受限結構選擇、連線驗證閘門（GUARD arXiv 2612.40264，近期研究）"}
