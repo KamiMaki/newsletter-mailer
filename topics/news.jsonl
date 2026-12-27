@@ -2013,3 +2013,15 @@
 {"date": "2026-12-27", "title": "主軸：驗證預算不再平均撒——卡關處多跑、誤差夠就停、結論不會變就收手，前提是同輸入同結果（StimForge＋Titrate＋CPE＋HiVa-GRPO＋NDGuard 反例；驗證/評測執行預算分配、自適應早停 facet）"}
 {"date": "2026-12-27", "title": "概念：序貫檢定與提早停止（Sequential Testing / Early Stopping）——證據夠就停需事先定停止規則，偷看即停會膨脹假陽性，只保證平均省"}
 {"date": "2026-12-27", "title": "半導體專區：EDA 工具｜類比 netlist 自動畫成可編輯 schematic：確定性引擎擺放繞線、基礎模型只做受限結構選擇、連線驗證閘門（GUARD arXiv 2612.40264，近期研究）"}
+{"date": "2026-12-28", "title": "Paribu 12/22 熱錢包入侵初步報告：第三方資安產品 SQL injection→log 內 GitHub session cookie→網頁提交繞過 GPG 簽章→部署金鑰→假提款，12 分鐘 39 筆約 1,358 萬美元，託管政策引擎擋下 214 筆，疑用 AI（公司推定）"}
+{"date": "2026-12-28", "title": "新加坡警方與 CSA 聯合聲明：近期資料外洩涉 AI 代理式攻擊框架 ARTEX／CyberStrikeAI／Cairn，利用外洩憑證、錯誤設定、對外 API（據報導 12/27）"}
+{"date": "2026-12-28", "title": "中國逾 50 家支付公司遭攻擊：打 ERP/OA 再操縱銀企直連付款介面（據財新/Security Affairs 12/26–27）"}
+{"date": "2026-12-28", "title": "Google DeepMind Gemini 密碼分析防護：Carbon/Neon 擋破解密碼方案、削弱困難性假設、縮小複雜度類別差距，後量子遷移與教學仍可用（12/27）"}
+{"date": "2026-12-28", "title": "Claude Code 網頁版/Cowork 雲端 session 事故：上游雲端問題，10:40–11:30 UTC session 檔案可能遺失或損毀，建議開新 session 勿刪舊 session（12/27）"}
+{"date": "2026-12-28", "title": "SK hynix HBM4E 量產：8 層 32GB、1c 32Gb DRAM、12nm 基底晶粒、Advanced MR-MUF、每腳位 >16Gbps、能效較 HBM4 +20% 以上（12/27）"}
+{"date": "2026-12-28", "title": "OpenAI 宣稱 AI 證明完整 BSD 猜想：8 份手稿 2,478 頁、約 430 萬行 Lean、約 42% 主要結果有形式化、未經同儕審查（GitHub 12/27）"}
+{"date": "2026-12-28", "title": "Vercel AI Gateway Auto Routing 公測：vercel/auto＋vercel/decision 四級難度選模型、無路由加價、不支援 BYOK（12/26）"}
+{"date": "2026-12-28", "title": "OpenMOSS ETA-RL-27B 開源：Qwen3.8-27B＋RLVR 模擬訓練，Full-Bench 79.27%、VLABench 76.00% vs 基底 23.89%，Apache 2.0（12/26）"}
+{"date": "2026-12-28", "title": "主軸：門擋不完時看最後一道獨立閘門——AI 代理式攻擊框架把找破綻到得手壓到分鐘級，損害大小取決於不共用憑證的最後關卡與爆炸半徑（Paribu 託管政策引擎＋新加坡 SPF/CSA AOF 聲明＋中國支付業＋Google Gemini 密碼防護；入侵後圍堵/爆炸半徑/獨立最後閘門 facet）"}
+{"date": "2026-12-28", "title": "概念：爆炸半徑（Blast Radius）——元件或憑證失守時損害可擴散的最大範圍，前提是一定會被突破，權限切太碎反而逼出共用帳號"}
+{"date": "2026-12-28", "title": "半導體專區：IC 設計｜模型團隊替自家演算法造加速器：MiniMax M4 從規格經 RTL 到 55nm 佈局、FPGA 4,920 萬組激勵逐位元一致、人保留架構/驗收/簽核（MiniMax 12/22 官方部落格，近期新聞/背景）"}
