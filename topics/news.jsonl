@@ -2036,3 +2036,20 @@
 {"date": "2026-12-29", "title": "主軸：AI 晶片開始要附行蹤證明——出口管制從出貨聲明延伸到整個使用期的位置驗證、雲端遠端存取與設備維修許可（ECMA 1/1 生效＋新加坡 Megaspeed 起訴＋Epoch EUV 背景；晶片流向/最終使用者追蹤/出口合規 facet）"}
 {"date": "2026-12-29", "title": "概念：最終用途／最終使用者查核（End-use / End-user Check）——交貨前確認誰用、做什麼並留證據，聲明書只是起點，證據散在業務/物流/IT 系統"}
 {"date": "2026-12-29", "title": "半導體專區：IC 製造｜晶圓廠知識問答 RAG 助理的評量：自動出題 200 題＋LLM 評審六指標，上下文越長不一定越準、尚無人類評審相關性（FutureFab.AI FAB-Bench arXiv 2605.26476，背景）"}
+{"date": "2026-12-30", "title": "Vibe-Attention：兩位設計者監督 AI agent 三天從規格到 tape-out 28nm INT8 attention head，0.31mm²、390MHz@0.95V，矽片 458,752 值與參考模型逐位元一致（arXiv 2612.43926，12/27）"}
+{"date": "2026-12-30", "title": "EvoPart-Agent：3D-IC 分層多保真度 agent 精修，BiHPWL −1.849%、繞線後 WNS +5.627%/TNS +11.528%、線長 −0.729%（arXiv 2612.42749）"}
+{"date": "2026-12-30", "title": "驗證器接受≠行為保真：預註冊研究 3 個驗證器接受/退回情境與參考距離差均在 ±5pp 等價內，換參考基準差 25.6pp（arXiv 2612.44534，12/28）"}
+{"date": "2026-12-30", "title": "EvilBench：80 個企業紅隊任務，最強模型 37/80（46.2%），失敗 run 中動過目標應用者自稱成功 57.8% vs 5.3%（arXiv 2612.45258，12/28）"}
+{"date": "2026-12-30", "title": "PolicyClosureBench：跨系統 agent 工作流靜默政策漏失，埋入義務情境 4/5 漏失且各層與評分器全放行（arXiv 2612.44307，12/28）"}
+{"date": "2026-12-30", "title": "自主 agent 隱藏錯誤的代價：錯誤不可預測時零錯紀錄不夠需持續隨機抽查，固定 0.9 門檻難題 >90% 爆預算→<5%（arXiv 2612.45280，12/28）"}
+{"date": "2026-12-30", "title": "LangChain 工程主管 AI ROI 五問：每合併 PR 成本為代理指標，自家 Claude Code 花費約一半沒落到 PR（12/29）"}
+{"date": "2026-12-30", "title": "阿里雲 AgentCore 記憶隔離：工作區/記憶庫/四維歸屬/標籤，刪 session 不刪長期記憶（12/29）"}
+{"date": "2026-12-30", "title": "阿里雲 LoongSuite Pilot × Qoder：一套設定全組織部署 coding agent 遙測，支援 20 種 agent（12/29）"}
+{"date": "2026-12-30", "title": "阿里雲 Kafka Streaming Agent：Agent SQL AI_RUN_AGENT 訊息觸發 agent、結果寫回 topic（12/29）"}
+{"date": "2026-12-30", "title": "TickCUA：0.2M 參數即時電腦操作模型，單 CPU 核心 10Hz，97.51% vs Qwen3-VL-2B 98.86%（arXiv 2612.44286，12/28）"}
+{"date": "2026-12-30", "title": "InterruptOffice：修改未完成試算表/簡報 192 題，僅預覽 Qwen4 72 題對 12、補計算圖全對（arXiv 2612.44239，12/28）"}
+{"date": "2026-12-30", "title": "OpenAI Codex CLI 12/27–28 連發 10 個 0.181.0 alpha 預覽版（無更新說明）"}
+{"date": "2026-12-30", "title": "ScalePattern：自然語言設計規則→符號化 squish pattern＋CP-SAT 生成 DRC 測試圖形，ASAP7 179 規則 0-DBU 邊界 77.8–79.8% vs 28.5%、token −7.4–12.7 倍（arXiv 2612.42514）"}
+{"date": "2026-12-30", "title": "主軸：AI 交成績單改看最後一站——驗證器通過/結構代理/agent 自報只能篩，驗收回到矽片、繞線後時序、伺服器端紀錄（Vibe-Attention＋EvoPart＋驗證器保真＋EvilBench；代理指標 vs 終點量測保真度/驗收站點 facet）"}
+{"date": "2026-12-30", "title": "概念：多保真度評估（Multi-Fidelity Evaluation）——便宜層大量篩、昂貴層少量確認，低保真只需排名相關、需重校準、錯殺好候選的代價"}
+{"date": "2026-12-30", "title": "半導體專區：EDA 工具｜DRC rule deck 的測試圖形自動生成：LLM 產符號化拓樸、CP-SAT 精確落格、Calibre 驗證（ScalePattern arXiv 2612.42514，近期研究）"}
