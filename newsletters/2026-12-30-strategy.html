@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【策略學習報】2026-12-30 — BTC × 美股大盤</title>
+</head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#d4d4d8">
+<div style="max-width:650px;margin:0 auto;padding:20px 14px">
+
+<!-- Header -->
+<div style="background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:14px;padding:26px 22px;text-align:center">
+  <div style="font-size:13px;color:#fff7ed;letter-spacing:2px">PENGUIN AI TRADING STRATEGY</div>
+  <div style="font-size:24px;font-weight:800;color:#ffffff;margin-top:6px">🐧 企鵝的AI交易策略學習報</div>
+  <div style="font-size:15px;color:#fff7ed;margin-top:6px">2026-12-30（週三）｜BTC × 美股大盤</div>
+</div>
+
+<!-- Disclaimer banner -->
+<div style="background:#1a1a1a;border:1px solid #f59e0b;border-radius:10px;padding:10px 14px;margin-top:14px;color:#f59e0b;font-size:13px;text-align:center">
+  ⚠️ 本報為純學習用途，所有點位皆為「情境演練」，非投資建議，不構成任何買賣邀約。
+</div>
+
+<!-- Overview -->
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-top:16px">
+  <div style="font-size:18px;font-weight:700;color:#ffffff;margin-bottom:8px">⚡ 今日總覽</div>
+  <ul style="margin:0;padding-left:20px">
+    <li>BTC 盤中摸到 <strong style="color:#fbbf24;font-weight:700">$49,258</strong> 又被打回，12/29 約 <strong style="color:#fbbf24;font-weight:700">$48,213（-0.8%）</strong>，<strong style="color:#fbbf24;font-weight:700">跌破</strong> 30日 VWAP $48,470。</li>
+    <li>大型科技股續跌，S&amp;P 500 收 <strong style="color:#fbbf24;font-weight:700">7,393.40（-0.3%）</strong>連兩跌、Nasdaq <strong style="color:#fbbf24;font-weight:700">-0.6%</strong>；SPY $736.27 貼在 200日線上。</li>
+    <li>10年期殖利率盤中衝到 <strong style="color:#fbbf24;font-weight:700">5.103%</strong>（12/4 以來最高），VIX 約 <strong style="color:#fbbf24;font-weight:700">15.5</strong>；今晚（台北 12/31 凌晨 3 點）公布 FOMC 紀要。</li>
+    <li>📖 今日學習：<strong style="color:#fbbf24;font-weight:700">回測過擬合與樣本外驗證</strong>——媒體熱議的「死亡交叉」，正好拿來檢驗一個訊號到底有沒有用。</li>
+  </ul>
+</div>
+
+<!-- ═══ BTC ═══ -->
+<div style="margin-top:26px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;font-weight:700;padding:6px 16px;border-radius:20px;font-size:15px">₿ BTC 比特幣</span>
+</div>
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-top:10px">
+  <p style="margin:0 0 12px 0">BTC 聖誕節後兩度站上 $50K 都守不住。12/29 美股開盤時約 <strong style="color:#fbbf24;font-weight:700">$48,000</strong>，Bitstamp 盤中高點 <strong style="color:#fbbf24;font-weight:700">$49,258</strong> 後回落，AltcoinBuzz 報 <strong style="color:#fbbf24;font-weight:700">$48,213.02（-0.8%）</strong>。價格已<strong style="color:#fbbf24;font-weight:700">跌破 30日 VWAP $48,470</strong>（VWAP＝成交量加權平均價，可以想成「過去 30 天所有成交的平均成本」，跌破代表近一個月進場的人平均是虧的），也落在前一日 20日EMA $48,783 之下，短線<strong style="color:#fbbf24;font-weight:700">轉弱</strong>。</p>
+
+  <table style="width:100%;border-collapse:collapse;font-size:14px;background:#252525;border-radius:8px">
+    <tr style="background:#2f2f2f;color:#fbbf24">
+      <th style="padding:8px;text-align:left">區間</th><th style="padding:8px;text-align:left">當前價</th><th style="padding:8px;text-align:left">變動%</th><th style="padding:8px;text-align:left">趨勢方向</th><th style="padding:8px;text-align:left">關鍵點位</th>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">日線</td><td style="padding:8px">$48,213</td><td style="padding:8px">-0.8%</td><td style="padding:8px">衝高回落、跌破 VWAP</td><td style="padding:8px">壓力 $49,258／$50K；VWAP $48,470</td>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">週線</td><td style="padding:8px">$48,213</td><td style="padding:8px">約 -0.3%（vs 12/22 $48,341）</td><td style="padding:8px">原地震盪、低於 50EMA</td><td style="padding:8px">50EMA 約 $54,995</td>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">月線</td><td style="padding:8px">$48,213</td><td style="padding:8px">約 -19%（vs 11/30 $59,540）</td><td style="padding:8px">空頭，遠低於長期均線</td><td style="padding:8px">200EMA 約 $68,204／支撐 $45K</td>
+    </tr>
+  </table>
+  <div style="font-size:12px;color:#9ca3af;margin-top:6px">註：50EMA、200EMA、20EMA 為 12/27–28 報導數值；VWAP 引自 Cointelegraph 12/29。</div>
+
+  <div style="font-size:16px;font-weight:700;color:#ffffff;margin:16px 0 6px 0">🔭 四策略視角</div>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">順勢：</strong>價格<strong style="color:#fbbf24;font-weight:700">低於 20、50、200EMA</strong>，三條線都在頭上，順勢者看的是空頭結構仍未改變。</li>
+    <li><strong style="color:#e2e8f0">均值回歸：</strong>離 VWAP 只有約 0.5%，偏離太小沒有回歸拉力；若急跌至 $45K 附近且 RSI &lt; 30，才進入均值回歸觀察區。</li>
+    <li><strong style="color:#e2e8f0">突破：</strong>$50K 一週內<strong style="color:#fbbf24;font-weight:700">兩次假突破</strong>；若日線收盤站穩 $50K 之上，技術面才打開向 50EMA 區間的空間。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>10年期殖利率 5% 以上、FedWatch 1月再升息機率約 <strong style="color:#fbbf24;font-weight:700">83%</strong>，資金成本高對無息資產是逆風。</li>
+  </ul>
+
+  <div style="font-size:16px;font-weight:700;color:#ffffff;margin:16px 0 6px 0">📰 加密圈新聞</div>
+  <div style="background:#252525;border-radius:8px;padding:12px 14px;margin-bottom:8px">
+    <strong style="color:#e2e8f0">殖利率攀升壓制 BTC，交易員盯 $45K 下檔風險</strong><br>
+    美國10年期公債殖利率 12/29 觸及 <strong style="color:#fbbf24;font-weight:700">5.103%</strong>（12/4 以來最高）後回落至 5.056%，BTC 在 $50K 下方震盪；交易員指出 BTC 上週收復 30日 VWAP 卻站不穩，若守不住 <strong style="color:#fbbf24;font-weight:700">$48,470</strong> 恐回測 $45,000。<br>
+    <a href="https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb" style="color:#60a5fa">🔗 Cointelegraph：Bitcoin Price Sinks Toward $48K As Bond Yields Jump</a>
+  </div>
+  <div style="background:#252525;border-radius:8px;padding:12px 14px">
+    <strong style="color:#e2e8f0">年底長天期殖利率全面走高：30年期 5.5%、2年期 4.893%</strong><br>
+    週一 $69B 兩年期與 $70B 五年期標售得標利率高於預期；Fed 今年累計升息 50 個基點至 4.00–4.25%，11月核心 PCE 年增 3.4% 高於預期，FOMC 紀要 12/30 美東下午 2 點公布。<br>
+    <a href="https://www.altcoinbuzz.io/bitcoin-slips-treasury-yield-tops-5" style="color:#60a5fa">🔗 AltcoinBuzz：Bitcoin Slips Below $49K as 10-Year Treasury Yield Tops 5%</a>
+  </div>
+
+  <div style="background:#252525;border-left:3px solid #f59e0b;border-radius:6px;padding:12px 16px;margin-top:16px">
+    <div style="font-weight:700;color:#f59e0b;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li>同一關卡一週兩次假突破，<strong style="color:#e2e8f0">收盤確認</strong>規則省下的是兩次停損。</li>
+      <li>VWAP 是「大家的平均成本」，<strong style="color:#e2e8f0">跌破</strong>代表近期買方整體被套。</li>
+      <li>殖利率是 BTC 的<strong style="color:#e2e8f0">背景重力</strong>，宏觀不改，技術反彈先當修正看。</li>
+      <li>「$45K 下檔」是別人的劇本，你要的是自己的<strong style="color:#e2e8f0">失效價</strong>。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ═══ US Stocks ═══ -->
+<div style="margin-top:28px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#fff;font-weight:700;padding:6px 16px;border-radius:20px;font-size:15px">🇺🇸 美股大盤</span>
+</div>
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-top:10px">
+  <p style="margin:0 0 10px 0"><strong style="color:#e2e8f0">SPY：</strong>12/29 收 <strong style="color:#fbbf24;font-weight:700">$736.27（-0.31%）</strong>，S&amp;P 500 收 7,393.40（-25.57 點），連兩日收低，約 58% 成分股下跌。SPY 與 200日線（約 $736.72）幾乎<strong style="color:#fbbf24;font-weight:700">重疊、略低約 0.06%</strong>。StockTitan 指出 S&amp;P 500 的 50日均線<strong style="color:#fbbf24;font-weight:700">跌破 200日均線</strong>，為 2025 年 4 月以來首次「死亡交叉」（短期均線由上往下穿越長期均線，常被解讀為轉弱訊號）。</p>
+  <p style="margin:0 0 10px 0"><strong style="color:#e2e8f0">QQQ：</strong>收 <strong style="color:#fbbf24;font-weight:700">$674.72（-0.58%）</strong>，Nasdaq 24,936.33（-0.6%）、本週 <strong style="color:#fbbf24;font-weight:700">-1%</strong>。晶片 ETF SMH -1.70%、Micron <strong style="color:#fbbf24;font-weight:700">-4.54%</strong>、Nvidia -1.23%、Alphabet -1.59%；資安 ETF BUG +2.31% 逆勢走強。</p>
+  <p style="margin:0 0 12px 0"><strong style="color:#e2e8f0">VIX：</strong>約 <strong style="color:#fbbf24;font-weight:700">15.5</strong>（不同來源 15.51–15.59，盤中一度 16.05）。VIX 是 S&amp;P 未來 30 天波動的「保險費」，指數連跌但保險費沒漲多少，代表市場<strong style="color:#fbbf24;font-weight:700">並未恐慌</strong>。10年期殖利率約 5.06–5.10%。</p>
+
+  <table style="width:100%;border-collapse:collapse;font-size:14px;background:#252525;border-radius:8px">
+    <tr style="background:#2f2f2f;color:#67e8f9">
+      <th style="padding:8px;text-align:left">區間</th><th style="padding:8px;text-align:left">當前價</th><th style="padding:8px;text-align:left">變動%</th><th style="padding:8px;text-align:left">趨勢方向</th><th style="padding:8px;text-align:left">關鍵點位</th>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">日線</td><td style="padding:8px">SPY $736.27<br>QQQ $674.72</td><td style="padding:8px">-0.31%<br>-0.58%</td><td style="padding:8px">連兩日回檔</td><td style="padding:8px">SPY $740 壓力／200日線 $736.72</td>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">週線</td><td style="padding:8px">S&amp;P 7,393.40</td><td style="padding:8px">本週 -0.5%（AP）；QQQ vs 12/22 $669.19 約 +0.8%</td><td style="padding:8px">反彈後整理、科技轉弱</td><td style="padding:8px">S&amp;P 50日線約 7,411（已在其下）</td>
+    </tr>
+    <tr style="border-top:1px solid #333">
+      <td style="padding:8px">月線</td><td style="padding:8px">S&amp;P 7,393.40</td><td style="padding:8px">vs 11/30 7,344.73 約 +0.7%；年初至今 +8%</td><td style="padding:8px">貼著 200日線，死亡交叉出現</td><td style="padding:8px">SPY $730／$740；10/6 高點 7,819</td>
+    </tr>
+  </table>
+  <div style="font-size:12px;color:#9ca3af;margin-top:6px">註：200日線、50日線為前期報導數值，今日實際值可能已小幅移動。</div>
+
+  <div style="font-size:16px;font-weight:700;color:#ffffff;margin:16px 0 6px 0">🔭 四策略視角</div>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">順勢：</strong>價格卡在 200日線、50日線<strong style="color:#fbbf24;font-weight:700">下彎穿越</strong> 200日線，趨勢由多轉中性，順勢者會先降低曝險再等方向。</li>
+    <li><strong style="color:#e2e8f0">均值回歸：</strong>VIX 15 附近、單日只跌 0.3%，偏離不大；回歸者會等更明顯的超賣才出手。</li>
+    <li><strong style="color:#e2e8f0">突破：</strong>若 SPY 收盤失守 $730 且放量，屬向下突破情境；若重回 $740 以上，死亡交叉可能淪為假訊號。</li>
+    <li><strong style="color:#e2e8f0">宏觀：</strong>殖利率 5% 以上壓估值、高本益比科技股首當其衝；FOMC 紀要的升息語氣是今晚的變數。</li>
+  </ul>
+
+  <div style="font-size:16px;font-weight:700;color:#ffffff;margin:16px 0 6px 0">📰 美股新聞</div>
+  <div style="background:#252525;border-radius:8px;padding:12px 14px;margin-bottom:8px">
+    <strong style="color:#e2e8f0">大型科技股再度回檔，美股連兩日收低</strong><br>
+    AP：S&amp;P 500 -0.3%、Dow -0.1% 收 50,455.94、Nasdaq -0.6%、Russell 2000 -0.2%；高本益比科技股是主要拖累，殖利率上升、油價下跌。<br>
+    <a href="https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/" style="color:#60a5fa">🔗 AP/WTOP：How major US stock indexes fared Tuesday 12/29/2026</a>
+  </div>
+  <div style="background:#252525;border-radius:8px;padding:12px 14px">
+    <strong style="color:#e2e8f0">S&amp;P 500 出現 2025 年 4 月以來首次死亡交叉，晶片股領跌、資安與稀土股走強</strong><br>
+    Micron -4.54%、SMH -1.70%；Okta +4.99%、Critical Metals +19.09%、USA Rare Earth +5%；Moderna 上訴勝訴 +6.89%。<br>
+    <a href="https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026" style="color:#60a5fa">🔗 StockTitan：Stock Market Today Live, December 29, 2026</a>
+  </div>
+
+  <div style="background:#252525;border-left:3px solid #6366f1;border-radius:6px;padding:12px 16px;margin-top:16px">
+    <div style="font-weight:700;color:#818cf8;margin-bottom:4px">📌 學習重點</div>
+    <ul style="margin:0;padding-left:20px">
+      <li><strong style="color:#e2e8f0">死亡交叉</strong>是落後指標，它描述過去 50 天，不保證未來 20 天。</li>
+      <li>價格貼著 200日線時，<strong style="color:#e2e8f0">站上／跌破</strong>每天都可能互換，別用單日下結論。</li>
+      <li>指數連跌但 VIX 不動，<strong style="color:#e2e8f0">標題的恐慌</strong>不等於市場的恐慌。</li>
+      <li>紀要公布前把部位降到「<strong style="color:#e2e8f0">兩種結果都睡得著</strong>」的大小。</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ═══ Learning ═══ -->
+<div style="margin-top:28px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;font-weight:700;padding:6px 16px;border-radius:20px;font-size:15px">📖 今日策略學習</span>
+</div>
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-top:10px">
+  <div style="font-size:19px;font-weight:800;color:#c4b5fd">回測過擬合與樣本外驗證</div>
+  <p style="margin:8px 0 12px 0"><strong style="color:#e2e8f0">為什麼今天學這個？</strong>昨天財經媒體最響亮的詞是「死亡交叉」。每次出現都有人翻出歷史統計，但美銀數據顯示：死亡交叉後 20 天，S&amp;P 500 下跌的比例只有 <strong style="color:#fbbf24;font-weight:700">52%</strong>，近 50 年也只出現約 <strong style="color:#fbbf24;font-weight:700">24 次</strong>。樣本這麼少、勝率接近擲硬幣，正是學「過擬合」的完美教材——你的回測，是不是也只是在歷史裡找到一枚剛好連續擲出正面的硬幣？</p>
+
+  <div style="font-size:16px;font-weight:700;color:#ffffff;margin:10px 0 6px 0">🧠 核心概念</div>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong style="color:#e2e8f0">過擬合</strong>：參數調到完美貼合過去的雜訊，換一段新資料就失效。</li>
+    <li><strong style="color:#e2e8f0">多重測試陷阱</strong>：試過 100 組參數只挑最好的那組，好成績多半來自運氣。</li>
+    <li><strong style="color:#e2e8f0">樣本外驗證</strong>：留一段「沒碰過」的資料，規則凍結後只測一次。</li>
+    <li><strong style="color:#e2e8f0">安慰劑測試</strong>：把訊號時間錯開再測，若績效差不多，代表訊號本身沒價值。</li>
+  </ul>
+
+  <div style="background:#252525;border-left:3px solid #8b5cf6;border-radius:6px;padding:14px 16px;margin-top:14px">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:6px">🎯 情境演練：今天的 BTC「VWAP 跌破做空」規則，該怎麼驗？</div>
+    <p style="margin:0 0 8px 0"><strong style="color:#e2e8f0">第一步：把規則寫死。</strong>假設規則是「BTC 日線收在 30日 VWAP 下方、且當天盤中被高點打回」。以今天點位帶入：現價約 <strong style="color:#fbbf24;font-weight:700">$48,213</strong>、失效價設在盤中高點 <strong style="color:#fbbf24;font-weight:700">$49,258</strong> 上方，風險約 <strong style="color:#fbbf24;font-weight:700">$1,045</strong>；若回測 $45,000 支撐，空間約 <strong style="color:#fbbf24;font-weight:700">$3,213</strong>，約 <strong style="color:#fbbf24;font-weight:700">3.1R</strong>。看起來很漂亮——但這只是「一個樣本」。</p>
+    <p style="margin:0 0 8px 0"><strong style="color:#e2e8f0">第二步：切資料。</strong>用較早的資料（例如 2026 上半年）調參數，下半年完全不碰；參數定案後，才在下半年跑一次。若下半年的期望值掉到接近 0，這條規則就是過擬合。</p>
+    <p style="margin:0 0 8px 0"><strong style="color:#e2e8f0">第三步：問兩個問題。</strong>①這條規則我是先想到，還是看了今天走勢才「發現」的？（後者極易過擬合）②若把 VWAP 換成 25日或 35日，結果是否大致相同？參數一動績效就崩，代表它只對特定雜訊有效。</p>
+    <p style="margin:0"><strong style="color:#e2e8f0">對照美股：</strong>SPY 今天 <strong style="color:#fbbf24;font-weight:700">$736.27</strong> 貼著 200日線。若你有一條「死亡交叉就減碼」的規則，先數數它在你測試期間觸發過幾次——24 次、勝率 52% 的訊號，可以拿來當<strong style="color:#fbbf24;font-weight:700">降低部位</strong>的風控觸發，不足以當方向判斷的依據。</p>
+  </div>
+
+  <div style="background:#252525;border-radius:8px;padding:14px 16px;margin-top:14px">
+    <div style="font-weight:700;color:#c4b5fd;margin-bottom:6px">💡 今日研究速讀</div>
+    <p style="margin:0 0 6px 0"><strong style="color:#e2e8f0">How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals</strong>（Anand Sisodiya，arXiv 2612.43433，2026/12/27）</p>
+    <p style="margin:0 0 6px 0">作者用 Binance 永續合約的訂單簿資料回測造市策略：在天真的成交模型下，一條「依掛單量失衡調整報價」的規則在 5 天樣本外賺 <strong style="color:#fbbf24;font-weight:700">+341 USDT</strong>；改用考慮最小跳動與排隊位置的真實成交模型後，同一規則<strong style="color:#fbbf24;font-weight:700">虧損約 191 USDT</strong>。更驚人的是，把訊號時間錯開的「安慰劑」竟能重現約 <strong style="color:#fbbf24;font-weight:700">80%</strong> 的改善效果。白話說：回測的好成績可能來自成交假設太樂觀、或只是交易次數變少，而不是訊號真的有效。</p>
+    <a href="https://arxiv.org/abs/2612.43433" style="color:#60a5fa">🔗 arXiv 2612.43433 原文</a>
+  </div>
+</div>
+
+<!-- ═══ Discipline ═══ -->
+<div style="margin-top:28px">
+  <span style="display:inline-block;background:linear-gradient(135deg,#10b981,#06b6d4);color:#fff;font-weight:700;padding:6px 16px;border-radius:20px;font-size:15px">🛡️ 今日交易紀律提醒｜週三・情緒管理（FOMO）</span>
+</div>
+<div style="background:#1a1a1a;border-radius:12px;padding:18px 20px;margin-top:10px">
+  <div style="font-size:17px;font-weight:700;color:#6ee7b7;margin-bottom:8px">「FOMO 不只追 K 線，也會追一條完美的資金曲線；越想立刻上線的策略，越該多等一段樣本外。」</div>
+  <p style="margin:0"><strong style="color:#e2e8f0">應用情境：</strong>看到網路上一條「年化 80%」的回測曲線，或自己剛調出一組漂亮參數，心裡冒出「再不用就錯過這波」——這就是策略版的 FOMO。紀律做法：先用最小部位（例如平常的 <strong style="color:#fbbf24;font-weight:700">1/4</strong>）實盤跑 20 筆，把每筆的實際成交價與回測假設並排記錄；實盤期望值與回測差距在可接受範圍內，才把部位調回正常。錯過幾週的獲利，代價遠小於把帳戶交給一條過擬合的曲線。</p>
+</div>
+
+<!-- Reflection -->
+<div style="margin-top:24px;background:linear-gradient(135deg,#10b981,#06b6d4);padding:1px;border-radius:12px">
+  <div style="background:#1a1a1a;border-radius:11px;padding:18px">
+    <div style="font-size:17px;font-weight:700;color:#ffffff;margin-bottom:8px">💭 今日反思</div>
+    <ul style="margin:0;padding-left:20px">
+      <li>你目前在用的規則裡，有哪一條是「看了某次行情之後才想到」的？它被樣本外測過嗎？</li>
+      <li>今天看到「死亡交叉」標題時，你第一個反應是想調整部位，還是先查它的歷史樣本數？</li>
+      <li>如果把你最得意的策略參數往兩邊各調 20%，你有把握績效不會崩嗎？</li>
+    </ul>
+    <div style="font-size:12px;color:#9ca3af;margin-top:10px">挑一題寫進交易日誌，這就是今天的功課。</div>
+  </div>
+</div>
+
+<!-- Data cutoff -->
+<div style="background:#1a1a1a;border-radius:10px;padding:12px 16px;margin-top:20px;font-size:12px;color:#9ca3af">
+  <strong style="color:#d4d4d8">資料截止：</strong>美股 2026-12-29 收盤（AP/WTOP 指數收盤；SPY、QQQ 引自 MarketAlleys 21:00 UTC；類股與個股引自 StockTitan；VIX 引自多家收盤報導 15.51–15.59）；BTC 2026-12-29 報價（AltcoinBuzz $48,213.02、Cointelegraph 美股開盤時段與 Bitstamp 盤中高點）；殖利率引自 Cointelegraph（5.103%→5.056%）與 AltcoinBuzz（5.096%）；死亡交叉歷史統計引自 Reuters／Kitco 轉述美銀資料；BTC 均線與 SPY 200日線為 12/27–28 前期報導數值。
+</div>
+
+<!-- Footer -->
+<div style="text-align:center;font-size:12px;color:#71717a;margin-top:20px;padding:16px 10px;border-top:1px solid #27272a">
+  免責聲明：本電子報內容僅供個人學習與研究交流，所有分析、點位與情境演練皆非投資建議，亦不構成任何證券或加密資產之買賣邀約。投資涉及風險，過去表現不代表未來結果，請自行判斷並承擔風險。<br><br>
+  本報為 Darren 的個人學習報 ｜ 本信件由 AI 自動生成<br>
+  🐧 企鵝的AI交易策略學習報 © 2026
+</div>
+
+</div>
+</body>
+</html>
