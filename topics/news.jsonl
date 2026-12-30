@@ -2053,3 +2053,21 @@
 {"date": "2026-12-30", "title": "主軸：AI 交成績單改看最後一站——驗證器通過/結構代理/agent 自報只能篩，驗收回到矽片、繞線後時序、伺服器端紀錄（Vibe-Attention＋EvoPart＋驗證器保真＋EvilBench；代理指標 vs 終點量測保真度/驗收站點 facet）"}
 {"date": "2026-12-30", "title": "概念：多保真度評估（Multi-Fidelity Evaluation）——便宜層大量篩、昂貴層少量確認，低保真只需排名相關、需重校準、錯殺好候選的代價"}
 {"date": "2026-12-30", "title": "半導體專區：EDA 工具｜DRC rule deck 的測試圖形自動生成：LLM 產符號化拓樸、CP-SAT 精確落格、Calibre 驗證（ScalePattern arXiv 2612.42514，近期研究）"}
+{"date": "2026-12-31", "title": "MnemBound：多租戶 agent 記憶「片段真、事件假」，跨邊界檢索 2,378/2,400（99.1%）拼出不存在事件、守邊界 0/2,400，謹慎提示無效（ACSAC 2026，arXiv 2612.46914）"}
+{"date": "2026-12-31", "title": "MemResidue：生成記憶殘留傳播，18 模型 191 案例，保留記憶 Gen2 殘留 +12.2pp（問答）/+5.8pp（執行），殘留感知閘門 Task3 危險檢索 92.1%→63.9%（arXiv 2612.47006）"}
+{"date": "2026-12-31", "title": "Experience Mirage：金融 agent 真實報酬學到錯誤教訓，六種記憶方法/三 LLM/三市場，報酬混大盤與動作、強推理不穩定變好（arXiv 2612.45911）"}
+{"date": "2026-12-31", "title": "Zero Wrong Actions Is Not Robustness：過期交接狀態，Qwen 錯誤提交 33–100%、閉源零錯但完成 0/0/53%，128 種交接設計搜尋標示新查詢較新（arXiv 2612.45789）"}
+{"date": "2026-12-31", "title": "HistBound：持久 agent 授權歷史範圍檢查與交易式閘門，2,304 情境擋下未授權提交（arXiv 2612.45906）"}
+{"date": "2026-12-31", "title": "Tell Only What You Know：15 種 coding harness 226 中斷情境 144 違規，保留呼叫紀錄＋結果未知訊息，重做 203/315→11/314（arXiv 2612.46686）"}
+{"date": "2026-12-31", "title": "阿里雲 HappyWan 影片 API 整合指南：SUBMITTING/UNCERTAIN 不自動重送、task_id 24h 失效、示意帳 $4,000 多花 22.5%（12/30）"}
+{"date": "2026-12-31", "title": "Google 揭露 12/24–25 獨立測試環境遭入侵，員工憑證相關漏洞，Gemini 4 Hydrogen/Carbon 程式碼被複製，無竄改/客戶資料存取（12/29 官方部落格）"}
+{"date": "2026-12-31", "title": "據 Reuters 單一消息：Anthropic 同期偵測並擋下類似 Google 的入侵嘗試，未證實（12/30）"}
+{"date": "2026-12-31", "title": "SESA 言行安全落差：356 案例 12 模型，60.8% 可判定評估有落差（arXiv 2612.46899）"}
+{"date": "2026-12-31", "title": "AWS Support 1,200+ 子 agent 免訓練三段式路由：Haiku 4.5 追平 Opus 4.8、成本約一成，9.7K 公開基準與微調相當（arXiv 2612.45484）"}
+{"date": "2026-12-31", "title": "MCP SDK v2 遷移研究：32,939 repo，≥8.6% TS v2 伺服器仍只供舊協定，30 天 v2 採用 32.1% vs 對照 31.0%（arXiv 2612.46586）"}
+{"date": "2026-12-31", "title": "Shunt：位元級運算元感知 Tensor Core 功耗模型，RMSE 19.36/10.53/16.23 W，權重預捨入 q=6 降功耗 13.59% 零面積（arXiv 2612.46610）"}
+{"date": "2026-12-31", "title": "Arch2Sim：agent 依設計描述生成 gem5 微架構模型，30 模組 21 個誤差 0.3% 內、16 個逐位元一致，通用 agent 1/6 vs 6/6（arXiv 2612.45817）"}
+{"date": "2026-12-31", "title": "分支預測器 agent 搜尋：CBP2025 192KB，九個參賽設計全改進，RUNLTS MPKI 3.1975→3.1864 多 2,028 bits（arXiv 2612.43152）"}
+{"date": "2026-12-31", "title": "主軸：Agent 的記憶本開始要查帳——每一頁都是真的拼起來可能是假的、記住的教訓也可能記錯（MnemBound＋MemResidue＋Experience Mirage＋Zero Wrong Actions；記憶完整性/邊界/來源/時效/歸因 facet）"}
+{"date": "2026-12-31", "title": "概念：反事實基準（Counterfactual Baseline）——效果要跟同情境下不做比，結果好不等於決策好，基準本身也要選對"}
+{"date": "2026-12-31", "title": "半導體專區：IC 設計｜固定位元預算下的分支預測器 agent 搜尋：殘差誤判剖析、位元帳、事前凍結驗收規則與因果稽核（arXiv 2612.43152，近期研究）"}
