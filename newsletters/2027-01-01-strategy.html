@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>【策略學習報】2027-01-01 — BTC × 美股大盤</title></head>
+<body style="margin:0;padding:0;background:#0f0f0f;font-family:-apple-system,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.7;color:#d4d4d8">
+<div style="max-width:650px;margin:0 auto;padding:16px">
+
+<div style="background:linear-gradient(135deg,#f59e0b,#ef4444);border-radius:14px;padding:26px 22px;text-align:center">
+<div style="font-size:13px;color:#fff7ed;letter-spacing:2px">🐧 企鵝的 AI 交易策略學習報</div>
+<h1 style="margin:6px 0 4px;font-size:24px;color:#ffffff">BTC × 美股大盤｜每日策略學習</h1>
+<div style="font-size:14px;color:#fff7ed">2027-01-01（週五）・元旦特刊・今日學：均值回歸的進出場設計</div>
+</div>
+
+<div style="margin-top:12px;background:#1a1a1a;border:1px solid #f59e0b;border-radius:10px;padding:10px 14px;color:#f59e0b;font-size:13px">
+⚠️ 本報為個人財務學習筆記，所有點位皆為「情境演練」，非投資建議，不構成任何買賣推薦。
+</div>
+
+<div style="margin-top:14px;background:#1a1a1a;border-radius:12px;padding:18px">
+<h2 style="margin:0 0 8px;font-size:18px;color:#ffffff">⚡ 今日總覽</h2>
+<ul style="margin:0;padding-left:20px">
+<li>BTC 年末軋空：一晚從約 $48,169 拉到 <strong style="color:#fbbf24;font-weight:700">$51,657</strong>，24h 清算 <strong style="color:#fbbf24;font-weight:700">$4.248 億</strong>（82.4% 為空單），但 2026 全年仍 <strong style="color:#fbbf24;font-weight:700">約 -42%</strong>。</li>
+<li>美股 2026 最後一天 <strong style="color:#fbbf24;font-weight:700">連四跌</strong>：S&amp;P 500 收 <strong style="color:#fbbf24;font-weight:700">7,265.61（-0.90%）</strong>，全年 +6.1%；SPY $723.41、QQQ $662.52。</li>
+<li>宏觀壓力同時湧現：油價跳升約 6-7%（伊朗打擊疑慮）、精煉銅 15% 關稅、10 年期殖利率 <strong style="color:#fbbf24;font-weight:700">升破 5.18%</strong>、VIX 回到 <strong style="color:#fbbf24;font-weight:700">17.69</strong>。</li>
+<li>📖 今日學習：<strong style="color:#fbbf24;font-weight:700">均值回歸的進出場設計</strong>——一個訊號、一個出口、一個停損、一個時間停損，缺一不可。</li>
+</ul>
+</div>
+
+<!-- BTC -->
+<div style="margin-top:22px;background:#1a1a1a;border-radius:12px;padding:18px">
+<span style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px">₿ BTC 比特幣</span>
+
+<table style="width:100%;border-collapse:collapse;margin-top:14px;font-size:13px">
+<tr style="background:#252525;color:#a1a1aa"><th style="padding:8px;text-align:left">區間</th><th style="padding:8px;text-align:left">當前價</th><th style="padding:8px;text-align:left">變動%</th><th style="padding:8px;text-align:left">趨勢方向</th><th style="padding:8px;text-align:left">關鍵點位</th></tr>
+<tr style="border-bottom:1px solid #333"><td style="padding:8px">日線</td><td style="padding:8px">$50,823</td><td style="padding:8px;color:#34d399">+4.50%（vs 12/30 早盤 $48,634）</td><td style="padding:8px">軋空反彈，站上 20 日 EMA</td><td style="padding:8px">壓 $51K／$51,657；撐 $48K</td></tr>
+<tr style="border-bottom:1px solid #333"><td style="padding:8px">週線</td><td style="padding:8px">$50,823</td><td style="padding:8px;color:#34d399">約 +2.0%（vs 12/27 $49,814）</td><td style="padding:8px">區間 $47.6K–$51.7K 震盪</td><td style="padding:8px">50 日 EMA 約 $55,744 未收復</td></tr>
+<tr><td style="padding:8px">月線</td><td style="padding:8px">$50,823</td><td style="padding:8px;color:#f87171">-15.48%（vs 一個月前 $60,132）</td><td style="padding:8px">長空格局，遠低 200 日 EMA</td><td style="padding:8px">200 日 EMA 約 $68,204；下檔 $45K</td></tr>
+</table>
+<div style="font-size:12px;color:#71717a;margin-top:6px">EMA（指數移動平均）＝給近期價格較高權重的平均成本線；EMA／ATR 數值取自 12/27 報導，為近似參考。</div>
+
+<p style="margin:14px 0 6px">BTC 在 12/31 凌晨一口氣 <strong style="color:#fbbf24;font-weight:700">突破聖誕節高點 $50,700</strong>，Coinbase 夜間最高 $51,657，到早上仍保住約八成漲幅。但 Glassnode 指出 <strong style="color:#fbbf24;font-weight:700">$51,000 是 12 月初以來一直壓住價格的關卡</strong>；價格目前剛好頂在這條線下。這波漲勢主要是空單被迫回補推上去的（清算 82.4% 是空單），並非現貨買盤主導，恐懼貪婪指數也只從 10 回到 <strong style="color:#fbbf24;font-weight:700">19（仍是極度恐懼）</strong>。</p>
+
+<h3 style="font-size:15px;color:#fbbf24;margin:16px 0 6px">四策略視角</h3>
+<ul style="margin:0;padding-left:20px">
+<li><strong style="color:#e2e8f0">順勢：</strong>月線 -15%、仍在 200 日 EMA 下方約 25%，大趨勢 <strong style="color:#fbbf24;font-weight:700">仍偏空</strong>，單日反彈不改變長線方向。</li>
+<li><strong style="color:#e2e8f0">均值回歸：</strong>一夜漲約 7%、比 20 日 EMA 高約 4%，屬於「短線拉離均線」，正是今天課程要談的出場/反向觀察區。</li>
+<li><strong style="color:#e2e8f0">突破：</strong>若能在 <strong style="color:#fbbf24;font-weight:700">$51K 之上收日線並守住</strong>，技術面打開往 50 日 EMA（約 $55.7K）區間的空間；守不住則是又一次假突破。</li>
+<li><strong style="color:#e2e8f0">宏觀：</strong>FOMC 紀要偏鷹、10 年期殖利率升破 5.18%，對無收益資產不友善；元旦美股休市，BTC 將在薄量中自己走三天。</li>
+</ul>
+
+<h3 style="font-size:15px;color:#fbbf24;margin:16px 0 6px">加密圈新聞</h3>
+<div style="background:#252525;border-radius:8px;padding:12px;margin-bottom:8px">
+<strong style="color:#e2e8f0">年末軋空：24 小時清算 $4.248 億，其中約 $3.5 億為空單</strong><br>
+<span style="font-size:14px">BTC 衝破 $51K、ETH 漲近 7% 至約 $1,640；週三現貨 BTC ETF 淨流入 $6,190 萬（不含 IBIT，Farside）。</span><br>
+<a href="https://cryptoticker.io/en/crypto-market-december-31-2026/" style="color:#60a5fa;font-size:13px">🔗 Crypto Ticker</a>
+</div>
+<div style="background:#252525;border-radius:8px;padding:12px">
+<strong style="color:#e2e8f0">Bittensor 遭駭約 $3,900 萬、TAO 單日跌 14%</strong><br>
+<span style="font-size:14px">共同創辦人稱漏洞出在第三方 RISC Zero 證明技術（未獨立證實），承諾數週內補償受影響用戶。</span><br>
+<a href="https://cryptoticker.io/en/crypto-market-december-31-2026/" style="color:#60a5fa;font-size:13px">🔗 Crypto Ticker</a>
+</div>
+
+<div style="margin-top:14px;background:#252525;border-left:3px solid #f59e0b;border-radius:6px;padding:12px 14px">
+<strong style="color:#f59e0b">📌 學習重點</strong>
+<ul style="margin:6px 0 0;padding-left:20px">
+<li><strong style="color:#e2e8f0">軋空漲幅</strong>是被迫買盤，續航力要等現貨量能確認。</li>
+<li>反彈頂在<strong style="color:#e2e8f0">前高壓力</strong>下方時，先問「它站得住嗎」而不是「會不會再漲」。</li>
+<li>大趨勢向下時，均值回歸做多的<strong style="color:#e2e8f0">出口要更近</strong>、部位要更小。</li>
+<li>連假薄量中的價格<strong style="color:#e2e8f0">容易失真</strong>，週一前別用它重設成本基準。</li>
+</ul>
+</div>
+</div>
+
+<!-- 美股 -->
+<div style="margin-top:22px;background:#1a1a1a;border-radius:12px;padding:18px">
+<span style="display:inline-block;background:linear-gradient(135deg,#6366f1,#06b6d4);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px">🇺🇸 美股大盤</span>
+
+<table style="width:100%;border-collapse:collapse;margin-top:14px;font-size:13px">
+<tr style="background:#252525;color:#a1a1aa"><th style="padding:8px;text-align:left">區間</th><th style="padding:8px;text-align:left">當前價</th><th style="padding:8px;text-align:left">變動%</th><th style="padding:8px;text-align:left">趨勢方向</th><th style="padding:8px;text-align:left">關鍵點位</th></tr>
+<tr style="border-bottom:1px solid #333"><td style="padding:8px">日線</td><td style="padding:8px">SPY $723.41</td><td style="padding:8px;color:#f87171">-0.8%（S&amp;P -0.90%）</td><td style="padding:8px">連四跌</td><td style="padding:8px">壓 $730／$737；撐 $720</td></tr>
+<tr style="border-bottom:1px solid #333"><td style="padding:8px">週線</td><td style="padding:8px">SPY $723.41</td><td style="padding:8px;color:#f87171">約 -2.3%（vs 12/24 $740.23）</td><td style="padding:8px">跌破 200 日線、死亡交叉</td><td style="padding:8px">200 日線約 $737（12/24 值）</td></tr>
+<tr><td style="padding:8px">月線</td><td style="padding:8px">S&amp;P 7,265.61</td><td style="padding:8px;color:#f87171">12 月 -1.08%；全年 +6.14%</td><td style="padding:8px">連四個月下跌，轉弱</td><td style="padding:8px">S&amp;P 50 日線約 7,411</td></tr>
+</table>
+
+<p style="margin:14px 0 6px"><strong style="color:#e2e8f0">SPY：</strong>收 <strong style="color:#fbbf24;font-weight:700">$723.41（-0.8%）</strong>，聖誕前還站在 200 日線（約 $737）之上，一週內就 <strong style="color:#fbbf24;font-weight:700">跌破 200 日線</strong>，加上 12/29 出現的死亡交叉（50 日線向下穿越 200 日線），中期結構明顯 <strong style="color:#fbbf24;font-weight:700">轉弱</strong>。200 日線可以想成「過去一年市場的平均成本」，跌破代表多數人的持有成本變成壓力。S&amp;P 500 2026 年 <strong style="color:#fbbf24;font-weight:700">+6.14%</strong>、12 月 -1.08%，Siegel 戲稱耶誕行情「連四年被偷走」。</p>
+<p style="margin:6px 0"><strong style="color:#e2e8f0">QQQ：</strong>收 <strong style="color:#fbbf24;font-weight:700">$662.52（-1.1%）</strong>，較 12/24 的 $680.84 <strong style="color:#fbbf24;font-weight:700">週跌約 2.7%</strong>，跌幅大於 SPY；Nasdaq 收 24,493.17，全年 +5.38%。QQQ 的均線位置今日資料不足，略過。</p>
+<p style="margin:6px 0"><strong style="color:#e2e8f0">VIX：</strong>收 <strong style="color:#fbbf24;font-weight:700">17.69（+5.17%）</strong>（Cboe 報價經 ad-hoc-news；Yahoo 歷史頁顯示 18.76，來源有出入）。VIX 是市場替未來 30 天 S&amp;P 波動買的「保險費」，仍遠低於 12/10 的約 26，代表跌勢是 <strong style="color:#fbbf24;font-weight:700">緩跌而非恐慌</strong>。10 年期殖利率單日升約 12-15bp 至 <strong style="color:#fbbf24;font-weight:700">5.18%–5.21%</strong>，是今天最重的那塊石頭。</p>
+
+<h3 style="font-size:15px;color:#22d3ee;margin:16px 0 6px">四策略視角</h3>
+<ul style="margin:0;padding-left:20px">
+<li><strong style="color:#e2e8f0">順勢：</strong>跌破 200 日線＋死亡交叉，順勢系統此時 <strong style="color:#fbbf24;font-weight:700">不會給做多訊號</strong>。</li>
+<li><strong style="color:#e2e8f0">均值回歸：</strong>連四跌屬短線超賣型態，但經典 RSI(2) 規則要求價格在 200 日線之上才接，今天 <strong style="color:#fbbf24;font-weight:700">濾網不通過</strong>。</li>
+<li><strong style="color:#e2e8f0">突破：</strong>若 SPY 重新收回 $737 之上，才算「假跌破」；之前任何反彈都先視為回測壓力。</li>
+<li><strong style="color:#e2e8f0">宏觀：</strong>殖利率 5.2%、油價急漲、Fed 紀要偏向再升息，三者都在壓縮股票估值。</li>
+</ul>
+
+<h3 style="font-size:15px;color:#22d3ee;margin:16px 0 6px">美股新聞</h3>
+<div style="background:#252525;border-radius:8px;padding:12px;margin-bottom:8px">
+<strong style="color:#e2e8f0">川普宣布精煉銅 15% 關稅、元旦生效，銅期貨跳升約 10%</strong><br>
+<span style="font-size:14px">2028 年調升至 30%；Freeport-McMoRan +12.53%、Hudbay +13.05%，銅礦股逆勢大漲。</span><br>
+<a href="https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026" style="color:#60a5fa;font-size:13px">🔗 StockTitan</a>
+</div>
+<div style="background:#252525;border-radius:8px;padding:12px">
+<strong style="color:#e2e8f0">白宮傳考慮對伊朗發動新一輪打擊，Brent 收 $90.33（+7.13%）</strong><br>
+<span style="font-size:14px">WTI $80.87（+5.91%）；航空股走弱，能源類股 2026 全年約 +40%。</span><br>
+<a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" style="color:#60a5fa;font-size:13px">🔗 CNBC</a>
+</div>
+
+<div style="margin-top:14px;background:#252525;border-left:3px solid #6366f1;border-radius:6px;padding:12px 14px">
+<strong style="color:#818cf8">📌 學習重點</strong>
+<ul style="margin:6px 0 0;padding-left:20px">
+<li><strong style="color:#e2e8f0">趨勢濾網</strong>就是為了攔住「看起來很便宜」的那一刻。</li>
+<li><strong style="color:#e2e8f0">殖利率急升</strong>時，估值下修可以連跌好幾天，超賣會更超賣。</li>
+<li>同一天銅礦股 +12% 而大盤 -0.9%，<strong style="color:#e2e8f0">指數</strong>掩蓋了板塊輪動。</li>
+<li>VIX 不高不代表沒風險，<strong style="color:#e2e8f0">緩跌</strong>最容易讓人一路攤平。</li>
+</ul>
+</div>
+</div>
+
+<!-- 策略學習 -->
+<div style="margin-top:22px;background:#1a1a1a;border-radius:12px;padding:18px">
+<span style="display:inline-block;background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px">📖 今日策略學習</span>
+<h2 style="margin:12px 0 6px;font-size:19px;color:#ffffff">均值回歸的進出場設計</h2>
+<p style="margin:0 0 10px"><strong style="color:#c4b5fd">為什麼今天學這個：</strong>今天剛好出現兩個教科書級的對照——BTC 一夜被軋空 <strong style="color:#fbbf24;font-weight:700">拉離均線約 4%</strong>，SPY <strong style="color:#fbbf24;font-weight:700">連跌四天</strong>。兩者都「看起來偏離太多、該回來了」，但一個能不能做、怎麼出場，取決於你事先寫好的規則，而不是「感覺漲太多/跌太多」。</p>
+
+<h3 style="font-size:15px;color:#c4b5fd;margin:10px 0 6px">核心概念</h3>
+<ul style="margin:0;padding-left:20px">
+<li><strong style="color:#e2e8f0">進場要量化偏離</strong>：用 z-score、RSI(2)、IBS 等把「偏離多遠」變數字。</li>
+<li><strong style="color:#e2e8f0">出口是均值本身</strong>：回到均線（如 5 日均線、z≈0）就走，不貪趨勢段。</li>
+<li><strong style="color:#e2e8f0">停損放在「偏離再擴大」處</strong>：常見做法是極值外 1-2 倍 ATR。</li>
+<li><strong style="color:#e2e8f0">時間停損</strong>：N 根 K 線沒回歸就出場，均值可能已經搬家。</li>
+</ul>
+<div style="font-size:12px;color:#71717a;margin-top:6px">RSI(2)＝只看 2 天的相對強弱，數值越低代表短線賣得越兇；IBS＝收盤在當日高低區間的位置（0 是收在最低）；ATR＝平均真實波幅，一根 K 線「正常」會晃多大。</div>
+
+<div style="margin-top:14px;background:#252525;border-left:3px solid #8b5cf6;border-radius:6px;padding:12px 14px">
+<strong style="color:#c4b5fd">🎯 情境演練（用今天的真實點位）</strong>
+<p style="margin:8px 0 4px"><strong style="color:#e2e8f0">案例 A｜SPY 連四跌：</strong>經典 Connors RSI(2) 規則是「價格在 200 日線之上，且 RSI(2) 收在 10 以下才進場，收回 5 日均線出場」。SPY 收 <strong style="color:#fbbf24;font-weight:700">$723.41</strong>、200 日線約 <strong style="color:#fbbf24;font-weight:700">$737</strong>——就算 RSI(2) 已經很低，趨勢濾網 <strong style="color:#fbbf24;font-weight:700">不通過，規則上今天不該出現訊號</strong>。這不是錯過機會，是規則在保護你別在下跌趨勢裡接刀。若 SPY 重新站回 $737 之上、之後又出現 RSI(2) &lt; 10，才是這套規則認可的情境。</p>
+<p style="margin:8px 0 4px"><strong style="color:#e2e8f0">案例 B｜BTC 軋空拉離均線：</strong>BTC 約 <strong style="color:#fbbf24;font-weight:700">$50,823</strong>、20 日 EMA 約 $48,668（12/27 值），偏離約 4.4%，頂在 <strong style="color:#fbbf24;font-weight:700">$51K 壓力</strong>下。對「已持有 $48K 附近均值回歸多單」的人，出口規則很清楚：價格回到/超過均值就是目標已達，<strong style="color:#fbbf24;font-weight:700">不因為軋空很猛就把出口往上移</strong>。對想「反向做空回歸」的人：大趨勢向下時做空反彈與趨勢同向，但停損要放在 $51,657 夜間高點之外約 1 倍 ATR（ATR 約 $2,838）→ 約 $54.5K，停損距離約 $3.7K，部位要依此縮小；並設時間停損，例如 3 根日 K 沒回到 $48.7K 就出場。</p>
+<p style="margin:8px 0 0;font-size:14px;color:#a1a1aa">關鍵：兩個案例都先決定「出口與停損」再談進場。均值回歸的勝率通常高，但單筆虧損若不設上限，一次「不回來」就吃掉十次小賺。</p>
+</div>
+
+<div style="margin-top:14px;background:#252525;border-radius:8px;padding:12px 14px">
+<strong style="color:#c4b5fd">💡 今日研究速讀</strong>
+<p style="margin:6px 0">Photon Research〈The first five days of January belong to last year's losers〉用 1927–2026 的 Ken French 資料測試：<strong style="color:#fbbf24;font-weight:700">前一年最弱的 10% 股票在 1 月前五個交易日，100 年裡有 81 年跑贏最強組</strong>，平均領先 3.7 個百分點；但 1993 年後只剩 21/34 年，且扣除交易成本後效果大打折扣。這是「橫斷面均值回歸」的一個例子——偏離（被拋售）有季節性回歸，但出場窗口只有五天，過了就會回到動能主導。今年 S&amp;P 雖上漲，但 BTC 等弱勢資產正是「去年輸家」，值得在日誌中觀察而非直接套用。</p>
+<a href="https://photonresearch.substack.com/p/the-first-five-days-of-january-belong" style="color:#60a5fa;font-size:13px">🔗 閱讀原文（Photon Research，via Quantocracy）</a>
+</div>
+</div>
+
+<!-- 紀律 -->
+<div style="margin-top:22px;background:#1a1a1a;border-radius:12px;padding:18px">
+<span style="display:inline-block;background:linear-gradient(135deg,#10b981,#06b6d4);color:#fff;font-weight:700;padding:5px 14px;border-radius:20px;font-size:14px">🧭 今日交易紀律提醒｜週五・週末風險管理</span>
+<div style="margin-top:12px;font-size:17px;color:#ffffff;font-weight:700;border-left:3px solid #10b981;padding-left:12px">「軋空拉出來的價格是別人的停損單，不是你的新成本；連假前別讓被擠出來的高點改寫你的出口。」</div>
+<p style="margin:12px 0 0"><strong style="color:#e2e8f0">應用情境：</strong>元旦美股休市、接著週末，BTC 要在薄量中自己走三天。若你手上有 BTC 部位，週五收工前做三件事：① 把出場價與停損單實際掛上，而不是放在腦中；② 若因今天的軋空想「把停損往上拉一點，給它空間」，先問自己這是規則還是情緒——停損只能往降低風險的方向移；③ 用 ATR 估算三天可能的最大波幅（約 1.5–2 倍日 ATR ≈ $4K–$5.7K），確認最壞情況下的虧損仍在你的單筆風險預算內。</p>
+</div>
+
+<!-- 反思 -->
+<div style="margin-top:22px;background:linear-gradient(135deg,#10b981,#06b6d4);padding:1px;border-radius:12px">
+<div style="background:#1a1a1a;border-radius:11px;padding:18px">
+<h2 style="margin:0 0 8px;font-size:18px;color:#ffffff">💭 今日反思</h2>
+<ul style="margin:0;padding-left:20px">
+<li>看到 SPY 連跌四天時，你第一個念頭是「便宜了」還是「濾網過了沒」？你的均值回歸規則有沒有趨勢濾網？</li>
+<li>你最近一筆均值回歸單，出口是事先寫好的「回到均線」，還是看盤時臨時決定的？</li>
+<li>如果 BTC 週末跌回 $48K，你今天的部位安排會讓你睡得著嗎？時間停損寫在哪裡？</li>
+</ul>
+<div style="margin-top:10px;font-size:12px;color:#a1a1aa">挑一題寫進交易日誌，這就是今天的功課。</div>
+</div>
+</div>
+
+<div style="margin-top:18px;background:#1a1a1a;border-radius:10px;padding:12px 14px;font-size:12px;color:#71717a">
+<strong style="color:#a1a1aa">資料截止：</strong>BTC $50,823.20（Fortune，12/31 8:45 a.m. ET）；清算/ETF 流/恐懼貪婪（Crypto Ticker 引 CoinGlass、Farside、alternative.me，12/31 04:00 UTC 前後）；S&amp;P/Nasdaq/Dow 收盤、殖利率 5.21%、油價（CNBC／StockTitan，12/31 收盤）；SPY $723.41、QQQ $662.52（Unusual Whales，12/31 收盤）；10 年期 5.18%（Benzinga）；VIX 17.69（ad-hoc-news 引 Cboe）；EMA/ATR/200 日線數值為 12/24–12/27 報導。
+</div>
+
+<div style="margin-top:14px;text-align:center;font-size:12px;color:#71717a;padding:12px 8px 24px;line-height:1.6">
+免責聲明：本電子報內容僅供個人財務學習與交易紀律練習，所有點位與情境皆為教學演練，不構成任何投資建議、要約或招攬。加密貨幣與股票投資具高度風險，可能損失全部本金，請自行判斷並承擔風險。<br>
+本報為 Darren 的個人學習報｜本信件由 AI 自動生成
+</div>
+
+</div>
+</body>
+</html>
