@@ -2071,3 +2071,19 @@
 {"date": "2026-12-31", "title": "主軸：Agent 的記憶本開始要查帳——每一頁都是真的拼起來可能是假的、記住的教訓也可能記錯（MnemBound＋MemResidue＋Experience Mirage＋Zero Wrong Actions；記憶完整性/邊界/來源/時效/歸因 facet）"}
 {"date": "2026-12-31", "title": "概念：反事實基準（Counterfactual Baseline）——效果要跟同情境下不做比，結果好不等於決策好，基準本身也要選對"}
 {"date": "2026-12-31", "title": "半導體專區：IC 設計｜固定位元預算下的分支預測器 agent 搜尋：殘差誤判剖析、位元帳、事前凍結驗收規則與因果稽核（arXiv 2612.43152，近期研究）"}
+{"date": "2027-01-01", "title": "Return to the Rules：coding agent 離線寫規則式遊戲策略後凍結，7 款遊戲 124,568 場，353 行王者榮耀策略 600 場零 API 成本，80,640 局空盤靜默缺陷、12/64 比較翻盤（arXiv 2612.49047，12/30）"}
+{"date": "2027-01-01", "title": "Vibe-Trading GAOS：LLM 推理與確定性計算/下單雙引擎，9 次試驗 7 次達標、行為驗證抓 8 個金融邏輯錯誤、23 項邊界測試全過（arXiv 2612.48039，12/30）"}
+{"date": "2027-01-01", "title": "阿里雲 Tair 情境感知語意快取：追問改寫成獨立問題再查快取，13,676 筆命中率 13.10%→79.64%、LLM 呼叫 −76.6%（12/31）"}
+{"date": "2027-01-01", "title": "EvolveHLS：agent＋MCTS 演化 PandA-Bambu HLS 編譯器 heuristic 原始碼，PolyBench 30 題 −45.1%（39.3h/設計），同族共用未見設計 −29.9%（23.3 分鐘）（arXiv 2612.48893，12/30）"}
+{"date": "2027-01-01", "title": "SailDSE：依搜尋進度選擇性呼叫 LLM 做硬體 DSE，Timeloop 3 工作負載 anytime 品質比 BO 高 47–76%、LLM 成本 −43%（arXiv 2612.47315，12/29）"}
+{"date": "2027-01-01", "title": "WorkloadPro／APO：coding agent 效能優化對可見工作負載過擬合，6 個機器人系統找 13 問題、9 確認、5 patch 合併（arXiv 2612.47603，12/30）"}
+{"date": "2027-01-01", "title": "Better Pass@k, Worse Decisions：級聯 k=32 可能比 k=1 差，FH-Audit 標注需求 −71–96%（arXiv 2612.48338，12/30）"}
+{"date": "2027-01-01", "title": "Hugging Face ARD 1.0＋Banyan：agent 執行期資料探索，12.5 萬公開變數，耗時 −65%、token −56%（12/30）"}
+{"date": "2027-01-01", "title": "Qwen-Image-3.5：最多 10 張參考圖、原生 RGBA、百輪編修一致性（Alibaba Cloud，12/31）"}
+{"date": "2027-01-01", "title": "阿里雲 AIDBS DAS Agent：一句模糊描述拆 5 項並行排查，38 次工具呼叫約 16 分鐘，危險操作需人工確認（12/31）"}
+{"date": "2027-01-01", "title": "牛津 Toward Panel-Scale AI Systems：256 加速器叢集摺進單一面板，記憶體 1.56 倍、二分頻寬 16 倍、功耗 −44.2%（分析模型，arXiv 2612.48458，12/30）"}
+{"date": "2027-01-01", "title": "SignoffBench：19 個 agent 產品核准請求從不提遇到的問題，小模型 45% 該停卻請核准、44% 漏關鍵事實（arXiv 2612.47438）"}
+{"date": "2027-01-01", "title": "LangGraph checkpoint-postgres 3.3.1：新增 DeltaChannel thread pruning（12/29）"}
+{"date": "2027-01-01", "title": "主軸：LLM 從上場球員改當寫戰術手冊的教練——推理一次寫成規則/程式/快取答案、上場零 token，但凍結規則有靜默缺陷需用未見考題驗（Return to the Rules＋Vibe-Trading GAOS＋Tair 語意快取＋EvolveHLS；設計期 vs 執行期/LLM 產物固化重用 facet）"}
+{"date": "2027-01-01", "title": "概念：攤提成本（Amortization）——一次性成本分攤到每次使用，前提是重用次數夠多且輸入分布穩定，重驗成本要算進去"}
+{"date": "2027-01-01", "title": "半導體專區：EDA 工具｜HLS 編譯器 heuristic 的 agent 演化：MCTS 改寫配置/排程/綁定原始碼、設計族群一次演化同族共用（EvolveHLS arXiv 2612.48893，今日研究）"}
