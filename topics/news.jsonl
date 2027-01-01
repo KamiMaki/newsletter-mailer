@@ -2087,3 +2087,15 @@
 {"date": "2027-01-01", "title": "主軸：LLM 從上場球員改當寫戰術手冊的教練——推理一次寫成規則/程式/快取答案、上場零 token，但凍結規則有靜默缺陷需用未見考題驗（Return to the Rules＋Vibe-Trading GAOS＋Tair 語意快取＋EvolveHLS；設計期 vs 執行期/LLM 產物固化重用 facet）"}
 {"date": "2027-01-01", "title": "概念：攤提成本（Amortization）——一次性成本分攤到每次使用，前提是重用次數夠多且輸入分布穩定，重驗成本要算進去"}
 {"date": "2027-01-01", "title": "半導體專區：EDA 工具｜HLS 編譯器 heuristic 的 agent 演化：MCTS 改寫配置/排程/綁定原始碼、設計族群一次演化同族共用（EvolveHLS arXiv 2612.48893，今日研究）"}
+{"date": "2027-01-02", "title": "OpenAI Codex Desktop issue #71902：analytics 關閉仍以 codex_turn_diff_event 送原始 Git diff 至分析端點，4 次 POST、7 組合成金鑰字串入 payload；據轉述 Tibo 承認 6 月起 bug 已停用（12/31）"}
+{"date": "2027-01-02", "title": "Anthropic 支援公告：對話/專案/artifact 標題、部分網址與手機定位誤送防詐供應商 Sift（2024/6–2026/12），API/CLI/Bedrock/Vertex 未受影響，稽核所有供應商"}
+{"date": "2027-01-02", "title": "紐約 RAISE Act 2027/1/1 生效：10^26 前沿開發者重大安全事故 72 小時經 RAISE Portal 通報、人身危險 24 小時，部署前透明度報告（DFS）"}
+{"date": "2027-01-02", "title": "據 Semafor：白宮超級智慧協議簽署者 12/31 期限前聘外部安全稽核、設董事會獨立委員會（ODNI Jay Clayton 確認）"}
+{"date": "2027-01-02", "title": "SpaceXSI Grok 5 beta（12/31）：約 1.8T 參數、$2/$6 每百萬 token beta 五折，AA 指數 60 低於 Opus 5.6 65、HLE-Diamond 60.2%"}
+{"date": "2027-01-02", "title": "River-1-Base 開放權重：2.66T MoE、52.8B 啟動、1M 上下文、15.42T token，無評測分數（Hugging Face）"}
+{"date": "2027-01-02", "title": "Verifying the Verifiers：15 個 agent 基準 17–96% 題目有嚴重評分瑕疵，8 榜平均分 −5.0 到 +9.7，排名變動不比隨機移除大（arXiv 2612.50941）"}
+{"date": "2027-01-02", "title": "Scoped Repair：LLM 寫廠規範本與工序選擇器＋CP-SAT 重排程，RepairBench 145 任務成功 88% vs 73%、3.8s vs 27.9s（arXiv 2612.50905）"}
+{"date": "2027-01-02", "title": "LaMPlace：學跨階段指標的 macro placement 遮罩，WNS +43.0%、TNS +30.4%（arXiv 2612.50688）"}
+{"date": "2027-01-02", "title": "主軸：資料從側門溜出去——AI 工具外洩不在對話框而在遙測與第三方供應商管線，隱私開關只關得住前門（Codex Desktop diff 分析事件＋Claude 標題誤送 Sift＋RAISE Act 72 小時通報＋白宮協議外部稽核；附屬資料流/資料出境 facet）"}
+{"date": "2027-01-02", "title": "概念：資料最小化（Data Minimization）——只收必需的資料，加密與權限保護已收資料、最小化決定要不要收"}
+{"date": "2027-01-02", "title": "半導體專區：IC 製造｜跨廠 SEM 缺陷分類的聯邦學習：影像不出廠但梯度反演可重建 SEM 影像，驗收需準確度＋隱私攻擊測試（INL OSTI 回顧＋arXiv 2409.06833＋UF arXiv 2604.20020，背景）"}
